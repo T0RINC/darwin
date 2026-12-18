@@ -3,16 +3,17 @@
  * The question bank lives in the game itself (bank.json) and is copied to the "Question bank" tab in play order.
  *
  * Set-up (once):
- *   1. Open the Sheet. Extensions > Apps Script. Paste this whole file in, replacing the default code. Save.
+ *   1. Make a new Apps Script project (script.google.com, New project). Paste this whole file in, replacing the default code. Save.
  *   2. Deploy > New deployment > Select type: Web app. Execute as: Me. Who has access: Anyone. Deploy.
  *      Approve the permissions when asked. Copy the web app URL.
  *   3. Put the URL into API_URL near the bottom of engine.js and run python3 build.py (or send it to Claude).
  */
 
+const SHEET_ID = '1OUKH60xd6_Me9rPQEZApeScNk38w2JnDVYddejeDEdM'; // Web trivia > Darwin > Darwin question bank and leaderboard
 const SCORES = 'Scores';
 
 function scoresTab_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SHEET_ID);
   let sh = ss.getSheetByName(SCORES);
   if (!sh) {
     sh = ss.insertSheet(SCORES);

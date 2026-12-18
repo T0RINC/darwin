@@ -647,7 +647,7 @@ $('next').hidden=false;$('next').textContent='Play again';$('giveup').hidden=fal
 function bonusBest(){let b=0;try{b=+localStorage.getItem(BONUS_KEY)||0}catch(e){}$('bonusbest').hidden=!b;$('bonusbest').textContent=b?`Your best: ${b} points.`:''}
 
 // ---------- Leaderboard: a Google Sheet behind a small Apps Script web app ----------
-const API_URL='PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
+const API_URL='https://script.google.com/macros/s/AKfycbzG9FBIWDttG5ASL2-boxt7tugJH8DVp6GbGkJbn_RVeGPa4SEbF-R4EwSVUOJsVuQN/exec';
 const API_ON=/^https:\/\/script\.google\.com\//.test(API_URL);
 const NICK_KEY='darwin:nick';
 // Seeded players: a varied crowd on each past and current stage, so boards never look empty. Never stored in the Sheet.
