@@ -1,0 +1,591 @@
+# Darwin question bank source. Run: python3 tools/bank_src.py  -> writes bank.json (keeps any "frozen" list already there).
+# Answer rows: (name, points, aliases...). Points run from 5 (the obvious) to 95 (the obscure).
+import json, pathlib
+
+P = []  # prompts
+def q(id, text, themes, *answers):
+    P.append({'id': id, 'q': text, 'themes': themes,
+              'a': [{'n': a[0], 'p': a[1], 'al': list(a[2:])} for a in answers]})
+
+q('p001', 'Name a living species of great ape.', ['mammals'],
+  ('Chimpanzee', 5, 'chimp', 'common chimpanzee', 'Pan troglodytes'),
+  ('Western gorilla', 10, 'gorilla', 'western lowland gorilla', 'cross river gorilla', 'Gorilla gorilla'),
+  ('Bornean orangutan', 15, 'orangutan', 'orang utan', 'orang-utan', 'Pongo pygmaeus'),
+  ('Bonobo', 25, 'pygmy chimpanzee', 'Pan paniscus'),
+  ('Eastern gorilla', 35, 'mountain gorilla', 'grauers gorilla', 'eastern lowland gorilla', 'Gorilla beringei'),
+  ('Sumatran orangutan', 45, 'Pongo abelii'),
+  ('Human', 60, 'humans', 'Homo sapiens', 'people', 'us'),
+  ('Tapanuli orangutan', 90, 'Pongo tapanuliensis'))
+q('p002', 'Name a living species of penguin.', ['birds'],
+  ('Emperor penguin', 5, 'emperor', 'Aptenodytes forsteri'),
+  ('King penguin', 10, 'king', 'Aptenodytes patagonicus'),
+  ('Adélie penguin', 25, 'adelie', 'Pygoscelis adeliae'),
+  ('Gentoo penguin', 25, 'gentoo', 'Pygoscelis papua'),
+  ('African penguin', 30, 'jackass penguin', 'black footed penguin', 'cape penguin', 'Spheniscus demersus'),
+  ('Chinstrap penguin', 35, 'chinstrap', 'Pygoscelis antarcticus'),
+  ('Galápagos penguin', 35, 'galapagos', 'Spheniscus mendiculus'),
+  ('Little penguin', 35, 'little blue penguin', 'blue penguin', 'fairy penguin', 'white flippered penguin', 'korora', 'Eudyptula minor'),
+  ('Humboldt penguin', 40, 'humboldt', 'peruvian penguin', 'Spheniscus humboldti'),
+  ('Magellanic penguin', 40, 'magellanic', 'Spheniscus magellanicus'),
+  ('Macaroni penguin', 40, 'macaroni', 'Eudyptes chrysolophus'),
+  ('Rockhopper penguin', 45, 'rockhopper', 'southern rockhopper', 'northern rockhopper', 'eastern rockhopper', 'Eudyptes chrysocome', 'Eudyptes moseleyi'),
+  ('Yellow-eyed penguin', 65, 'yellow eyed', 'hoiho', 'Megadyptes antipodes'),
+  ('Royal penguin', 70, 'Eudyptes schlegeli'),
+  ('Fiordland penguin', 75, 'fiordland crested penguin', 'tawaki', 'Eudyptes pachyrhynchus'),
+  ('Snares penguin', 85, 'snares crested penguin', 'Eudyptes robustus'),
+  ('Erect-crested penguin', 85, 'erect crested', 'Eudyptes sclateri'))
+q('p003', 'Name a living species of bear.', ['mammals'],
+  ('Brown bear', 5, 'grizzly', 'grizzly bear', 'kodiak bear', 'Ursus arctos'),
+  ('Polar bear', 5, 'Ursus maritimus'),
+  ('Giant panda', 10, 'panda', 'panda bear', 'Ailuropoda melanoleuca'),
+  ('American black bear', 15, 'black bear', 'Ursus americanus'),
+  ('Sun bear', 35, 'malayan sun bear', 'Helarctos malayanus'),
+  ('Spectacled bear', 40, 'andean bear', 'Tremarctos ornatus'),
+  ('Sloth bear', 45, 'Melursus ursinus'),
+  ('Asian black bear', 55, 'moon bear', 'asiatic black bear', 'Ursus thibetanus'))
+q('p004', 'Name a geological period that ended with one of the “Big Five” mass extinctions.', ['extinction', 'tough-no'],
+  ('Cretaceous', 5, 'end cretaceous', 'k pg', 'kt'),
+  ('Permian', 15, 'end permian', 'great dying'),
+  ('Triassic', 30, 'end triassic'),
+  ('Devonian', 45, 'late devonian'),
+  ('Ordovician', 55, 'end ordovician'))
+q('p005', 'Name a living species of rhinoceros.', ['mammals'],
+  ('White rhinoceros', 5, 'white rhino', 'square lipped rhinoceros', 'Ceratotherium simum'),
+  ('Black rhinoceros', 10, 'black rhino', 'hook lipped rhinoceros', 'Diceros bicornis'),
+  ('Indian rhinoceros', 25, 'indian rhino', 'greater one horned rhinoceros', 'one horned rhino', 'Rhinoceros unicornis'),
+  ('Sumatran rhinoceros', 45, 'sumatran rhino', 'hairy rhinoceros', 'Dicerorhinus sumatrensis'),
+  ('Javan rhinoceros', 55, 'javan rhino', 'lesser one horned rhinoceros', 'Rhinoceros sondaicus'))
+q('p006', 'Name a living species of the big-cat genus Panthera.', ['mammals'],
+  ('Lion', 5, 'Panthera leo'), ('Tiger', 5, 'Panthera tigris'),
+  ('Leopard', 15, 'panther', 'Panthera pardus'), ('Jaguar', 20, 'Panthera onca'),
+  ('Snow leopard', 40, 'ounce', 'Panthera uncia'))
+q('p007', 'Name a living monotreme (an egg-laying mammal).', ['mammals', 'evolution'],
+  ('Platypus', 5, 'duck billed platypus', 'Ornithorhynchus anatinus'),
+  ('Short-beaked echidna', 15, 'echidna', 'spiny anteater', 'Tachyglossus aculeatus'),
+  ('Western long-beaked echidna', 60, 'Zaglossus bruijni', 'long beaked echidna'),
+  ('Eastern long-beaked echidna', 65, 'Zaglossus bartoni'),
+  ('Sir David’s long-beaked echidna', 80, 'attenboroughs echidna', 'attenborough s long beaked echidna', 'sir davids echidna', 'Zaglossus attenboroughi'))
+q('p008', 'Name a living species of elephant.', ['mammals'],
+  ('African bush elephant', 5, 'african elephant', 'savanna elephant', 'african savanna elephant', 'Loxodonta africana'),
+  ('Asian elephant', 10, 'indian elephant', 'Elephas maximus'),
+  ('African forest elephant', 35, 'forest elephant', 'Loxodonta cyclotis'))
+q('p009', 'Name a living member of the camel family, Camelidae.', ['classification'],
+  ('Dromedary', 5, 'arabian camel', 'one humped camel', 'camel', 'Camelus dromedarius'),
+  ('Bactrian camel', 10, 'two humped camel', 'Camelus bactrianus'),
+  ('Llama', 10, 'Lama glama'), ('Alpaca', 15, 'Vicugna pacos', 'Lama pacos'),
+  ('Vicuña', 35, 'vicuna', 'Vicugna vicugna'), ('Guanaco', 40, 'Lama guanicoe'),
+  ('Wild Bactrian camel', 70, 'wild camel', 'Camelus ferus'))
+q('p010', 'Name a living ratite (the flightless bird group that includes the ostrich).', ['birds'],
+  ('Ostrich', 5, 'common ostrich', 'somali ostrich', 'Struthio camelus'),
+  ('Emu', 5, 'Dromaius novaehollandiae'),
+  ('Southern cassowary', 15, 'cassowary', 'Casuarius casuarius'),
+  ('Kiwi', 15, 'brown kiwi', 'spotted kiwi', 'Apteryx'),
+  ('Greater rhea', 20, 'rhea', 'american rhea', 'Rhea americana'),
+  ('Darwin’s rhea', 50, 'lesser rhea', 'darwins rhea', 'puna rhea', 'Rhea pennata'),
+  ('Northern cassowary', 70, 'Casuarius unappendiculatus'),
+  ('Dwarf cassowary', 75, 'Casuarius bennetti'))
+q('p011', 'Name a member of the crow family, Corvidae, that breeds in Europe.', ['birds'],
+  ('Carrion crow', 5, 'crow', 'Corvus corone'),
+  ('Eurasian magpie', 5, 'magpie', 'Pica pica'),
+  ('Common raven', 10, 'raven', 'Corvus corax'),
+  ('Western jackdaw', 15, 'jackdaw', 'Coloeus monedula', 'Corvus monedula'),
+  ('Rook', 15, 'Corvus frugilegus'),
+  ('Eurasian jay', 20, 'jay', 'Garrulus glandarius'),
+  ('Hooded crow', 30, 'hoodie', 'Corvus cornix'),
+  ('Red-billed chough', 40, 'chough', 'Pyrrhocorax pyrrhocorax'),
+  ('Alpine chough', 50, 'yellow billed chough', 'Pyrrhocorax graculus'),
+  ('Spotted nutcracker', 55, 'nutcracker', 'Nucifraga caryocatactes'),
+  ('Siberian jay', 70, 'Perisoreus infaustus'),
+  ('Iberian magpie', 75, 'azure winged magpie', 'Cyanopica cooki'))
+q('p012', 'Name a living species of flamingo.', ['birds'],
+  ('Greater flamingo', 5, 'Phoenicopterus roseus'),
+  ('American flamingo', 15, 'caribbean flamingo', 'Phoenicopterus ruber'),
+  ('Lesser flamingo', 20, 'Phoeniconaias minor'),
+  ('Chilean flamingo', 30, 'Phoenicopterus chilensis'),
+  ('Andean flamingo', 50, 'Phoenicoparrus andinus'),
+  ('James’s flamingo', 70, 'james flamingo', 'jamess flamingo', 'puna flamingo', 'Phoenicoparrus jamesi'))
+q('p013', 'Name a living species of kiwi.', ['birds'],
+  ('North Island brown kiwi', 10, 'brown kiwi', 'north island kiwi', 'Apteryx mantelli'),
+  ('Great spotted kiwi', 25, 'roroa', 'Apteryx haastii'),
+  ('Little spotted kiwi', 30, 'Apteryx owenii'),
+  ('Southern brown kiwi', 40, 'tokoeka', 'southern kiwi', 'Apteryx australis'),
+  ('Okarito kiwi', 60, 'rowi', 'okarito brown kiwi', 'Apteryx rowi'))
+q('p014', 'Name a living crocodilian native to the Americas.', ['reptiles'],
+  ('American alligator', 5, 'alligator', 'Alligator mississippiensis'),
+  ('American crocodile', 15, 'Crocodylus acutus'),
+  ('Spectacled caiman', 20, 'common caiman', 'caiman', 'Caiman crocodilus'),
+  ('Black caiman', 30, 'Melanosuchus niger'),
+  ('Cuban crocodile', 50, 'Crocodylus rhombifer'),
+  ('Orinoco crocodile', 50, 'Crocodylus intermedius'),
+  ('Morelet’s crocodile', 60, 'morelets crocodile', 'mexican crocodile', 'Crocodylus moreletii'),
+  ('Broad-snouted caiman', 65, 'Caiman latirostris'),
+  ('Yacare caiman', 65, 'jacare caiman', 'paraguayan caiman', 'Caiman yacare'),
+  ('Cuvier’s dwarf caiman', 70, 'cuviers dwarf caiman', 'dwarf caiman', 'Paleosuchus palpebrosus'),
+  ('Schneider’s dwarf caiman', 80, 'schneiders dwarf caiman', 'smooth fronted caiman', 'Paleosuchus trigonatus'))
+q('p015', 'Name a living species of sea turtle.', ['reptiles', 'marine'],
+  ('Green turtle', 5, 'green sea turtle', 'Chelonia mydas'),
+  ('Leatherback', 10, 'leatherback turtle', 'Dermochelys coriacea'),
+  ('Loggerhead', 10, 'loggerhead turtle', 'Caretta caretta'),
+  ('Hawksbill', 20, 'hawksbill turtle', 'Eretmochelys imbricata'),
+  ('Olive ridley', 35, 'olive ridley turtle', 'pacific ridley', 'Lepidochelys olivacea'),
+  ('Kemp’s ridley', 45, 'kemps ridley', 'atlantic ridley', 'Lepidochelys kempii'),
+  ('Flatback', 60, 'flatback turtle', 'Natator depressus'))
+q('p016', 'Name one of the three living orders of amphibians (scientific or common name).', ['reptiles', 'classification'],
+  ('Frogs and toads', 5, 'frogs', 'toads', 'frog', 'Anura', 'Salientia'),
+  ('Salamanders and newts', 15, 'salamanders', 'newts', 'Caudata', 'Urodela'),
+  ('Caecilians', 45, 'caecilian', 'Gymnophiona', 'Apoda'))
+q('p017', 'Name one of the four living orders of reptiles (scientific or common name).', ['reptiles', 'classification'],
+  ('Squamata', 10, 'lizards', 'snakes', 'lizards and snakes', 'squamates'),
+  ('Testudines', 10, 'turtles', 'tortoises', 'turtles and tortoises', 'Chelonia', 'testudinata'),
+  ('Crocodilia', 10, 'crocodilians', 'crocodiles', 'Crocodylia'),
+  ('Rhynchocephalia', 60, 'tuatara', 'sphenodontia'))
+q('p018', 'Name a living species of baleen whale.', ['marine', 'mammals'],
+  ('Blue whale', 5, 'Balaenoptera musculus'),
+  ('Humpback whale', 5, 'humpback', 'Megaptera novaeangliae'),
+  ('Grey whale', 15, 'gray whale', 'Eschrichtius robustus'),
+  ('Common minke whale', 15, 'minke', 'minke whale', 'Balaenoptera acutorostrata'),
+  ('Fin whale', 20, 'finback', 'Balaenoptera physalus'),
+  ('Right whale', 30, 'north atlantic right whale', 'southern right whale', 'north pacific right whale', 'Eubalaena'),
+  ('Bowhead whale', 35, 'bowhead', 'greenland right whale', 'Balaena mysticetus'),
+  ('Sei whale', 40, 'Balaenoptera borealis'),
+  ('Bryde’s whale', 50, 'brydes whale', 'edens whale', 'Balaenoptera brydei', 'Balaenoptera edeni'),
+  ('Antarctic minke whale', 50, 'Balaenoptera bonaerensis'),
+  ('Pygmy right whale', 70, 'Caperea marginata'),
+  ('Omura’s whale', 80, 'omuras whale', 'Balaenoptera omurai'),
+  ('Rice’s whale', 85, 'rices whale', 'gulf of mexico whale', 'gulf of america whale', 'Balaenoptera ricei'))
+q('p019', 'Name one of the three kinds of coral reef Darwin described in 1842.', ['marine', 'naturalists'],
+  ('Barrier reef', 5, 'barrier'), ('Atoll', 15, 'atolls'), ('Fringing reef', 30, 'fringing'))
+q('p020', 'Name a living order of cephalopods (scientific or common name).', ['marine', 'invertebrates'],
+  ('Octopuses', 5, 'octopus', 'octopuses', 'octopi', 'Octopoda'),
+  ('Squid', 5, 'squids', 'Teuthida', 'Myopsida', 'Oegopsida'),
+  ('Cuttlefish', 10, 'Sepiida'),
+  ('Nautiluses', 20, 'nautilus', 'Nautilida'),
+  ('Vampire squid', 45, 'Vampyromorphida'),
+  ('Bobtail squid', 60, 'Sepiolida', 'bobtail squids'),
+  ('Ram’s horn squid', 75, 'rams horn squid', 'Spirulida', 'Spirula'))
+q('p021', 'Name a living species of sirenian (sea cow).', ['marine', 'mammals'],
+  ('West Indian manatee', 5, 'manatee', 'florida manatee', 'antillean manatee', 'Trichechus manatus'),
+  ('Dugong', 10, 'Dugong dugon'),
+  ('Amazonian manatee', 40, 'Trichechus inunguis'),
+  ('West African manatee', 45, 'african manatee', 'Trichechus senegalensis'))
+q('p022', 'Name one of the five depth zones of the open ocean.', ['marine', 'habitats'],
+  ('Epipelagic', 10, 'sunlight zone', 'sunlit zone', 'euphotic zone', 'photic zone'),
+  ('Mesopelagic', 20, 'twilight zone', 'dysphotic zone'),
+  ('Bathypelagic', 30, 'midnight zone', 'aphotic zone', 'bathyal zone'),
+  ('Abyssopelagic', 35, 'abyssal zone', 'abyss', 'abyssal'),
+  ('Hadopelagic', 50, 'hadal zone', 'hadal', 'the trenches'))
+q('p023', 'Name an insect order (scientific or common name).', ['invertebrates', 'classification'],
+  ('Coleoptera', 5, 'beetles'), ('Lepidoptera', 5, 'butterflies', 'moths', 'butterflies and moths'),
+  ('Diptera', 10, 'flies', 'true flies'), ('Hymenoptera', 10, 'bees', 'wasps', 'ants', 'sawflies'),
+  ('Hemiptera', 20, 'true bugs', 'bugs', 'aphids', 'cicadas'), ('Orthoptera', 20, 'grasshoppers', 'crickets', 'locusts'),
+  ('Odonata', 25, 'dragonflies', 'damselflies'), ('Blattodea', 35, 'cockroaches', 'termites', 'roaches'),
+  ('Mantodea', 35, 'mantises', 'praying mantises', 'mantids'), ('Phasmatodea', 40, 'stick insects', 'leaf insects', 'phasmids', 'Phasmida'),
+  ('Dermaptera', 45, 'earwigs'), ('Ephemeroptera', 45, 'mayflies'), ('Siphonaptera', 45, 'fleas'),
+  ('Trichoptera', 55, 'caddisflies', 'caddis flies'), ('Plecoptera', 60, 'stoneflies'), ('Neuroptera', 55, 'lacewings', 'antlions'),
+  ('Psocodea', 60, 'lice', 'booklice', 'barklice', 'Phthiraptera', 'Psocoptera'), ('Thysanoptera', 65, 'thrips'),
+  ('Zygentoma', 65, 'silverfish', 'firebrats', 'Thysanura'), ('Megaloptera', 75, 'alderflies', 'dobsonflies'),
+  ('Mecoptera', 75, 'scorpionflies'), ('Raphidioptera', 85, 'snakeflies'), ('Archaeognatha', 85, 'jumping bristletails', 'bristletails'),
+  ('Strepsiptera', 85, 'twisted wing parasites', 'twisted winged insects'), ('Embioptera', 90, 'webspinners', 'Embiidina'),
+  ('Zoraptera', 95, 'angel insects'), ('Grylloblattodea', 95, 'ice crawlers', 'rock crawlers', 'Notoptera'),
+  ('Mantophasmatodea', 95, 'heelwalkers', 'heel walkers', 'gladiators'))
+q('p024', 'Name a living species of horseshoe crab.', ['invertebrates', 'tough'],
+  ('Atlantic horseshoe crab', 10, 'american horseshoe crab', 'Limulus polyphemus', 'Limulus'),
+  ('Tri-spine horseshoe crab', 50, 'tri spine', 'chinese horseshoe crab', 'japanese horseshoe crab', 'Tachypleus tridentatus'),
+  ('Mangrove horseshoe crab', 60, 'Carcinoscorpius rotundicauda'),
+  ('Coastal horseshoe crab', 70, 'indo pacific horseshoe crab', 'Tachypleus gigas'))
+q('p025', 'Name a class of molluscs (scientific or common name).', ['invertebrates', 'classification'],
+  ('Gastropoda', 5, 'gastropods', 'snails', 'slugs', 'snails and slugs'),
+  ('Bivalvia', 5, 'bivalves', 'clams', 'mussels', 'oysters', 'Pelecypoda', 'Lamellibranchia'),
+  ('Cephalopoda', 10, 'cephalopods'),
+  ('Polyplacophora', 40, 'chitons', 'Amphineura'),
+  ('Scaphopoda', 55, 'tusk shells', 'tooth shells'),
+  ('Monoplacophora', 80, 'monoplacophorans'),
+  ('Solenogastres', 85, 'Aplacophora', 'Neomeniomorpha', 'solenogasters'),
+  ('Caudofoveata', 90, 'Chaetodermomorpha'))
+q('p026', 'Name an animal phylum (scientific or common name).', ['classification'],
+  ('Chordata', 5, 'chordates'), ('Arthropoda', 5, 'arthropods'), ('Mollusca', 5, 'molluscs', 'mollusks'),
+  ('Cnidaria', 15, 'cnidarians', 'jellyfish', 'corals'), ('Annelida', 15, 'annelids', 'segmented worms', 'earthworms'),
+  ('Echinodermata', 15, 'echinoderms'), ('Porifera', 20, 'sponges'), ('Platyhelminthes', 25, 'flatworms'),
+  ('Nematoda', 25, 'nematodes', 'roundworms'), ('Tardigrada', 40, 'tardigrades', 'water bears'),
+  ('Ctenophora', 45, 'comb jellies', 'ctenophores'), ('Bryozoa', 50, 'bryozoans', 'moss animals', 'Ectoprocta'),
+  ('Rotifera', 50, 'rotifers'), ('Brachiopoda', 50, 'brachiopods', 'lamp shells'), ('Onychophora', 60, 'velvet worms'),
+  ('Nemertea', 60, 'ribbon worms', 'nemerteans'), ('Chaetognatha', 65, 'arrow worms'), ('Hemichordata', 65, 'acorn worms', 'hemichordates'),
+  ('Placozoa', 75, 'placozoans', 'Trichoplax'), ('Priapulida', 80, 'penis worms', 'priapulids'), ('Phoronida', 80, 'horseshoe worms', 'phoronids'),
+  ('Nematomorpha', 80, 'horsehair worms', 'gordian worms'), ('Acanthocephala', 80, 'thorny headed worms'), ('Xenacoelomorpha', 85, 'acoels'),
+  ('Gastrotricha', 85, 'gastrotrichs', 'hairybellies'), ('Kinorhyncha', 85, 'mud dragons', 'kinorhynchs'), ('Entoprocta', 85, 'Kamptozoa', 'entoprocts'),
+  ('Loricifera', 90, 'loriciferans'), ('Gnathostomulida', 90, 'jaw worms'), ('Cycliophora', 95, 'Symbion'),
+  ('Micrognathozoa', 95, 'Limnognathia'), ('Orthonectida', 95, 'orthonectids'), ('Dicyemida', 95, 'Rhombozoa', 'dicyemids'))
+q('p027', 'Name an order of arachnids (scientific or common name).', ['invertebrates'],
+  ('Araneae', 5, 'spiders'), ('Scorpiones', 5, 'scorpions'), ('Acari', 15, 'mites', 'ticks', 'mites and ticks', 'Acariformes', 'Parasitiformes'),
+  ('Opiliones', 30, 'harvestmen', 'daddy longlegs'), ('Pseudoscorpiones', 40, 'pseudoscorpions', 'false scorpions', 'book scorpions'),
+  ('Solifugae', 45, 'camel spiders', 'sun spiders', 'wind scorpions', 'solifuges'), ('Amblypygi', 60, 'whip spiders', 'tailless whip scorpions'),
+  ('Thelyphonida', 65, 'whip scorpions', 'vinegaroons', 'Uropygi'), ('Xiphosura', 70, 'horseshoe crabs'),
+  ('Schizomida', 85, 'short tailed whipscorpions', 'schizomids'), ('Palpigradi', 90, 'microwhip scorpions', 'micro whip scorpions'),
+  ('Ricinulei', 90, 'hooded tickspiders', 'hooded tick spiders'))
+q('p028', 'Name one of the four groups of living gymnosperms.', ['plants'],
+  ('Conifers', 5, 'conifer', 'Pinophyta', 'Coniferae', 'pines'),
+  ('Ginkgo', 20, 'maidenhair tree', 'Ginkgo biloba', 'Ginkgophyta', 'ginkgos'),
+  ('Cycads', 25, 'cycad', 'Cycadophyta', 'sago palm'),
+  ('Gnetophytes', 60, 'Gnetales', 'Gnetophyta', 'Welwitschia', 'Ephedra', 'Gnetum'))
+q('p029', 'Name a genus of carnivorous plants.', ['plants'],
+  ('Dionaea', 5, 'venus flytrap', 'venus fly trap'), ('Drosera', 15, 'sundews', 'sundew'),
+  ('Nepenthes', 15, 'tropical pitcher plants', 'monkey cups'), ('Sarracenia', 25, 'north american pitcher plants', 'trumpet pitchers'),
+  ('Pinguicula', 40, 'butterworts', 'butterwort'), ('Utricularia', 40, 'bladderworts', 'bladderwort'),
+  ('Darlingtonia', 55, 'cobra lily', 'california pitcher plant'), ('Cephalotus', 65, 'albany pitcher plant'),
+  ('Aldrovanda', 70, 'waterwheel plant'), ('Heliamphora', 70, 'sun pitchers', 'marsh pitchers'),
+  ('Genlisea', 80, 'corkscrew plants'), ('Byblis', 80, 'rainbow plants'), ('Drosophyllum', 80, 'dewy pine', 'portuguese sundew'),
+  ('Roridula', 85), ('Triphyophyllum', 90), ('Brocchinia', 90), ('Philcoxia', 95), ('Triantha', 95, 'false asphodel'))
+q('p030', 'Name a flowering-plant family with more than 10,000 species.', ['plants'],
+  ('Orchidaceae', 10, 'orchids', 'orchid family'), ('Asteraceae', 15, 'daisies', 'daisy family', 'Compositae', 'composites', 'sunflower family'),
+  ('Fabaceae', 20, 'legumes', 'pea family', 'Leguminosae', 'bean family'), ('Poaceae', 30, 'grasses', 'grass family', 'Gramineae'),
+  ('Rubiaceae', 70, 'coffee family', 'madder family', 'bedstraw family'))
+q('p031', 'Name a living species of baobab (genus Adansonia).', ['plants', 'tough'],
+  ('African baobab', 10, 'baobab', 'Adansonia digitata'),
+  ('Grandidier’s baobab', 40, 'grandidiers baobab', 'Adansonia grandidieri'),
+  ('Boab', 45, 'australian baobab', 'Adansonia gregorii'),
+  ('Adansonia za', 75, 'za baobab', 'za'), ('Adansonia rubrostipa', 80, 'fony baobab', 'fony'),
+  ('Adansonia madagascariensis', 80, 'madagascar baobab'), ('Adansonia perrieri', 90, 'perriers baobab'),
+  ('Adansonia suarezensis', 90, 'suarez baobab'))
+q('p032', 'Name a part of a flower.', ['plants'],
+  ('Petal', 5, 'petals'), ('Stamen', 10, 'stamens'), ('Sepal', 15, 'sepals'), ('Stigma', 15), ('Pistil', 20),
+  ('Anther', 20, 'anthers'), ('Ovary', 20), ('Style', 30), ('Filament', 30), ('Carpel', 35, 'carpels', 'gynoecium'),
+  ('Ovule', 40, 'ovules'), ('Receptacle', 50, 'torus', 'thalamus'), ('Nectary', 55, 'nectaries'), ('Pedicel', 60, 'flower stalk'),
+  ('Tepal', 70, 'tepals'), ('Corolla', 40), ('Calyx', 40), ('Androecium', 60), ('Perianth', 65))
+q('p033', 'Name a living species of redwood (subfamily Sequoioideae).', ['plants', 'records'],
+  ('Coast redwood', 10, 'californian redwood', 'california redwood', 'Sequoia sempervirens'),
+  ('Giant sequoia', 10, 'sierra redwood', 'wellingtonia', 'giant redwood', 'Sequoiadendron giganteum'),
+  ('Dawn redwood', 45, 'Metasequoia glyptostroboides', 'Metasequoia'))
+q('p034', 'Name a growth form of lichen.', ['fungi'],
+  ('Crustose', 10, 'crusty'), ('Foliose', 15, 'leafy'), ('Fruticose', 20, 'shrubby', 'bushy'),
+  ('Squamulose', 50, 'scaly'), ('Leprose', 60, 'powdery'), ('Filamentous', 70, 'filamentose', 'hair like'),
+  ('Gelatinous', 75, 'jelly'))
+q('p035', 'Name a phylum of fungi.', ['fungi', 'classification', 'tough'],
+  ('Basidiomycota', 15, 'basidiomycetes', 'club fungi'), ('Ascomycota', 15, 'ascomycetes', 'sac fungi'),
+  ('Chytridiomycota', 40, 'chytrids'), ('Mucoromycota', 50, 'Zygomycota', 'zygomycetes', 'pin moulds'),
+  ('Glomeromycota', 60, 'arbuscular mycorrhizal fungi'), ('Microsporidia', 75, 'microsporidians'),
+  ('Blastocladiomycota', 85), ('Neocallimastigomycota', 90), ('Zoopagomycota', 90), ('Cryptomycota', 90, 'Rozellomycota'))
+q('p036', 'Name a species of truffle in the genus Tuber.', ['fungi'],
+  ('Périgord black truffle', 10, 'black truffle', 'perigord truffle', 'Tuber melanosporum'),
+  ('White truffle', 10, 'alba truffle', 'italian white truffle', 'Tuber magnatum'),
+  ('Summer truffle', 25, 'burgundy truffle', 'Tuber aestivum', 'Tuber uncinatum'),
+  ('Winter truffle', 55, 'Tuber brumale'), ('Bianchetto truffle', 60, 'bianchetto', 'whitish truffle', 'Tuber borchii'),
+  ('Chinese truffle', 65, 'Tuber indicum'), ('Himalayan truffle', 75, 'Tuber himalayense'),
+  ('Smooth black truffle', 75, 'Tuber macrosporum'), ('Bagnoli truffle', 80, 'Tuber mesentericum'),
+  ('Oregon white truffle', 80, 'Tuber oregonense', 'Tuber gibbosum'), ('Pecan truffle', 85, 'Tuber lyonii'))
+q('p037', 'Name a species of Galápagos finch (one of Darwin’s finches).', ['evolution', 'birds', 'tough'],
+  ('Large ground finch', 15, 'Geospiza magnirostris'), ('Medium ground finch', 15, 'Geospiza fortis'),
+  ('Small ground finch', 20, 'Geospiza fuliginosa'), ('Woodpecker finch', 20, 'Camarhynchus pallidus'),
+  ('Vampire ground finch', 25, 'vampire finch', 'Geospiza septentrionalis'), ('Common cactus finch', 30, 'cactus finch', 'Geospiza scandens'),
+  ('Large tree finch', 35, 'Camarhynchus psittacula'), ('Small tree finch', 40, 'Camarhynchus parvulus'),
+  ('Medium tree finch', 50, 'charles tree finch', 'Camarhynchus pauper'), ('Mangrove finch', 50, 'Camarhynchus heliobates'),
+  ('Vegetarian finch', 50, 'Platyspiza crassirostris'), ('Green warbler-finch', 55, 'warbler finch', 'Certhidea olivacea'),
+  ('Grey warbler-finch', 65, 'gray warbler finch', 'Certhidea fusca'), ('Sharp-beaked ground finch', 70, 'Geospiza difficilis'),
+  ('Española cactus finch', 75, 'large cactus finch', 'espanola cactus finch', 'Geospiza conirostris'),
+  ('Genovesa cactus finch', 85, 'Geospiza propinqua'), ('Genovesa ground finch', 85, 'Geospiza acutirostris'))
+q('p038', 'Name a species in the human genus, Homo.', ['evolution'],
+  ('Homo sapiens', 5, 'modern humans', 'humans', 'sapiens'), ('Homo neanderthalensis', 5, 'neanderthals', 'neanderthal', 'neandertal'),
+  ('Homo erectus', 10, 'erectus', 'java man', 'peking man'), ('Homo habilis', 20, 'habilis', 'handy man'),
+  ('Homo floresiensis', 30, 'hobbit', 'floresiensis', 'flores man'), ('Homo heidelbergensis', 35, 'heidelbergensis'),
+  ('Homo naledi', 40, 'naledi'), ('Denisovans', 40, 'denisovan', 'Homo denisova'), ('Homo ergaster', 50, 'ergaster', 'turkana boy'),
+  ('Homo rudolfensis', 60, 'rudolfensis'), ('Homo antecessor', 60, 'antecessor'), ('Homo luzonensis', 70, 'luzonensis'),
+  ('Homo longi', 80, 'dragon man', 'longi', 'harbin man'), ('Homo georgicus', 85, 'georgicus', 'dmanisi'),
+  ('Homo rhodesiensis', 85, 'rhodesiensis', 'kabwe', 'broken hill man'), ('Homo juluensis', 90, 'juluensis'))
+q('p039', 'Name one of the three domains of life.', ['classification'],
+  ('Bacteria', 5, 'eubacteria'), ('Eukaryota', 10, 'eukaryotes', 'Eukarya'), ('Archaea', 25, 'archaebacteria', 'archaeans'))
+q('p040', 'Name a geological epoch of the Cenozoic era.', ['fossils'],
+  ('Holocene', 10), ('Pleistocene', 15), ('Miocene', 25), ('Eocene', 25), ('Pliocene', 30),
+  ('Palaeocene', 35, 'paleocene'), ('Oligocene', 40))
+q('p041', 'Name a non-avian dinosaur genus named from fossils found in Antarctica.', ['fossils', 'tough'],
+  ('Cryolophosaurus', 30, 'elvisaurus'), ('Antarctopelta', 60), ('Glacialisaurus', 70), ('Trinisaura', 80),
+  ('Morrosaurus', 85), ('Imperobator', 90))
+q('p042', 'Name a group of extinct Mesozoic marine reptiles.', ['fossils', 'marine'],
+  ('Ichthyosaurs', 10, 'ichthyosaur', 'Ichthyosauria'), ('Plesiosaurs', 10, 'plesiosaur', 'Plesiosauria'),
+  ('Mosasaurs', 20, 'mosasaur', 'Mosasauridae'), ('Pliosaurs', 25, 'pliosaur', 'Pliosauridae'),
+  ('Nothosaurs', 55, 'nothosaur', 'Nothosauria'), ('Placodonts', 60, 'placodont', 'Placodontia'),
+  ('Thalattosaurs', 80, 'thalattosaur', 'Thalattosauria'), ('Metriorhynchids', 85, 'metriorhynchid', 'thalattosuchians', 'marine crocodiles'),
+  ('Pachypleurosaurs', 85, 'pachypleurosaur'), ('Hupehsuchians', 90, 'hupehsuchian', 'Hupehsuchia'))
+q('p043', 'Name a species of mammoth (genus Mammuthus).', ['extinction'],
+  ('Woolly mammoth', 5, 'woolly', 'Mammuthus primigenius'), ('Columbian mammoth', 20, 'Mammuthus columbi', 'jeffersonian mammoth', 'Mammuthus jeffersonii'),
+  ('Steppe mammoth', 40, 'Mammuthus trogontherii'), ('Pygmy mammoth', 45, 'channel islands mammoth', 'Mammuthus exilis'),
+  ('Southern mammoth', 60, 'Mammuthus meridionalis'), ('Cretan dwarf mammoth', 75, 'Mammuthus creticus'),
+  ('Sardinian dwarf mammoth', 80, 'Mammuthus lamarmorai'), ('Mammuthus rumanus', 90, 'rumanus'),
+  ('Mammuthus subplanifrons', 90, 'subplanifrons'), ('Mammuthus africanavus', 90, 'africanavus', 'north african mammoth'))
+q('p044', 'Name a species of the sabre-toothed cat Smilodon.', ['extinction'],
+  ('Smilodon fatalis', 15, 'fatalis', 'smilodon'), ('Smilodon populator', 50, 'populator'), ('Smilodon gracilis', 70, 'gracilis'))
+q('p045', 'Name a scientist or artist who sailed on Cook’s Endeavour voyage, 1768–1771.', ['naturalists', 'expeditions'],
+  ('Joseph Banks', 5, 'banks', 'sir joseph banks'), ('Daniel Solander', 30, 'solander'), ('Sydney Parkinson', 40, 'parkinson'),
+  ('Charles Green', 60, 'green'), ('Herman Spöring', 75, 'sporing', 'herman sporing', 'spöring'), ('Alexander Buchan', 75, 'buchan'))
+q('p046', 'Name one of Charles Darwin’s ten children.', ['naturalists'],
+  ('Annie Darwin', 20, 'annie', 'anne', 'anne elizabeth darwin'), ('Francis Darwin', 25, 'francis', 'frank darwin'),
+  ('George Darwin', 30, 'george', 'george howard darwin'), ('William Darwin', 35, 'william', 'william erasmus darwin'),
+  ('Leonard Darwin', 40, 'leonard'), ('Horace Darwin', 45, 'horace'), ('Henrietta Darwin', 45, 'henrietta', 'etty', 'henrietta litchfield'),
+  ('Elizabeth Darwin', 55, 'elizabeth', 'bessy'), ('Mary Darwin', 70, 'mary', 'mary eleanor darwin'), ('Charles Waring Darwin', 75, 'charles waring'))
+q('p047', 'Name a scientist who shared the 1973 Nobel Prize for discoveries in animal behaviour.', ['naturalists', 'behaviour'],
+  ('Konrad Lorenz', 15, 'lorenz'), ('Niko Tinbergen', 35, 'tinbergen', 'nikolaas tinbergen'), ('Karl von Frisch', 45, 'von frisch', 'frisch'))
+q('p048', 'Name one of “Leakey’s Angels”, the three women Louis Leakey sent to study great apes.', ['naturalists', 'behaviour'],
+  ('Jane Goodall', 5, 'goodall'), ('Dian Fossey', 15, 'fossey'), ('Biruté Galdikas', 50, 'birute galdikas', 'galdikas'))
+q('p049', 'Name a series in David Attenborough’s “Life” sequence for the BBC, 1979–2008.', ['naturalists', 'media'],
+  ('Life on Earth', 10), ('The Living Planet', 35, 'living planet'), ('The Trials of Life', 35, 'trials of life'),
+  ('Life in the Freezer', 40), ('The Private Life of Plants', 30, 'private life of plants'), ('The Life of Birds', 25, 'life of birds'),
+  ('The Life of Mammals', 25, 'life of mammals'), ('Life in the Undergrowth', 40), ('Life in Cold Blood', 45))
+q('p050', 'Name a book by Charles Darwin.', ['naturalists', 'evolution'],
+  ('On the Origin of Species', 5, 'origin of species', 'the origin of species', 'the origin'),
+  ('The Descent of Man', 20, 'descent of man'), ('The Voyage of the Beagle', 25, 'voyage of the beagle', 'journal of researches'),
+  ('The Autobiography of Charles Darwin', 45, 'autobiography'),
+  ('The Expression of the Emotions in Man and Animals', 45, 'expression of the emotions', 'the expression of emotions'),
+  ('The Structure and Distribution of Coral Reefs', 50, 'coral reefs', 'structure and distribution of coral reefs'),
+  ('The Formation of Vegetable Mould through the Action of Worms', 50, 'worms', 'earthworms', 'vegetable mould'),
+  ('The Variation of Animals and Plants under Domestication', 60, 'variation under domestication', 'variation of animals and plants'),
+  ('Insectivorous Plants', 65), ('The Fertilisation of Orchids', 65, 'orchids', 'fertilisation of orchids', 'various contrivances'),
+  ('Climbing Plants', 75, 'the movements and habits of climbing plants'), ('A Monograph on the Cirripedia', 80, 'barnacles', 'cirripedia'),
+  ('The Power of Movement in Plants', 80, 'power of movement'), ('Volcanic Islands', 85, 'geological observations on volcanic islands'),
+  ('The Effects of Cross and Self Fertilisation', 85, 'cross and self fertilisation'),
+  ('The Different Forms of Flowers', 85, 'different forms of flowers'))
+q('p051', 'Name a ship used on one of James Cook’s three Pacific voyages.', ['expeditions'],
+  ('Endeavour', 5, 'hms endeavour'), ('Resolution', 20, 'hms resolution'), ('Discovery', 35, 'hms discovery'), ('Adventure', 45, 'hms adventure'))
+q('p052', 'Name a ship or boat of Scott’s or Shackleton’s Antarctic expeditions, 1901–1922.', ['expeditions'],
+  ('Endurance', 5), ('Discovery', 20, 'rrs discovery'), ('Terra Nova', 20), ('James Caird', 30, 'the james caird'),
+  ('Nimrod', 40), ('Quest', 50), ('Aurora', 55, 'sy aurora'))
+q('p053', 'Name a member of Alexander von Humboldt’s American expedition, 1799–1804.', ['expeditions', 'naturalists'],
+  ('Alexander von Humboldt', 5, 'humboldt', 'von humboldt'), ('Aimé Bonpland', 40, 'bonpland', 'aime bonpland'),
+  ('Carlos Montúfar', 80, 'montufar', 'carlos montufar'))
+q('p054', 'Name a category of type specimen used in naming species.', ['museums', 'classification'],
+  ('Holotype', 5), ('Paratype', 15), ('Syntype', 35), ('Lectotype', 40), ('Neotype', 45), ('Allotype', 60),
+  ('Isotype', 65), ('Paralectotype', 70), ('Topotype', 70), ('Epitype', 80), ('Hapantotype', 90), ('Isolectotype', 85))
+q('p055', 'Name a city with a botanic garden on the UNESCO World Heritage list.', ['museums', 'plants'],
+  ('London', 5, 'kew', 'kew gardens', 'royal botanic gardens kew'), ('Singapore', 30, 'singapore botanic gardens'),
+  ('Padua', 40, 'padova', 'orto botanico di padova'))
+q('p056', 'Name a terrestrial biome.', ['habitats'],
+  ('Tropical rainforest', 5, 'rainforest', 'tropical moist forest', 'jungle'), ('Desert', 5, 'deserts', 'xeric shrubland', 'deserts and xeric shrublands'),
+  ('Tundra', 10, 'arctic tundra', 'alpine tundra'), ('Savanna', 10, 'savannah', 'tropical grassland'),
+  ('Taiga', 15, 'boreal forest', 'boreal'), ('Temperate deciduous forest', 15, 'deciduous forest', 'temperate broadleaf forest', 'temperate forest'),
+  ('Temperate grassland', 20, 'grassland', 'steppe', 'prairie', 'pampas', 'veld'),
+  ('Mediterranean scrub', 35, 'mediterranean forest', 'chaparral', 'maquis', 'fynbos', 'mediterranean woodland'),
+  ('Temperate rainforest', 35), ('Mangroves', 40, 'mangrove', 'mangrove forest'),
+  ('Montane grassland', 45, 'montane grasslands and shrublands', 'alpine meadow', 'paramo', 'puna'),
+  ('Temperate coniferous forest', 40, 'coniferous forest'), ('Tropical dry forest', 45, 'tropical dry broadleaf forest', 'monsoon forest'),
+  ('Flooded grassland', 60, 'flooded grasslands and savannas', 'wetland'))
+q('p057', 'Name one of the African Great Lakes.', ['habitats'],
+  ('Lake Victoria', 5, 'victoria', 'victoria nyanza'), ('Lake Tanganyika', 15, 'tanganyika'), ('Lake Malawi', 15, 'malawi', 'lake nyasa', 'nyasa'),
+  ('Lake Turkana', 35, 'turkana', 'lake rudolf'), ('Lake Albert', 40, 'albert'), ('Lake Kivu', 50, 'kivu'), ('Lake Edward', 55, 'edward'))
+q('p058', 'Name an animal scientists have dated to more than 200 years old.', ['records'],
+  ('Greenland shark', 15, 'Somniosus microcephalus'), ('Bowhead whale', 25, 'bowhead', 'Balaena mysticetus'),
+  ('Ocean quahog', 45, 'quahog', 'icelandic cyprine', 'Arctica islandica', 'ming the clam'),
+  ('Freshwater pearl mussel', 60, 'pearl mussel', 'Margaritifera margaritifera'), ('Glass sponge', 55, 'sponge', 'sponges', 'Monorhaphis', 'barrel sponge'),
+  ('Deep-sea coral', 55, 'black coral', 'gold coral', 'Leiopathes', 'Gerardia', 'coral'), ('Red sea urchin', 70, 'Mesocentrotus franciscanus'),
+  ('Rougheye rockfish', 80, 'Sebastes aleutianus'), ('Tubeworm', 75, 'tube worm', 'Escarpia', 'Lamellibrachia'))
+q('p059', 'Name an order of living mammals (scientific or common name).', ['mammals', 'classification'],
+  ('Rodentia', 5, 'rodents'), ('Primates', 5, 'primate'), ('Carnivora', 5, 'carnivorans', 'carnivores'),
+  ('Chiroptera', 10, 'bats'), ('Artiodactyla', 15, 'even toed ungulates', 'cetartiodactyla'), ('Cetacea', 15, 'whales', 'whales and dolphins', 'cetaceans'),
+  ('Lagomorpha', 20, 'rabbits', 'hares', 'pikas', 'lagomorphs'), ('Perissodactyla', 25, 'odd toed ungulates'),
+  ('Proboscidea', 30, 'elephants'), ('Sirenia', 30, 'sea cows', 'manatees', 'sirenians'), ('Monotremata', 30, 'monotremes'),
+  ('Eulipotyphla', 45, 'insectivores', 'insectivora', 'shrews', 'hedgehogs', 'moles'), ('Pholidota', 45, 'pangolins'),
+  ('Pilosa', 50, 'anteaters', 'sloths', 'xenarthra'), ('Cingulata', 55, 'armadillos'), ('Diprotodontia', 50, 'kangaroos', 'koalas', 'wombats', 'possums'),
+  ('Dasyuromorphia', 60, 'dasyurids', 'quolls', 'tasmanian devils'), ('Didelphimorphia', 60, 'opossums'), ('Hyracoidea', 60, 'hyraxes'),
+  ('Tubulidentata', 60, 'aardvark', 'aardvarks'), ('Peramelemorphia', 70, 'bandicoots', 'bilbies'), ('Macroscelidea', 70, 'elephant shrews', 'sengis'),
+  ('Afrosoricida', 75, 'tenrecs', 'golden moles'), ('Scandentia', 75, 'treeshrews', 'tree shrews'), ('Dermoptera', 80, 'colugos', 'flying lemurs'),
+  ('Notoryctemorphia', 85, 'marsupial moles'), ('Microbiotheria', 90, 'monito del monte'), ('Paucituberculata', 90, 'shrew opossums'))
+q('p060', 'Name a living species of zebra.', ['mammals'],
+  ('Plains zebra', 5, 'common zebra', 'burchells zebra', 'zebra', 'Equus quagga'), ('Grévy’s zebra', 25, 'grevys zebra', 'imperial zebra', 'Equus grevyi'),
+  ('Mountain zebra', 30, 'cape mountain zebra', 'hartmanns mountain zebra', 'Equus zebra'))
+q('p061', 'Name a living species of crane (family Gruidae).', ['birds'],
+  ('Common crane', 5, 'eurasian crane', 'Grus grus'), ('Red-crowned crane', 15, 'japanese crane', 'manchurian crane', 'Grus japonensis'),
+  ('Whooping crane', 15, 'Grus americana'), ('Sandhill crane', 15, 'Antigone canadensis'), ('Grey crowned crane', 20, 'crowned crane', 'Balearica regulorum'),
+  ('Sarus crane', 30, 'Antigone antigone'), ('Demoiselle crane', 35, 'Anthropoides virgo', 'Grus virgo'), ('Black crowned crane', 40, 'Balearica pavonina'),
+  ('Siberian crane', 40, 'Leucogeranus leucogeranus'), ('Blue crane', 45, 'stanley crane', 'Anthropoides paradiseus'), ('Brolga', 45, 'Antigone rubicunda'),
+  ('Wattled crane', 55, 'Bugeranus carunculatus'), ('Black-necked crane', 60, 'Grus nigricollis'), ('Hooded crane', 65, 'Grus monacha'),
+  ('White-naped crane', 65, 'Antigone vipio'))
+q('p062', 'Name an owl species that breeds in Europe.', ['birds'],
+  ('Barn owl', 5, 'Tyto alba'), ('Tawny owl', 5, 'Strix aluco'), ('Little owl', 15, 'Athene noctua'), ('Eurasian eagle-owl', 15, 'eagle owl', 'Bubo bubo'),
+  ('Snowy owl', 20, 'Bubo scandiacus'), ('Long-eared owl', 20, 'Asio otus'), ('Short-eared owl', 25, 'Asio flammeus'),
+  ('Eurasian scops owl', 35, 'scops owl', 'Otus scops'), ('Great grey owl', 40, 'great gray owl', 'Strix nebulosa'), ('Ural owl', 50, 'Strix uralensis'),
+  ('Tengmalm’s owl', 50, 'tengmalms owl', 'boreal owl', 'Aegolius funereus'), ('Eurasian pygmy owl', 50, 'pygmy owl', 'Glaucidium passerinum'),
+  ('Northern hawk-owl', 60, 'hawk owl', 'Surnia ulula'), ('Cyprus scops owl', 85, 'Otus cyprius'))
+q('p063', 'Name a living species of otter.', ['mammals'],
+  ('Eurasian otter', 5, 'european otter', 'otter', 'Lutra lutra'), ('Sea otter', 5, 'Enhydra lutris'), ('Giant otter', 20, 'giant river otter', 'Pteronura brasiliensis'),
+  ('North American river otter', 20, 'river otter', 'Lontra canadensis'), ('Asian small-clawed otter', 35, 'small clawed otter', 'Aonyx cinereus'),
+  ('Smooth-coated otter', 50, 'Lutrogale perspicillata'), ('African clawless otter', 50, 'cape clawless otter', 'Aonyx capensis'),
+  ('Neotropical otter', 60, 'neotropical river otter', 'Lontra longicaudis'), ('Spotted-necked otter', 65, 'speckle throated otter', 'Hydrictis maculicollis'),
+  ('Marine otter', 70, 'chungungo', 'Lontra felina'), ('Southern river otter', 75, 'huillin', 'Lontra provocax'), ('Congo clawless otter', 80, 'Aonyx congicus'),
+  ('Hairy-nosed otter', 80, 'Lutra sumatrana'))
+q('p064', 'Name a living species of tuna in the genus Thunnus.', ['fish', 'marine'],
+  ('Atlantic bluefin tuna', 10, 'bluefin', 'bluefin tuna', 'northern bluefin', 'Thunnus thynnus'), ('Yellowfin tuna', 10, 'yellowfin', 'ahi', 'Thunnus albacares'),
+  ('Albacore', 15, 'albacore tuna', 'longfin tuna', 'Thunnus alalunga'), ('Bigeye tuna', 25, 'bigeye', 'Thunnus obesus'),
+  ('Pacific bluefin tuna', 30, 'Thunnus orientalis'), ('Southern bluefin tuna', 40, 'Thunnus maccoyii'),
+  ('Blackfin tuna', 60, 'Thunnus atlanticus'), ('Longtail tuna', 65, 'northern bluefin tuna of australia', 'tongol', 'Thunnus tonggol'))
+q('p065', 'Name a living species of lungfish.', ['fish', 'evolution'],
+  ('Australian lungfish', 15, 'queensland lungfish', 'Neoceratodus forsteri'), ('South American lungfish', 25, 'Lepidosiren paradoxa'),
+  ('Marbled lungfish', 40, 'african lungfish', 'Protopterus aethiopicus'), ('West African lungfish', 55, 'Protopterus annectens'),
+  ('Spotted African lungfish', 70, 'slender lungfish', 'Protopterus dolloi'), ('Gilled African lungfish', 75, 'Protopterus amphibius'))
+q('p066', 'Name a woman who won the Nobel Prize in Physiology or Medicine, 1901–2025.', ['science'],
+  ('Barbara McClintock', 20, 'mcclintock'), ('Tu Youyou', 30, 'youyou tu'), ('Katalin Karikó', 30, 'kariko', 'katalin kariko'),
+  ('Gerty Cori', 40, 'cori', 'gerty theresa cori'), ('Rita Levi-Montalcini', 40, 'levi montalcini'), ('Christiane Nüsslein-Volhard', 40, 'nusslein volhard', 'christiane nusslein volhard'),
+  ('Françoise Barré-Sinoussi', 45, 'barre sinoussi', 'francoise barre sinoussi'), ('Elizabeth Blackburn', 45, 'blackburn'), ('May-Britt Moser', 45, 'moser', 'may britt moser'),
+  ('Gertrude Elion', 55, 'elion', 'gertrude b elion'), ('Rosalyn Yalow', 55, 'yalow', 'rosalyn sussman yalow'), ('Carol Greider', 55, 'greider'),
+  ('Linda Buck', 60, 'buck'), ('Mary Brunkow', 70, 'brunkow', 'mary e brunkow'))
+q('p067', 'Name one of the eight main ranks of biological classification.', ['classification'],
+  ('Species', 5), ('Genus', 5, 'genera'), ('Family', 5), ('Order', 10), ('Class', 10), ('Kingdom', 10),
+  ('Phylum', 20, 'division', 'phyla'), ('Domain', 40, 'empire', 'superkingdom'))
+q('p068', 'Name a scientist who rediscovered Mendel’s laws of inheritance in 1900.', ['evolution', 'tough'],
+  ('Hugo de Vries', 30, 'de vries'), ('Carl Correns', 50, 'correns'), ('Erich von Tschermak', 60, 'tschermak', 'von tschermak'))
+q('p069', 'Name one of the seven pea-plant traits Gregor Mendel studied.', ['evolution', 'plants'],
+  ('Flower colour', 10, 'flower color', 'petal colour'), ('Seed shape', 15, 'pea shape', 'round or wrinkled', 'seed form'),
+  ('Seed colour', 15, 'seed color', 'pea colour', 'yellow or green seeds'), ('Stem length', 20, 'plant height', 'height', 'tall or short', 'stem height'),
+  ('Pod shape', 35, 'pod form'), ('Pod colour', 35, 'pod color'), ('Flower position', 45, 'flower location', 'axial or terminal'))
+q('p070', 'Name a living species of hyena (family Hyaenidae).', ['mammals'],
+  ('Spotted hyena', 5, 'laughing hyena', 'hyena', 'Crocuta crocuta'), ('Striped hyena', 20, 'Hyaena hyaena'),
+  ('Brown hyena', 30, 'strandwolf', 'Parahyaena brunnea'), ('Aardwolf', 50, 'Proteles cristatus'))
+
+
+q('p071', 'Name a fish in the salmon and trout genus Oncorhynchus.', ['fish'],
+  ('Chinook salmon', 10, 'chinook', 'king salmon', 'Oncorhynchus tshawytscha'), ('Sockeye salmon', 10, 'sockeye', 'red salmon', 'kokanee', 'Oncorhynchus nerka'),
+  ('Rainbow trout', 10, 'steelhead', 'rainbow', 'Oncorhynchus mykiss'), ('Coho salmon', 20, 'coho', 'silver salmon', 'Oncorhynchus kisutch'),
+  ('Pink salmon', 25, 'humpback salmon', 'humpy', 'Oncorhynchus gorbuscha'), ('Chum salmon', 30, 'dog salmon', 'keta', 'Oncorhynchus keta'),
+  ('Cutthroat trout', 40, 'cutthroat', 'Oncorhynchus clarkii'), ('Masu salmon', 55, 'cherry salmon', 'yamame', 'amago', 'Oncorhynchus masou'),
+  ('Gila trout', 75, 'Oncorhynchus gilae'), ('Apache trout', 80, 'Oncorhynchus apache'), ('Mexican golden trout', 85, 'Oncorhynchus chrysogaster'),
+  ('Biwa trout', 85, 'Oncorhynchus rhodurus'))
+q('p072', 'Name a living species of pangolin.', ['mammals'],
+  ('Chinese pangolin', 15, 'Manis pentadactyla'), ('Sunda pangolin', 25, 'malayan pangolin', 'javan pangolin', 'Manis javanica'),
+  ('Indian pangolin', 25, 'thick tailed pangolin', 'Manis crassicaudata'), ('Giant pangolin', 30, 'Smutsia gigantea'),
+  ('Ground pangolin', 35, 'temmincks pangolin', 'cape pangolin', 'Smutsia temminckii'), ('Philippine pangolin', 45, 'Manis culionensis'),
+  ('White-bellied pangolin', 55, 'tree pangolin', 'Phataginus tricuspis'), ('Black-bellied pangolin', 60, 'long tailed pangolin', 'Phataginus tetradactyla'))
+q('p073', 'Name a living species of tapir.', ['mammals'],
+  ('South American tapir', 10, 'lowland tapir', 'brazilian tapir', 'Tapirus terrestris'), ('Malayan tapir', 15, 'asian tapir', 'Tapirus indicus'),
+  ('Baird’s tapir', 30, 'bairds tapir', 'central american tapir', 'Tapirus bairdii'), ('Mountain tapir', 40, 'woolly tapir', 'andean tapir', 'Tapirus pinchaque'),
+  ('Kabomani tapir', 85, 'little black tapir', 'Tapirus kabomani'))
+q('p074', 'Name a school or university Charles Darwin studied at.', ['education'],
+  ('University of Cambridge', 10, 'cambridge', 'christs college', 'christ s college cambridge'),
+  ('University of Edinburgh', 20, 'edinburgh', 'edinburgh university'),
+  ('Shrewsbury School', 55, 'shrewsbury'))
+q('p075', 'Name a living species of sloth.', ['mammals'],
+  ('Brown-throated sloth', 15, 'brown throated three toed sloth', 'three toed sloth', 'Bradypus variegatus'),
+  ('Linnaeus’s two-toed sloth', 15, 'two toed sloth', 'southern two toed sloth', 'linnaeuss two toed sloth', 'Choloepus didactylus'),
+  ('Hoffmann’s two-toed sloth', 30, 'hoffmanns two toed sloth', 'Choloepus hoffmanni'), ('Pale-throated sloth', 45, 'pale throated three toed sloth', 'Bradypus tridactylus'),
+  ('Maned sloth', 55, 'maned three toed sloth', 'Bradypus torquatus'), ('Pygmy three-toed sloth', 60, 'pygmy sloth', 'Bradypus pygmaeus'))
+q('p076', 'Name a living species of puffin.', ['birds'],
+  ('Atlantic puffin', 5, 'common puffin', 'puffin', 'Fratercula arctica'), ('Tufted puffin', 30, 'Fratercula cirrhata'),
+  ('Horned puffin', 35, 'Fratercula corniculata'))
+
+# The variety rule reads 'tough' from themes; strip helper tags that are not real themes.
+for p in P:
+    p['themes'] = [t for t in p['themes'] if t != 'tough-no']
+
+M = []  # map rounds
+def mp(id, map, text, themes, ll=None, name=None, countries=None, view=None):
+    m = {'id': id, 'map': map, 'q': text, 'themes': themes}
+    if ll: m['ll'] = ll; m['name'] = name
+    if countries: m['countries'] = countries
+    if view: m['view'] = view
+    M.append(m)
+
+mp('m01', 'asia', 'Pin any country where wild snow leopards live.', ['mammals'], countries={'China': 5, 'Nepal': 10, 'India': 15, 'Mongolia': 25, 'Bhutan': 35, 'Pakistan': 35, 'Afghanistan': 45, 'Kyrgyzstan': 50, 'Tajikistan': 55, 'Russia': 60, 'Kazakhstan': 65, 'Uzbekistan': 80})
+mp('m02', 'europe', 'Drop a pin on Down House, Darwin’s home for forty years.', ['naturalists'], ll=[51.331, 0.053], name='Down House, Kent')
+mp('m03', 'americas', 'Pin any country that holds part of the Amazon rainforest.', ['habitats'], countries={'Brazil': 5, 'Peru': 10, 'Colombia': 15, 'Bolivia': 25, 'Ecuador': 25, 'Venezuela': 35, 'Guyana': 50, 'Suriname': 55, 'France': 70})
+mp('m04', 'africa', 'Drop a pin on Olduvai Gorge, the “Cradle of Mankind”.', ['evolution'], ll=[-2.993, 35.352], name='Olduvai Gorge, Tanzania')
+mp('m05', 'world', 'Pin any country where wild polar bears live.', ['mammals'], countries={'Canada': 5, 'Greenland': 15, 'Russia': 20, 'United States': 25, 'Norway': 35})
+mp('m06', 'americas', 'Drop a pin on the Burgess Shale fossil site.', ['fossils'], ll=[51.43, -116.47], name='Burgess Shale, Canada')
+mp('m07', 'africa', 'Pin any country where wild mountain gorillas live.', ['mammals'], countries={'Rwanda': 10, 'Uganda': 20, 'DR Congo': 30})
+mp('m08', 'oceania', 'Drop a pin on Komodo, home island of the Komodo dragon.', ['reptiles'], ll=[-8.55, 119.49], name='Komodo, Indonesia')
+mp('m09', 'world', 'Pin any present-day country where Darwin went ashore on the Beagle voyage, other than England.', ['naturalists', 'expeditions'], countries={'Ecuador': 5, 'Brazil': 15, 'Argentina': 15, 'Chile': 20, 'Australia': 25, 'New Zealand': 35, 'South Africa': 40, 'Peru': 45, 'Uruguay': 50, 'Cape Verde': 60, 'Mauritius': 65, 'France': 70, 'Portugal': 75, 'Saint Helena': 80})
+mp('m10', 'europe', 'Drop a pin on the Messel Pit fossil site.', ['fossils'], ll=[49.917, 8.757], name='Messel Pit, Germany')
+mp('m11', 'oceania', 'Pin any country where a kangaroo or tree-kangaroo is native.', ['mammals'], countries={'Australia': 5, 'Papua New Guinea': 40, 'Indonesia': 70})
+mp('m12', 'africa', 'Drop a pin on the Okavango Delta.', ['habitats'], ll=[-19.3, 22.9], name='Okavango Delta, Botswana')
+mp('m13', 'world', 'Pin any one of the 17 “megadiverse” countries named by Conservation International.', ['records'], countries={'Brazil': 5, 'Australia': 10, 'Indonesia': 10, 'Madagascar': 15, 'Colombia': 15, 'Mexico': 20, 'Ecuador': 20, 'Peru': 20, 'China': 25, 'India': 25, 'United States': 30, 'Papua New Guinea': 35, 'Malaysia': 40, 'Philippines': 40, 'South Africa': 40, 'Venezuela': 45, 'DR Congo': 45})
+mp('m14', 'asia', 'Drop a pin on Lake Baikal, the world’s deepest lake.', ['habitats'], ll=[53.5, 108.0], name='Lake Baikal, Russia')
+mp('m15', 'africa', 'Pin any country with a shore on Lake Victoria.', ['habitats'], countries={'Tanzania': 10, 'Uganda': 10, 'Kenya': 15})
+mp('m16', 'europe', 'Drop a pin on Uppsala, where Linnaeus taught and kept his garden.', ['naturalists'], ll=[59.858, 17.639], name='Uppsala, Sweden')
+
+R = []  # mysteries: clues hardest first
+def my(id, name, kind, al, *clues): R.append({'id': id, 'name': name, 'kind': kind, 'al': list(al), 'clues': list(clues)})
+
+my('r01', 'Alfred Russel Wallace', 'naturalist', ['wallace', 'alfred wallace', 'a r wallace'],
+   'Lost almost his whole collection when his ship burned and sank in 1852.',
+   'Spent eight years collecting in the Malay Archipelago.',
+   'A line dividing Asian and Australian fauna is named after him.',
+   'Sent Darwin a letter from Ternate in 1858 that hurried along the Origin of Species.',
+   'Co-discoverer of evolution by natural selection.')
+my('r02', 'Coelacanth', 'species', ['coelacanths', 'latimeria', 'latimeria chalumnae', 'west indian ocean coelacanth', 'indonesian coelacanth'],
+   'Its notochord stays a fluid-filled tube for life.',
+   'A second species was found in an Indonesian fish market in 1997.',
+   'Marjorie Courtenay-Latimer spotted one in a trawler’s catch in 1938.',
+   'A lobe-finned fish once thought to have died out 66 million years ago.',
+   'The most famous “living fossil”, rediscovered off South Africa.')
+my('r03', 'Dippy', 'specimen', ['dippy the dinosaur', 'diplodocus', 'diplodocus carnegii', 'dippy the diplodocus'],
+   'Andrew Carnegie sent copies to the rulers of several countries.',
+   'The original is in a museum in Pittsburgh.',
+   'A London copy toured England, Scotland, Wales and Northern Ireland from 2018.',
+   'Stood in the Hintze Hall of London’s Natural History Museum until 2017.',
+   'A plaster cast of a long-necked sauropod, Diplodocus carnegii.')
+my('r04', 'Maria Sibylla Merian', 'naturalist', ['merian', 'maria merian', 'sibylla merian'],
+   'Born in Frankfurt in 1647 to an engraver’s family.',
+   'Sailed to Surinam with her daughter in 1699 to study insects.',
+   'Published Metamorphosis insectorum Surinamensium in 1705.',
+   'Showed that caterpillars and butterflies were one animal, and drew their host plants.',
+   'German-born naturalist and artist who once featured on the 500 Deutsche Mark note.')
+my('r05', 'Challenger expedition', 'expedition', ['hms challenger', 'challenger', 'the challenger expedition'],
+   'Its report ran to 50 volumes and took 23 years to publish.',
+   'Charles Wyville Thomson was its chief scientist.',
+   'Took a sounding of more than 8 km in the Mariana Trench.',
+   'Sailed round the world from 1872 to 1876.',
+   'A Royal Navy corvette that founded the science of oceanography.')
+my('r06', 'Thylacine', 'species', ['tasmanian tiger', 'tasmanian wolf', 'thylacinus cynocephalus'],
+   'Could open its jaws unusually wide.',
+   'Disappeared from mainland Australia about 3,000 years ago.',
+   'Its last known individual, often called Benjamin, died in Hobart Zoo in 1936.',
+   'A striped marsupial predator.',
+   'Also called the Tasmanian tiger.')
+my('r07', 'Sue', 'specimen', ['sue the t rex', 'sue the trex', 'fmnh pr 2081', 'sue tyrannosaurus'],
+   'Catalogue number FMNH PR 2081.',
+   'Sold at auction at Sotheby’s in 1997 for more than 8 million US dollars.',
+   'Found in South Dakota in 1990 by Sue Hendrickson.',
+   'On show at the Field Museum in Chicago.',
+   'One of the largest and most complete Tyrannosaurus rex skeletons.')
+my('r08', 'Carl Linnaeus', 'naturalist', ['linnaeus', 'carl von linne', 'carl von linné', 'linne', 'carolus linnaeus'],
+   'Travelled through Lapland in 1732 and wrote it up as Flora Lapponica.',
+   'Professor of medicine and botany at Uppsala.',
+   'His Species Plantarum of 1753 is the starting point for naming plants.',
+   'Published Systema Naturae, first in 1735.',
+   'The father of modern taxonomy, who popularised two-part scientific names.')
+my('r09', 'Dodo', 'species', ['raphus cucullatus', 'dodos', 'the dodo'],
+   'Its closest living relative is the Nicobar pigeon.',
+   'Dutch sailors first described it in 1598.',
+   'Oxford’s Museum of Natural History has the only surviving soft tissue, a head and a foot.',
+   'A large flightless bird of Mauritius, gone by about 1681.',
+   'A byword for extinction, and a character in Alice’s Adventures in Wonderland.')
+my('r10', 'Lucy', 'specimen', ['al 288 1', 'al 288-1', 'dinkinesh', 'australopithecus afarensis'],
+   'Catalogue number AL 288-1.',
+   'Known in Amharic as Dinkinesh, “you are marvellous”.',
+   'Found at Hadar, Ethiopia, in 1974 by Donald Johanson’s team.',
+   'Named after a Beatles song played at the camp that night.',
+   'A 3.2-million-year-old Australopithecus afarensis skeleton.')
+my('r11', 'David Attenborough', 'naturalist', ['attenborough', 'sir david attenborough', 'david attenborough'],
+   'Was controller of BBC Two in the 1960s and brought colour television to it.',
+   'His first big series, Zoo Quest, began in 1954.',
+   'An echidna, a carnivorous plant and a dinosaur are among the species named after him.',
+   'Presented Life on Earth, The Blue Planet and Planet Earth.',
+   'The voice of the world’s best-known nature documentaries, born in 1926.')
+my('r12', 'Axolotl', 'species', ['ambystoma mexicanum', 'mexican walking fish', 'axolotls'],
+   'Its genome is about ten times the size of ours.',
+   'Can regrow limbs, parts of its heart and even its spinal cord.',
+   'Keeps its larval gills for life, a trait called neoteny.',
+   'Wild ones survive only in the canals of Xochimilco, Mexico City.',
+   'A smiling pink-gilled salamander, often called a Mexican walking fish.')
+my('r13', 'Lewis and Clark Expedition', 'expedition', ['lewis and clark', 'corps of discovery', 'lewis & clark'],
+   'Described more than 170 plants and over 120 animals new to science.',
+   'A Shoshone woman, Sacagawea, travelled with them as an interpreter.',
+   'Sent by President Jefferson after the Louisiana Purchase.',
+   'Crossed North America to the Pacific and back between 1804 and 1806.',
+   'Officially the Corps of Discovery.')
+my('r14', 'Hope the blue whale', 'specimen', ['hope', 'hope the whale', 'blue whale skeleton', 'hope blue whale'],
+   'Stranded in Wexford Harbour, Ireland, in 1891.',
+   'Bought by the museum for £250.',
+   'Hung in the Mammals Hall for decades with a life-size model beneath it.',
+   'Took the place of Dippy in the Hintze Hall in 2017.',
+   'A 25-metre skeleton diving from the ceiling of London’s Natural History Museum.')
+
+root = pathlib.Path(__file__).resolve().parent.parent
+out = root / 'bank.json'
+old = json.loads(out.read_text()) if out.exists() else {}
+bank = {'prompts': P, 'maps': M, 'mysteries': R, 'frozen': old.get('frozen', [])}
+out.write_text(json.dumps(bank, ensure_ascii=False, indent=1))
+print(len(P), 'prompts,', len(M), 'maps,', len(R), 'mysteries,', len(bank['frozen']), 'frozen stages')

@@ -1,0 +1,6487 @@
+{
+ "prompts": [
+  {
+   "id": "p001",
+   "q": "Name a living species of great ape.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Chimpanzee",
+     "p": 5,
+     "al": [
+      "chimp",
+      "common chimpanzee",
+      "Pan troglodytes"
+     ]
+    },
+    {
+     "n": "Western gorilla",
+     "p": 10,
+     "al": [
+      "gorilla",
+      "western lowland gorilla",
+      "cross river gorilla",
+      "Gorilla gorilla"
+     ]
+    },
+    {
+     "n": "Bornean orangutan",
+     "p": 15,
+     "al": [
+      "orangutan",
+      "orang utan",
+      "orang-utan",
+      "Pongo pygmaeus"
+     ]
+    },
+    {
+     "n": "Bonobo",
+     "p": 25,
+     "al": [
+      "pygmy chimpanzee",
+      "Pan paniscus"
+     ]
+    },
+    {
+     "n": "Eastern gorilla",
+     "p": 35,
+     "al": [
+      "mountain gorilla",
+      "grauers gorilla",
+      "eastern lowland gorilla",
+      "Gorilla beringei"
+     ]
+    },
+    {
+     "n": "Sumatran orangutan",
+     "p": 45,
+     "al": [
+      "Pongo abelii"
+     ]
+    },
+    {
+     "n": "Human",
+     "p": 60,
+     "al": [
+      "humans",
+      "Homo sapiens",
+      "people",
+      "us"
+     ]
+    },
+    {
+     "n": "Tapanuli orangutan",
+     "p": 90,
+     "al": [
+      "Pongo tapanuliensis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p002",
+   "q": "Name a living species of penguin.",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Emperor penguin",
+     "p": 5,
+     "al": [
+      "emperor",
+      "Aptenodytes forsteri"
+     ]
+    },
+    {
+     "n": "King penguin",
+     "p": 10,
+     "al": [
+      "king",
+      "Aptenodytes patagonicus"
+     ]
+    },
+    {
+     "n": "Adélie penguin",
+     "p": 25,
+     "al": [
+      "adelie",
+      "Pygoscelis adeliae"
+     ]
+    },
+    {
+     "n": "Gentoo penguin",
+     "p": 25,
+     "al": [
+      "gentoo",
+      "Pygoscelis papua"
+     ]
+    },
+    {
+     "n": "African penguin",
+     "p": 30,
+     "al": [
+      "jackass penguin",
+      "black footed penguin",
+      "cape penguin",
+      "Spheniscus demersus"
+     ]
+    },
+    {
+     "n": "Chinstrap penguin",
+     "p": 35,
+     "al": [
+      "chinstrap",
+      "Pygoscelis antarcticus"
+     ]
+    },
+    {
+     "n": "Galápagos penguin",
+     "p": 35,
+     "al": [
+      "galapagos",
+      "Spheniscus mendiculus"
+     ]
+    },
+    {
+     "n": "Little penguin",
+     "p": 35,
+     "al": [
+      "little blue penguin",
+      "blue penguin",
+      "fairy penguin",
+      "white flippered penguin",
+      "korora",
+      "Eudyptula minor"
+     ]
+    },
+    {
+     "n": "Humboldt penguin",
+     "p": 40,
+     "al": [
+      "humboldt",
+      "peruvian penguin",
+      "Spheniscus humboldti"
+     ]
+    },
+    {
+     "n": "Magellanic penguin",
+     "p": 40,
+     "al": [
+      "magellanic",
+      "Spheniscus magellanicus"
+     ]
+    },
+    {
+     "n": "Macaroni penguin",
+     "p": 40,
+     "al": [
+      "macaroni",
+      "Eudyptes chrysolophus"
+     ]
+    },
+    {
+     "n": "Rockhopper penguin",
+     "p": 45,
+     "al": [
+      "rockhopper",
+      "southern rockhopper",
+      "northern rockhopper",
+      "eastern rockhopper",
+      "Eudyptes chrysocome",
+      "Eudyptes moseleyi"
+     ]
+    },
+    {
+     "n": "Yellow-eyed penguin",
+     "p": 65,
+     "al": [
+      "yellow eyed",
+      "hoiho",
+      "Megadyptes antipodes"
+     ]
+    },
+    {
+     "n": "Royal penguin",
+     "p": 70,
+     "al": [
+      "Eudyptes schlegeli"
+     ]
+    },
+    {
+     "n": "Fiordland penguin",
+     "p": 75,
+     "al": [
+      "fiordland crested penguin",
+      "tawaki",
+      "Eudyptes pachyrhynchus"
+     ]
+    },
+    {
+     "n": "Snares penguin",
+     "p": 85,
+     "al": [
+      "snares crested penguin",
+      "Eudyptes robustus"
+     ]
+    },
+    {
+     "n": "Erect-crested penguin",
+     "p": 85,
+     "al": [
+      "erect crested",
+      "Eudyptes sclateri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p003",
+   "q": "Name a living species of bear.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Brown bear",
+     "p": 5,
+     "al": [
+      "grizzly",
+      "grizzly bear",
+      "kodiak bear",
+      "Ursus arctos"
+     ]
+    },
+    {
+     "n": "Polar bear",
+     "p": 5,
+     "al": [
+      "Ursus maritimus"
+     ]
+    },
+    {
+     "n": "Giant panda",
+     "p": 10,
+     "al": [
+      "panda",
+      "panda bear",
+      "Ailuropoda melanoleuca"
+     ]
+    },
+    {
+     "n": "American black bear",
+     "p": 15,
+     "al": [
+      "black bear",
+      "Ursus americanus"
+     ]
+    },
+    {
+     "n": "Sun bear",
+     "p": 35,
+     "al": [
+      "malayan sun bear",
+      "Helarctos malayanus"
+     ]
+    },
+    {
+     "n": "Spectacled bear",
+     "p": 40,
+     "al": [
+      "andean bear",
+      "Tremarctos ornatus"
+     ]
+    },
+    {
+     "n": "Sloth bear",
+     "p": 45,
+     "al": [
+      "Melursus ursinus"
+     ]
+    },
+    {
+     "n": "Asian black bear",
+     "p": 55,
+     "al": [
+      "moon bear",
+      "asiatic black bear",
+      "Ursus thibetanus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p004",
+   "q": "Name a geological period that ended with one of the “Big Five” mass extinctions.",
+   "themes": [
+    "extinction"
+   ],
+   "a": [
+    {
+     "n": "Cretaceous",
+     "p": 5,
+     "al": [
+      "end cretaceous",
+      "k pg",
+      "kt"
+     ]
+    },
+    {
+     "n": "Permian",
+     "p": 15,
+     "al": [
+      "end permian",
+      "great dying"
+     ]
+    },
+    {
+     "n": "Triassic",
+     "p": 30,
+     "al": [
+      "end triassic"
+     ]
+    },
+    {
+     "n": "Devonian",
+     "p": 45,
+     "al": [
+      "late devonian"
+     ]
+    },
+    {
+     "n": "Ordovician",
+     "p": 55,
+     "al": [
+      "end ordovician"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p005",
+   "q": "Name a living species of rhinoceros.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "White rhinoceros",
+     "p": 5,
+     "al": [
+      "white rhino",
+      "square lipped rhinoceros",
+      "Ceratotherium simum"
+     ]
+    },
+    {
+     "n": "Black rhinoceros",
+     "p": 10,
+     "al": [
+      "black rhino",
+      "hook lipped rhinoceros",
+      "Diceros bicornis"
+     ]
+    },
+    {
+     "n": "Indian rhinoceros",
+     "p": 25,
+     "al": [
+      "indian rhino",
+      "greater one horned rhinoceros",
+      "one horned rhino",
+      "Rhinoceros unicornis"
+     ]
+    },
+    {
+     "n": "Sumatran rhinoceros",
+     "p": 45,
+     "al": [
+      "sumatran rhino",
+      "hairy rhinoceros",
+      "Dicerorhinus sumatrensis"
+     ]
+    },
+    {
+     "n": "Javan rhinoceros",
+     "p": 55,
+     "al": [
+      "javan rhino",
+      "lesser one horned rhinoceros",
+      "Rhinoceros sondaicus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p006",
+   "q": "Name a living species of the big-cat genus Panthera.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Lion",
+     "p": 5,
+     "al": [
+      "Panthera leo"
+     ]
+    },
+    {
+     "n": "Tiger",
+     "p": 5,
+     "al": [
+      "Panthera tigris"
+     ]
+    },
+    {
+     "n": "Leopard",
+     "p": 15,
+     "al": [
+      "panther",
+      "Panthera pardus"
+     ]
+    },
+    {
+     "n": "Jaguar",
+     "p": 20,
+     "al": [
+      "Panthera onca"
+     ]
+    },
+    {
+     "n": "Snow leopard",
+     "p": 40,
+     "al": [
+      "ounce",
+      "Panthera uncia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p007",
+   "q": "Name a living monotreme (an egg-laying mammal).",
+   "themes": [
+    "mammals",
+    "evolution"
+   ],
+   "a": [
+    {
+     "n": "Platypus",
+     "p": 5,
+     "al": [
+      "duck billed platypus",
+      "Ornithorhynchus anatinus"
+     ]
+    },
+    {
+     "n": "Short-beaked echidna",
+     "p": 15,
+     "al": [
+      "echidna",
+      "spiny anteater",
+      "Tachyglossus aculeatus"
+     ]
+    },
+    {
+     "n": "Western long-beaked echidna",
+     "p": 60,
+     "al": [
+      "Zaglossus bruijni",
+      "long beaked echidna"
+     ]
+    },
+    {
+     "n": "Eastern long-beaked echidna",
+     "p": 65,
+     "al": [
+      "Zaglossus bartoni"
+     ]
+    },
+    {
+     "n": "Sir David’s long-beaked echidna",
+     "p": 80,
+     "al": [
+      "attenboroughs echidna",
+      "attenborough s long beaked echidna",
+      "sir davids echidna",
+      "Zaglossus attenboroughi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p008",
+   "q": "Name a living species of elephant.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "African bush elephant",
+     "p": 5,
+     "al": [
+      "african elephant",
+      "savanna elephant",
+      "african savanna elephant",
+      "Loxodonta africana"
+     ]
+    },
+    {
+     "n": "Asian elephant",
+     "p": 10,
+     "al": [
+      "indian elephant",
+      "Elephas maximus"
+     ]
+    },
+    {
+     "n": "African forest elephant",
+     "p": 35,
+     "al": [
+      "forest elephant",
+      "Loxodonta cyclotis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p009",
+   "q": "Name a living member of the camel family, Camelidae.",
+   "themes": [
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Dromedary",
+     "p": 5,
+     "al": [
+      "arabian camel",
+      "one humped camel",
+      "camel",
+      "Camelus dromedarius"
+     ]
+    },
+    {
+     "n": "Bactrian camel",
+     "p": 10,
+     "al": [
+      "two humped camel",
+      "Camelus bactrianus"
+     ]
+    },
+    {
+     "n": "Llama",
+     "p": 10,
+     "al": [
+      "Lama glama"
+     ]
+    },
+    {
+     "n": "Alpaca",
+     "p": 15,
+     "al": [
+      "Vicugna pacos",
+      "Lama pacos"
+     ]
+    },
+    {
+     "n": "Vicuña",
+     "p": 35,
+     "al": [
+      "vicuna",
+      "Vicugna vicugna"
+     ]
+    },
+    {
+     "n": "Guanaco",
+     "p": 40,
+     "al": [
+      "Lama guanicoe"
+     ]
+    },
+    {
+     "n": "Wild Bactrian camel",
+     "p": 70,
+     "al": [
+      "wild camel",
+      "Camelus ferus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p010",
+   "q": "Name a living ratite (the flightless bird group that includes the ostrich).",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Ostrich",
+     "p": 5,
+     "al": [
+      "common ostrich",
+      "somali ostrich",
+      "Struthio camelus"
+     ]
+    },
+    {
+     "n": "Emu",
+     "p": 5,
+     "al": [
+      "Dromaius novaehollandiae"
+     ]
+    },
+    {
+     "n": "Southern cassowary",
+     "p": 15,
+     "al": [
+      "cassowary",
+      "Casuarius casuarius"
+     ]
+    },
+    {
+     "n": "Kiwi",
+     "p": 15,
+     "al": [
+      "brown kiwi",
+      "spotted kiwi",
+      "Apteryx"
+     ]
+    },
+    {
+     "n": "Greater rhea",
+     "p": 20,
+     "al": [
+      "rhea",
+      "american rhea",
+      "Rhea americana"
+     ]
+    },
+    {
+     "n": "Darwin’s rhea",
+     "p": 50,
+     "al": [
+      "lesser rhea",
+      "darwins rhea",
+      "puna rhea",
+      "Rhea pennata"
+     ]
+    },
+    {
+     "n": "Northern cassowary",
+     "p": 70,
+     "al": [
+      "Casuarius unappendiculatus"
+     ]
+    },
+    {
+     "n": "Dwarf cassowary",
+     "p": 75,
+     "al": [
+      "Casuarius bennetti"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p011",
+   "q": "Name a member of the crow family, Corvidae, that breeds in Europe.",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Carrion crow",
+     "p": 5,
+     "al": [
+      "crow",
+      "Corvus corone"
+     ]
+    },
+    {
+     "n": "Eurasian magpie",
+     "p": 5,
+     "al": [
+      "magpie",
+      "Pica pica"
+     ]
+    },
+    {
+     "n": "Common raven",
+     "p": 10,
+     "al": [
+      "raven",
+      "Corvus corax"
+     ]
+    },
+    {
+     "n": "Western jackdaw",
+     "p": 15,
+     "al": [
+      "jackdaw",
+      "Coloeus monedula",
+      "Corvus monedula"
+     ]
+    },
+    {
+     "n": "Rook",
+     "p": 15,
+     "al": [
+      "Corvus frugilegus"
+     ]
+    },
+    {
+     "n": "Eurasian jay",
+     "p": 20,
+     "al": [
+      "jay",
+      "Garrulus glandarius"
+     ]
+    },
+    {
+     "n": "Hooded crow",
+     "p": 30,
+     "al": [
+      "hoodie",
+      "Corvus cornix"
+     ]
+    },
+    {
+     "n": "Red-billed chough",
+     "p": 40,
+     "al": [
+      "chough",
+      "Pyrrhocorax pyrrhocorax"
+     ]
+    },
+    {
+     "n": "Alpine chough",
+     "p": 50,
+     "al": [
+      "yellow billed chough",
+      "Pyrrhocorax graculus"
+     ]
+    },
+    {
+     "n": "Spotted nutcracker",
+     "p": 55,
+     "al": [
+      "nutcracker",
+      "Nucifraga caryocatactes"
+     ]
+    },
+    {
+     "n": "Siberian jay",
+     "p": 70,
+     "al": [
+      "Perisoreus infaustus"
+     ]
+    },
+    {
+     "n": "Iberian magpie",
+     "p": 75,
+     "al": [
+      "azure winged magpie",
+      "Cyanopica cooki"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p012",
+   "q": "Name a living species of flamingo.",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Greater flamingo",
+     "p": 5,
+     "al": [
+      "Phoenicopterus roseus"
+     ]
+    },
+    {
+     "n": "American flamingo",
+     "p": 15,
+     "al": [
+      "caribbean flamingo",
+      "Phoenicopterus ruber"
+     ]
+    },
+    {
+     "n": "Lesser flamingo",
+     "p": 20,
+     "al": [
+      "Phoeniconaias minor"
+     ]
+    },
+    {
+     "n": "Chilean flamingo",
+     "p": 30,
+     "al": [
+      "Phoenicopterus chilensis"
+     ]
+    },
+    {
+     "n": "Andean flamingo",
+     "p": 50,
+     "al": [
+      "Phoenicoparrus andinus"
+     ]
+    },
+    {
+     "n": "James’s flamingo",
+     "p": 70,
+     "al": [
+      "james flamingo",
+      "jamess flamingo",
+      "puna flamingo",
+      "Phoenicoparrus jamesi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p013",
+   "q": "Name a living species of kiwi.",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "North Island brown kiwi",
+     "p": 10,
+     "al": [
+      "brown kiwi",
+      "north island kiwi",
+      "Apteryx mantelli"
+     ]
+    },
+    {
+     "n": "Great spotted kiwi",
+     "p": 25,
+     "al": [
+      "roroa",
+      "Apteryx haastii"
+     ]
+    },
+    {
+     "n": "Little spotted kiwi",
+     "p": 30,
+     "al": [
+      "Apteryx owenii"
+     ]
+    },
+    {
+     "n": "Southern brown kiwi",
+     "p": 40,
+     "al": [
+      "tokoeka",
+      "southern kiwi",
+      "Apteryx australis"
+     ]
+    },
+    {
+     "n": "Okarito kiwi",
+     "p": 60,
+     "al": [
+      "rowi",
+      "okarito brown kiwi",
+      "Apteryx rowi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p014",
+   "q": "Name a living crocodilian native to the Americas.",
+   "themes": [
+    "reptiles"
+   ],
+   "a": [
+    {
+     "n": "American alligator",
+     "p": 5,
+     "al": [
+      "alligator",
+      "Alligator mississippiensis"
+     ]
+    },
+    {
+     "n": "American crocodile",
+     "p": 15,
+     "al": [
+      "Crocodylus acutus"
+     ]
+    },
+    {
+     "n": "Spectacled caiman",
+     "p": 20,
+     "al": [
+      "common caiman",
+      "caiman",
+      "Caiman crocodilus"
+     ]
+    },
+    {
+     "n": "Black caiman",
+     "p": 30,
+     "al": [
+      "Melanosuchus niger"
+     ]
+    },
+    {
+     "n": "Cuban crocodile",
+     "p": 50,
+     "al": [
+      "Crocodylus rhombifer"
+     ]
+    },
+    {
+     "n": "Orinoco crocodile",
+     "p": 50,
+     "al": [
+      "Crocodylus intermedius"
+     ]
+    },
+    {
+     "n": "Morelet’s crocodile",
+     "p": 60,
+     "al": [
+      "morelets crocodile",
+      "mexican crocodile",
+      "Crocodylus moreletii"
+     ]
+    },
+    {
+     "n": "Broad-snouted caiman",
+     "p": 65,
+     "al": [
+      "Caiman latirostris"
+     ]
+    },
+    {
+     "n": "Yacare caiman",
+     "p": 65,
+     "al": [
+      "jacare caiman",
+      "paraguayan caiman",
+      "Caiman yacare"
+     ]
+    },
+    {
+     "n": "Cuvier’s dwarf caiman",
+     "p": 70,
+     "al": [
+      "cuviers dwarf caiman",
+      "dwarf caiman",
+      "Paleosuchus palpebrosus"
+     ]
+    },
+    {
+     "n": "Schneider’s dwarf caiman",
+     "p": 80,
+     "al": [
+      "schneiders dwarf caiman",
+      "smooth fronted caiman",
+      "Paleosuchus trigonatus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p015",
+   "q": "Name a living species of sea turtle.",
+   "themes": [
+    "reptiles",
+    "marine"
+   ],
+   "a": [
+    {
+     "n": "Green turtle",
+     "p": 5,
+     "al": [
+      "green sea turtle",
+      "Chelonia mydas"
+     ]
+    },
+    {
+     "n": "Leatherback",
+     "p": 10,
+     "al": [
+      "leatherback turtle",
+      "Dermochelys coriacea"
+     ]
+    },
+    {
+     "n": "Loggerhead",
+     "p": 10,
+     "al": [
+      "loggerhead turtle",
+      "Caretta caretta"
+     ]
+    },
+    {
+     "n": "Hawksbill",
+     "p": 20,
+     "al": [
+      "hawksbill turtle",
+      "Eretmochelys imbricata"
+     ]
+    },
+    {
+     "n": "Olive ridley",
+     "p": 35,
+     "al": [
+      "olive ridley turtle",
+      "pacific ridley",
+      "Lepidochelys olivacea"
+     ]
+    },
+    {
+     "n": "Kemp’s ridley",
+     "p": 45,
+     "al": [
+      "kemps ridley",
+      "atlantic ridley",
+      "Lepidochelys kempii"
+     ]
+    },
+    {
+     "n": "Flatback",
+     "p": 60,
+     "al": [
+      "flatback turtle",
+      "Natator depressus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p016",
+   "q": "Name one of the three living orders of amphibians (scientific or common name).",
+   "themes": [
+    "reptiles",
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Frogs and toads",
+     "p": 5,
+     "al": [
+      "frogs",
+      "toads",
+      "frog",
+      "Anura",
+      "Salientia"
+     ]
+    },
+    {
+     "n": "Salamanders and newts",
+     "p": 15,
+     "al": [
+      "salamanders",
+      "newts",
+      "Caudata",
+      "Urodela"
+     ]
+    },
+    {
+     "n": "Caecilians",
+     "p": 45,
+     "al": [
+      "caecilian",
+      "Gymnophiona",
+      "Apoda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p017",
+   "q": "Name one of the four living orders of reptiles (scientific or common name).",
+   "themes": [
+    "reptiles",
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Squamata",
+     "p": 10,
+     "al": [
+      "lizards",
+      "snakes",
+      "lizards and snakes",
+      "squamates"
+     ]
+    },
+    {
+     "n": "Testudines",
+     "p": 10,
+     "al": [
+      "turtles",
+      "tortoises",
+      "turtles and tortoises",
+      "Chelonia",
+      "testudinata"
+     ]
+    },
+    {
+     "n": "Crocodilia",
+     "p": 10,
+     "al": [
+      "crocodilians",
+      "crocodiles",
+      "Crocodylia"
+     ]
+    },
+    {
+     "n": "Rhynchocephalia",
+     "p": 60,
+     "al": [
+      "tuatara",
+      "sphenodontia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p018",
+   "q": "Name a living species of baleen whale.",
+   "themes": [
+    "marine",
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Blue whale",
+     "p": 5,
+     "al": [
+      "Balaenoptera musculus"
+     ]
+    },
+    {
+     "n": "Humpback whale",
+     "p": 5,
+     "al": [
+      "humpback",
+      "Megaptera novaeangliae"
+     ]
+    },
+    {
+     "n": "Grey whale",
+     "p": 15,
+     "al": [
+      "gray whale",
+      "Eschrichtius robustus"
+     ]
+    },
+    {
+     "n": "Common minke whale",
+     "p": 15,
+     "al": [
+      "minke",
+      "minke whale",
+      "Balaenoptera acutorostrata"
+     ]
+    },
+    {
+     "n": "Fin whale",
+     "p": 20,
+     "al": [
+      "finback",
+      "Balaenoptera physalus"
+     ]
+    },
+    {
+     "n": "Right whale",
+     "p": 30,
+     "al": [
+      "north atlantic right whale",
+      "southern right whale",
+      "north pacific right whale",
+      "Eubalaena"
+     ]
+    },
+    {
+     "n": "Bowhead whale",
+     "p": 35,
+     "al": [
+      "bowhead",
+      "greenland right whale",
+      "Balaena mysticetus"
+     ]
+    },
+    {
+     "n": "Sei whale",
+     "p": 40,
+     "al": [
+      "Balaenoptera borealis"
+     ]
+    },
+    {
+     "n": "Bryde’s whale",
+     "p": 50,
+     "al": [
+      "brydes whale",
+      "edens whale",
+      "Balaenoptera brydei",
+      "Balaenoptera edeni"
+     ]
+    },
+    {
+     "n": "Antarctic minke whale",
+     "p": 50,
+     "al": [
+      "Balaenoptera bonaerensis"
+     ]
+    },
+    {
+     "n": "Pygmy right whale",
+     "p": 70,
+     "al": [
+      "Caperea marginata"
+     ]
+    },
+    {
+     "n": "Omura’s whale",
+     "p": 80,
+     "al": [
+      "omuras whale",
+      "Balaenoptera omurai"
+     ]
+    },
+    {
+     "n": "Rice’s whale",
+     "p": 85,
+     "al": [
+      "rices whale",
+      "gulf of mexico whale",
+      "gulf of america whale",
+      "Balaenoptera ricei"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p019",
+   "q": "Name one of the three kinds of coral reef Darwin described in 1842.",
+   "themes": [
+    "marine",
+    "naturalists"
+   ],
+   "a": [
+    {
+     "n": "Barrier reef",
+     "p": 5,
+     "al": [
+      "barrier"
+     ]
+    },
+    {
+     "n": "Atoll",
+     "p": 15,
+     "al": [
+      "atolls"
+     ]
+    },
+    {
+     "n": "Fringing reef",
+     "p": 30,
+     "al": [
+      "fringing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p020",
+   "q": "Name a living order of cephalopods (scientific or common name).",
+   "themes": [
+    "marine",
+    "invertebrates"
+   ],
+   "a": [
+    {
+     "n": "Octopuses",
+     "p": 5,
+     "al": [
+      "octopus",
+      "octopuses",
+      "octopi",
+      "Octopoda"
+     ]
+    },
+    {
+     "n": "Squid",
+     "p": 5,
+     "al": [
+      "squids",
+      "Teuthida",
+      "Myopsida",
+      "Oegopsida"
+     ]
+    },
+    {
+     "n": "Cuttlefish",
+     "p": 10,
+     "al": [
+      "Sepiida"
+     ]
+    },
+    {
+     "n": "Nautiluses",
+     "p": 20,
+     "al": [
+      "nautilus",
+      "Nautilida"
+     ]
+    },
+    {
+     "n": "Vampire squid",
+     "p": 45,
+     "al": [
+      "Vampyromorphida"
+     ]
+    },
+    {
+     "n": "Bobtail squid",
+     "p": 60,
+     "al": [
+      "Sepiolida",
+      "bobtail squids"
+     ]
+    },
+    {
+     "n": "Ram’s horn squid",
+     "p": 75,
+     "al": [
+      "rams horn squid",
+      "Spirulida",
+      "Spirula"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p021",
+   "q": "Name a living species of sirenian (sea cow).",
+   "themes": [
+    "marine",
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "West Indian manatee",
+     "p": 5,
+     "al": [
+      "manatee",
+      "florida manatee",
+      "antillean manatee",
+      "Trichechus manatus"
+     ]
+    },
+    {
+     "n": "Dugong",
+     "p": 10,
+     "al": [
+      "Dugong dugon"
+     ]
+    },
+    {
+     "n": "Amazonian manatee",
+     "p": 40,
+     "al": [
+      "Trichechus inunguis"
+     ]
+    },
+    {
+     "n": "West African manatee",
+     "p": 45,
+     "al": [
+      "african manatee",
+      "Trichechus senegalensis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p022",
+   "q": "Name one of the five depth zones of the open ocean.",
+   "themes": [
+    "marine",
+    "habitats"
+   ],
+   "a": [
+    {
+     "n": "Epipelagic",
+     "p": 10,
+     "al": [
+      "sunlight zone",
+      "sunlit zone",
+      "euphotic zone",
+      "photic zone"
+     ]
+    },
+    {
+     "n": "Mesopelagic",
+     "p": 20,
+     "al": [
+      "twilight zone",
+      "dysphotic zone"
+     ]
+    },
+    {
+     "n": "Bathypelagic",
+     "p": 30,
+     "al": [
+      "midnight zone",
+      "aphotic zone",
+      "bathyal zone"
+     ]
+    },
+    {
+     "n": "Abyssopelagic",
+     "p": 35,
+     "al": [
+      "abyssal zone",
+      "abyss",
+      "abyssal"
+     ]
+    },
+    {
+     "n": "Hadopelagic",
+     "p": 50,
+     "al": [
+      "hadal zone",
+      "hadal",
+      "the trenches"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p023",
+   "q": "Name an insect order (scientific or common name).",
+   "themes": [
+    "invertebrates",
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Coleoptera",
+     "p": 5,
+     "al": [
+      "beetles"
+     ]
+    },
+    {
+     "n": "Lepidoptera",
+     "p": 5,
+     "al": [
+      "butterflies",
+      "moths",
+      "butterflies and moths"
+     ]
+    },
+    {
+     "n": "Diptera",
+     "p": 10,
+     "al": [
+      "flies",
+      "true flies"
+     ]
+    },
+    {
+     "n": "Hymenoptera",
+     "p": 10,
+     "al": [
+      "bees",
+      "wasps",
+      "ants",
+      "sawflies"
+     ]
+    },
+    {
+     "n": "Hemiptera",
+     "p": 20,
+     "al": [
+      "true bugs",
+      "bugs",
+      "aphids",
+      "cicadas"
+     ]
+    },
+    {
+     "n": "Orthoptera",
+     "p": 20,
+     "al": [
+      "grasshoppers",
+      "crickets",
+      "locusts"
+     ]
+    },
+    {
+     "n": "Odonata",
+     "p": 25,
+     "al": [
+      "dragonflies",
+      "damselflies"
+     ]
+    },
+    {
+     "n": "Blattodea",
+     "p": 35,
+     "al": [
+      "cockroaches",
+      "termites",
+      "roaches"
+     ]
+    },
+    {
+     "n": "Mantodea",
+     "p": 35,
+     "al": [
+      "mantises",
+      "praying mantises",
+      "mantids"
+     ]
+    },
+    {
+     "n": "Phasmatodea",
+     "p": 40,
+     "al": [
+      "stick insects",
+      "leaf insects",
+      "phasmids",
+      "Phasmida"
+     ]
+    },
+    {
+     "n": "Dermaptera",
+     "p": 45,
+     "al": [
+      "earwigs"
+     ]
+    },
+    {
+     "n": "Ephemeroptera",
+     "p": 45,
+     "al": [
+      "mayflies"
+     ]
+    },
+    {
+     "n": "Siphonaptera",
+     "p": 45,
+     "al": [
+      "fleas"
+     ]
+    },
+    {
+     "n": "Trichoptera",
+     "p": 55,
+     "al": [
+      "caddisflies",
+      "caddis flies"
+     ]
+    },
+    {
+     "n": "Plecoptera",
+     "p": 60,
+     "al": [
+      "stoneflies"
+     ]
+    },
+    {
+     "n": "Neuroptera",
+     "p": 55,
+     "al": [
+      "lacewings",
+      "antlions"
+     ]
+    },
+    {
+     "n": "Psocodea",
+     "p": 60,
+     "al": [
+      "lice",
+      "booklice",
+      "barklice",
+      "Phthiraptera",
+      "Psocoptera"
+     ]
+    },
+    {
+     "n": "Thysanoptera",
+     "p": 65,
+     "al": [
+      "thrips"
+     ]
+    },
+    {
+     "n": "Zygentoma",
+     "p": 65,
+     "al": [
+      "silverfish",
+      "firebrats",
+      "Thysanura"
+     ]
+    },
+    {
+     "n": "Megaloptera",
+     "p": 75,
+     "al": [
+      "alderflies",
+      "dobsonflies"
+     ]
+    },
+    {
+     "n": "Mecoptera",
+     "p": 75,
+     "al": [
+      "scorpionflies"
+     ]
+    },
+    {
+     "n": "Raphidioptera",
+     "p": 85,
+     "al": [
+      "snakeflies"
+     ]
+    },
+    {
+     "n": "Archaeognatha",
+     "p": 85,
+     "al": [
+      "jumping bristletails",
+      "bristletails"
+     ]
+    },
+    {
+     "n": "Strepsiptera",
+     "p": 85,
+     "al": [
+      "twisted wing parasites",
+      "twisted winged insects"
+     ]
+    },
+    {
+     "n": "Embioptera",
+     "p": 90,
+     "al": [
+      "webspinners",
+      "Embiidina"
+     ]
+    },
+    {
+     "n": "Zoraptera",
+     "p": 95,
+     "al": [
+      "angel insects"
+     ]
+    },
+    {
+     "n": "Grylloblattodea",
+     "p": 95,
+     "al": [
+      "ice crawlers",
+      "rock crawlers",
+      "Notoptera"
+     ]
+    },
+    {
+     "n": "Mantophasmatodea",
+     "p": 95,
+     "al": [
+      "heelwalkers",
+      "heel walkers",
+      "gladiators"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p024",
+   "q": "Name a living species of horseshoe crab.",
+   "themes": [
+    "invertebrates",
+    "tough"
+   ],
+   "a": [
+    {
+     "n": "Atlantic horseshoe crab",
+     "p": 10,
+     "al": [
+      "american horseshoe crab",
+      "Limulus polyphemus",
+      "Limulus"
+     ]
+    },
+    {
+     "n": "Tri-spine horseshoe crab",
+     "p": 50,
+     "al": [
+      "tri spine",
+      "chinese horseshoe crab",
+      "japanese horseshoe crab",
+      "Tachypleus tridentatus"
+     ]
+    },
+    {
+     "n": "Mangrove horseshoe crab",
+     "p": 60,
+     "al": [
+      "Carcinoscorpius rotundicauda"
+     ]
+    },
+    {
+     "n": "Coastal horseshoe crab",
+     "p": 70,
+     "al": [
+      "indo pacific horseshoe crab",
+      "Tachypleus gigas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p025",
+   "q": "Name a class of molluscs (scientific or common name).",
+   "themes": [
+    "invertebrates",
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Gastropoda",
+     "p": 5,
+     "al": [
+      "gastropods",
+      "snails",
+      "slugs",
+      "snails and slugs"
+     ]
+    },
+    {
+     "n": "Bivalvia",
+     "p": 5,
+     "al": [
+      "bivalves",
+      "clams",
+      "mussels",
+      "oysters",
+      "Pelecypoda",
+      "Lamellibranchia"
+     ]
+    },
+    {
+     "n": "Cephalopoda",
+     "p": 10,
+     "al": [
+      "cephalopods"
+     ]
+    },
+    {
+     "n": "Polyplacophora",
+     "p": 40,
+     "al": [
+      "chitons",
+      "Amphineura"
+     ]
+    },
+    {
+     "n": "Scaphopoda",
+     "p": 55,
+     "al": [
+      "tusk shells",
+      "tooth shells"
+     ]
+    },
+    {
+     "n": "Monoplacophora",
+     "p": 80,
+     "al": [
+      "monoplacophorans"
+     ]
+    },
+    {
+     "n": "Solenogastres",
+     "p": 85,
+     "al": [
+      "Aplacophora",
+      "Neomeniomorpha",
+      "solenogasters"
+     ]
+    },
+    {
+     "n": "Caudofoveata",
+     "p": 90,
+     "al": [
+      "Chaetodermomorpha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p026",
+   "q": "Name an animal phylum (scientific or common name).",
+   "themes": [
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Chordata",
+     "p": 5,
+     "al": [
+      "chordates"
+     ]
+    },
+    {
+     "n": "Arthropoda",
+     "p": 5,
+     "al": [
+      "arthropods"
+     ]
+    },
+    {
+     "n": "Mollusca",
+     "p": 5,
+     "al": [
+      "molluscs",
+      "mollusks"
+     ]
+    },
+    {
+     "n": "Cnidaria",
+     "p": 15,
+     "al": [
+      "cnidarians",
+      "jellyfish",
+      "corals"
+     ]
+    },
+    {
+     "n": "Annelida",
+     "p": 15,
+     "al": [
+      "annelids",
+      "segmented worms",
+      "earthworms"
+     ]
+    },
+    {
+     "n": "Echinodermata",
+     "p": 15,
+     "al": [
+      "echinoderms"
+     ]
+    },
+    {
+     "n": "Porifera",
+     "p": 20,
+     "al": [
+      "sponges"
+     ]
+    },
+    {
+     "n": "Platyhelminthes",
+     "p": 25,
+     "al": [
+      "flatworms"
+     ]
+    },
+    {
+     "n": "Nematoda",
+     "p": 25,
+     "al": [
+      "nematodes",
+      "roundworms"
+     ]
+    },
+    {
+     "n": "Tardigrada",
+     "p": 40,
+     "al": [
+      "tardigrades",
+      "water bears"
+     ]
+    },
+    {
+     "n": "Ctenophora",
+     "p": 45,
+     "al": [
+      "comb jellies",
+      "ctenophores"
+     ]
+    },
+    {
+     "n": "Bryozoa",
+     "p": 50,
+     "al": [
+      "bryozoans",
+      "moss animals",
+      "Ectoprocta"
+     ]
+    },
+    {
+     "n": "Rotifera",
+     "p": 50,
+     "al": [
+      "rotifers"
+     ]
+    },
+    {
+     "n": "Brachiopoda",
+     "p": 50,
+     "al": [
+      "brachiopods",
+      "lamp shells"
+     ]
+    },
+    {
+     "n": "Onychophora",
+     "p": 60,
+     "al": [
+      "velvet worms"
+     ]
+    },
+    {
+     "n": "Nemertea",
+     "p": 60,
+     "al": [
+      "ribbon worms",
+      "nemerteans"
+     ]
+    },
+    {
+     "n": "Chaetognatha",
+     "p": 65,
+     "al": [
+      "arrow worms"
+     ]
+    },
+    {
+     "n": "Hemichordata",
+     "p": 65,
+     "al": [
+      "acorn worms",
+      "hemichordates"
+     ]
+    },
+    {
+     "n": "Placozoa",
+     "p": 75,
+     "al": [
+      "placozoans",
+      "Trichoplax"
+     ]
+    },
+    {
+     "n": "Priapulida",
+     "p": 80,
+     "al": [
+      "penis worms",
+      "priapulids"
+     ]
+    },
+    {
+     "n": "Phoronida",
+     "p": 80,
+     "al": [
+      "horseshoe worms",
+      "phoronids"
+     ]
+    },
+    {
+     "n": "Nematomorpha",
+     "p": 80,
+     "al": [
+      "horsehair worms",
+      "gordian worms"
+     ]
+    },
+    {
+     "n": "Acanthocephala",
+     "p": 80,
+     "al": [
+      "thorny headed worms"
+     ]
+    },
+    {
+     "n": "Xenacoelomorpha",
+     "p": 85,
+     "al": [
+      "acoels"
+     ]
+    },
+    {
+     "n": "Gastrotricha",
+     "p": 85,
+     "al": [
+      "gastrotrichs",
+      "hairybellies"
+     ]
+    },
+    {
+     "n": "Kinorhyncha",
+     "p": 85,
+     "al": [
+      "mud dragons",
+      "kinorhynchs"
+     ]
+    },
+    {
+     "n": "Entoprocta",
+     "p": 85,
+     "al": [
+      "Kamptozoa",
+      "entoprocts"
+     ]
+    },
+    {
+     "n": "Loricifera",
+     "p": 90,
+     "al": [
+      "loriciferans"
+     ]
+    },
+    {
+     "n": "Gnathostomulida",
+     "p": 90,
+     "al": [
+      "jaw worms"
+     ]
+    },
+    {
+     "n": "Cycliophora",
+     "p": 95,
+     "al": [
+      "Symbion"
+     ]
+    },
+    {
+     "n": "Micrognathozoa",
+     "p": 95,
+     "al": [
+      "Limnognathia"
+     ]
+    },
+    {
+     "n": "Orthonectida",
+     "p": 95,
+     "al": [
+      "orthonectids"
+     ]
+    },
+    {
+     "n": "Dicyemida",
+     "p": 95,
+     "al": [
+      "Rhombozoa",
+      "dicyemids"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p027",
+   "q": "Name an order of arachnids (scientific or common name).",
+   "themes": [
+    "invertebrates"
+   ],
+   "a": [
+    {
+     "n": "Araneae",
+     "p": 5,
+     "al": [
+      "spiders"
+     ]
+    },
+    {
+     "n": "Scorpiones",
+     "p": 5,
+     "al": [
+      "scorpions"
+     ]
+    },
+    {
+     "n": "Acari",
+     "p": 15,
+     "al": [
+      "mites",
+      "ticks",
+      "mites and ticks",
+      "Acariformes",
+      "Parasitiformes"
+     ]
+    },
+    {
+     "n": "Opiliones",
+     "p": 30,
+     "al": [
+      "harvestmen",
+      "daddy longlegs"
+     ]
+    },
+    {
+     "n": "Pseudoscorpiones",
+     "p": 40,
+     "al": [
+      "pseudoscorpions",
+      "false scorpions",
+      "book scorpions"
+     ]
+    },
+    {
+     "n": "Solifugae",
+     "p": 45,
+     "al": [
+      "camel spiders",
+      "sun spiders",
+      "wind scorpions",
+      "solifuges"
+     ]
+    },
+    {
+     "n": "Amblypygi",
+     "p": 60,
+     "al": [
+      "whip spiders",
+      "tailless whip scorpions"
+     ]
+    },
+    {
+     "n": "Thelyphonida",
+     "p": 65,
+     "al": [
+      "whip scorpions",
+      "vinegaroons",
+      "Uropygi"
+     ]
+    },
+    {
+     "n": "Xiphosura",
+     "p": 70,
+     "al": [
+      "horseshoe crabs"
+     ]
+    },
+    {
+     "n": "Schizomida",
+     "p": 85,
+     "al": [
+      "short tailed whipscorpions",
+      "schizomids"
+     ]
+    },
+    {
+     "n": "Palpigradi",
+     "p": 90,
+     "al": [
+      "microwhip scorpions",
+      "micro whip scorpions"
+     ]
+    },
+    {
+     "n": "Ricinulei",
+     "p": 90,
+     "al": [
+      "hooded tickspiders",
+      "hooded tick spiders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p028",
+   "q": "Name one of the four groups of living gymnosperms.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Conifers",
+     "p": 5,
+     "al": [
+      "conifer",
+      "Pinophyta",
+      "Coniferae",
+      "pines"
+     ]
+    },
+    {
+     "n": "Ginkgo",
+     "p": 20,
+     "al": [
+      "maidenhair tree",
+      "Ginkgo biloba",
+      "Ginkgophyta",
+      "ginkgos"
+     ]
+    },
+    {
+     "n": "Cycads",
+     "p": 25,
+     "al": [
+      "cycad",
+      "Cycadophyta",
+      "sago palm"
+     ]
+    },
+    {
+     "n": "Gnetophytes",
+     "p": 60,
+     "al": [
+      "Gnetales",
+      "Gnetophyta",
+      "Welwitschia",
+      "Ephedra",
+      "Gnetum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p029",
+   "q": "Name a genus of carnivorous plants.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Dionaea",
+     "p": 5,
+     "al": [
+      "venus flytrap",
+      "venus fly trap"
+     ]
+    },
+    {
+     "n": "Drosera",
+     "p": 15,
+     "al": [
+      "sundews",
+      "sundew"
+     ]
+    },
+    {
+     "n": "Nepenthes",
+     "p": 15,
+     "al": [
+      "tropical pitcher plants",
+      "monkey cups"
+     ]
+    },
+    {
+     "n": "Sarracenia",
+     "p": 25,
+     "al": [
+      "north american pitcher plants",
+      "trumpet pitchers"
+     ]
+    },
+    {
+     "n": "Pinguicula",
+     "p": 40,
+     "al": [
+      "butterworts",
+      "butterwort"
+     ]
+    },
+    {
+     "n": "Utricularia",
+     "p": 40,
+     "al": [
+      "bladderworts",
+      "bladderwort"
+     ]
+    },
+    {
+     "n": "Darlingtonia",
+     "p": 55,
+     "al": [
+      "cobra lily",
+      "california pitcher plant"
+     ]
+    },
+    {
+     "n": "Cephalotus",
+     "p": 65,
+     "al": [
+      "albany pitcher plant"
+     ]
+    },
+    {
+     "n": "Aldrovanda",
+     "p": 70,
+     "al": [
+      "waterwheel plant"
+     ]
+    },
+    {
+     "n": "Heliamphora",
+     "p": 70,
+     "al": [
+      "sun pitchers",
+      "marsh pitchers"
+     ]
+    },
+    {
+     "n": "Genlisea",
+     "p": 80,
+     "al": [
+      "corkscrew plants"
+     ]
+    },
+    {
+     "n": "Byblis",
+     "p": 80,
+     "al": [
+      "rainbow plants"
+     ]
+    },
+    {
+     "n": "Drosophyllum",
+     "p": 80,
+     "al": [
+      "dewy pine",
+      "portuguese sundew"
+     ]
+    },
+    {
+     "n": "Roridula",
+     "p": 85,
+     "al": []
+    },
+    {
+     "n": "Triphyophyllum",
+     "p": 90,
+     "al": []
+    },
+    {
+     "n": "Brocchinia",
+     "p": 90,
+     "al": []
+    },
+    {
+     "n": "Philcoxia",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Triantha",
+     "p": 95,
+     "al": [
+      "false asphodel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p030",
+   "q": "Name a flowering-plant family with more than 10,000 species.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Orchidaceae",
+     "p": 10,
+     "al": [
+      "orchids",
+      "orchid family"
+     ]
+    },
+    {
+     "n": "Asteraceae",
+     "p": 15,
+     "al": [
+      "daisies",
+      "daisy family",
+      "Compositae",
+      "composites",
+      "sunflower family"
+     ]
+    },
+    {
+     "n": "Fabaceae",
+     "p": 20,
+     "al": [
+      "legumes",
+      "pea family",
+      "Leguminosae",
+      "bean family"
+     ]
+    },
+    {
+     "n": "Poaceae",
+     "p": 30,
+     "al": [
+      "grasses",
+      "grass family",
+      "Gramineae"
+     ]
+    },
+    {
+     "n": "Rubiaceae",
+     "p": 70,
+     "al": [
+      "coffee family",
+      "madder family",
+      "bedstraw family"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p031",
+   "q": "Name a living species of baobab (genus Adansonia).",
+   "themes": [
+    "plants",
+    "tough"
+   ],
+   "a": [
+    {
+     "n": "African baobab",
+     "p": 10,
+     "al": [
+      "baobab",
+      "Adansonia digitata"
+     ]
+    },
+    {
+     "n": "Grandidier’s baobab",
+     "p": 40,
+     "al": [
+      "grandidiers baobab",
+      "Adansonia grandidieri"
+     ]
+    },
+    {
+     "n": "Boab",
+     "p": 45,
+     "al": [
+      "australian baobab",
+      "Adansonia gregorii"
+     ]
+    },
+    {
+     "n": "Adansonia za",
+     "p": 75,
+     "al": [
+      "za baobab",
+      "za"
+     ]
+    },
+    {
+     "n": "Adansonia rubrostipa",
+     "p": 80,
+     "al": [
+      "fony baobab",
+      "fony"
+     ]
+    },
+    {
+     "n": "Adansonia madagascariensis",
+     "p": 80,
+     "al": [
+      "madagascar baobab"
+     ]
+    },
+    {
+     "n": "Adansonia perrieri",
+     "p": 90,
+     "al": [
+      "perriers baobab"
+     ]
+    },
+    {
+     "n": "Adansonia suarezensis",
+     "p": 90,
+     "al": [
+      "suarez baobab"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p032",
+   "q": "Name a part of a flower.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Petal",
+     "p": 5,
+     "al": [
+      "petals"
+     ]
+    },
+    {
+     "n": "Stamen",
+     "p": 10,
+     "al": [
+      "stamens"
+     ]
+    },
+    {
+     "n": "Sepal",
+     "p": 15,
+     "al": [
+      "sepals"
+     ]
+    },
+    {
+     "n": "Stigma",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Pistil",
+     "p": 20,
+     "al": []
+    },
+    {
+     "n": "Anther",
+     "p": 20,
+     "al": [
+      "anthers"
+     ]
+    },
+    {
+     "n": "Ovary",
+     "p": 20,
+     "al": []
+    },
+    {
+     "n": "Style",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Filament",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Carpel",
+     "p": 35,
+     "al": [
+      "carpels",
+      "gynoecium"
+     ]
+    },
+    {
+     "n": "Ovule",
+     "p": 40,
+     "al": [
+      "ovules"
+     ]
+    },
+    {
+     "n": "Receptacle",
+     "p": 50,
+     "al": [
+      "torus",
+      "thalamus"
+     ]
+    },
+    {
+     "n": "Nectary",
+     "p": 55,
+     "al": [
+      "nectaries"
+     ]
+    },
+    {
+     "n": "Pedicel",
+     "p": 60,
+     "al": [
+      "flower stalk"
+     ]
+    },
+    {
+     "n": "Tepal",
+     "p": 70,
+     "al": [
+      "tepals"
+     ]
+    },
+    {
+     "n": "Corolla",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Calyx",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Androecium",
+     "p": 60,
+     "al": []
+    },
+    {
+     "n": "Perianth",
+     "p": 65,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p033",
+   "q": "Name a living species of redwood (subfamily Sequoioideae).",
+   "themes": [
+    "plants",
+    "records"
+   ],
+   "a": [
+    {
+     "n": "Coast redwood",
+     "p": 10,
+     "al": [
+      "californian redwood",
+      "california redwood",
+      "Sequoia sempervirens"
+     ]
+    },
+    {
+     "n": "Giant sequoia",
+     "p": 10,
+     "al": [
+      "sierra redwood",
+      "wellingtonia",
+      "giant redwood",
+      "Sequoiadendron giganteum"
+     ]
+    },
+    {
+     "n": "Dawn redwood",
+     "p": 45,
+     "al": [
+      "Metasequoia glyptostroboides",
+      "Metasequoia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p034",
+   "q": "Name a growth form of lichen.",
+   "themes": [
+    "fungi"
+   ],
+   "a": [
+    {
+     "n": "Crustose",
+     "p": 10,
+     "al": [
+      "crusty"
+     ]
+    },
+    {
+     "n": "Foliose",
+     "p": 15,
+     "al": [
+      "leafy"
+     ]
+    },
+    {
+     "n": "Fruticose",
+     "p": 20,
+     "al": [
+      "shrubby",
+      "bushy"
+     ]
+    },
+    {
+     "n": "Squamulose",
+     "p": 50,
+     "al": [
+      "scaly"
+     ]
+    },
+    {
+     "n": "Leprose",
+     "p": 60,
+     "al": [
+      "powdery"
+     ]
+    },
+    {
+     "n": "Filamentous",
+     "p": 70,
+     "al": [
+      "filamentose",
+      "hair like"
+     ]
+    },
+    {
+     "n": "Gelatinous",
+     "p": 75,
+     "al": [
+      "jelly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p035",
+   "q": "Name a phylum of fungi.",
+   "themes": [
+    "fungi",
+    "classification",
+    "tough"
+   ],
+   "a": [
+    {
+     "n": "Basidiomycota",
+     "p": 15,
+     "al": [
+      "basidiomycetes",
+      "club fungi"
+     ]
+    },
+    {
+     "n": "Ascomycota",
+     "p": 15,
+     "al": [
+      "ascomycetes",
+      "sac fungi"
+     ]
+    },
+    {
+     "n": "Chytridiomycota",
+     "p": 40,
+     "al": [
+      "chytrids"
+     ]
+    },
+    {
+     "n": "Mucoromycota",
+     "p": 50,
+     "al": [
+      "Zygomycota",
+      "zygomycetes",
+      "pin moulds"
+     ]
+    },
+    {
+     "n": "Glomeromycota",
+     "p": 60,
+     "al": [
+      "arbuscular mycorrhizal fungi"
+     ]
+    },
+    {
+     "n": "Microsporidia",
+     "p": 75,
+     "al": [
+      "microsporidians"
+     ]
+    },
+    {
+     "n": "Blastocladiomycota",
+     "p": 85,
+     "al": []
+    },
+    {
+     "n": "Neocallimastigomycota",
+     "p": 90,
+     "al": []
+    },
+    {
+     "n": "Zoopagomycota",
+     "p": 90,
+     "al": []
+    },
+    {
+     "n": "Cryptomycota",
+     "p": 90,
+     "al": [
+      "Rozellomycota"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p036",
+   "q": "Name a species of truffle in the genus Tuber.",
+   "themes": [
+    "fungi"
+   ],
+   "a": [
+    {
+     "n": "Périgord black truffle",
+     "p": 10,
+     "al": [
+      "black truffle",
+      "perigord truffle",
+      "Tuber melanosporum"
+     ]
+    },
+    {
+     "n": "White truffle",
+     "p": 10,
+     "al": [
+      "alba truffle",
+      "italian white truffle",
+      "Tuber magnatum"
+     ]
+    },
+    {
+     "n": "Summer truffle",
+     "p": 25,
+     "al": [
+      "burgundy truffle",
+      "Tuber aestivum",
+      "Tuber uncinatum"
+     ]
+    },
+    {
+     "n": "Winter truffle",
+     "p": 55,
+     "al": [
+      "Tuber brumale"
+     ]
+    },
+    {
+     "n": "Bianchetto truffle",
+     "p": 60,
+     "al": [
+      "bianchetto",
+      "whitish truffle",
+      "Tuber borchii"
+     ]
+    },
+    {
+     "n": "Chinese truffle",
+     "p": 65,
+     "al": [
+      "Tuber indicum"
+     ]
+    },
+    {
+     "n": "Himalayan truffle",
+     "p": 75,
+     "al": [
+      "Tuber himalayense"
+     ]
+    },
+    {
+     "n": "Smooth black truffle",
+     "p": 75,
+     "al": [
+      "Tuber macrosporum"
+     ]
+    },
+    {
+     "n": "Bagnoli truffle",
+     "p": 80,
+     "al": [
+      "Tuber mesentericum"
+     ]
+    },
+    {
+     "n": "Oregon white truffle",
+     "p": 80,
+     "al": [
+      "Tuber oregonense",
+      "Tuber gibbosum"
+     ]
+    },
+    {
+     "n": "Pecan truffle",
+     "p": 85,
+     "al": [
+      "Tuber lyonii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p037",
+   "q": "Name a species of Galápagos finch (one of Darwin’s finches).",
+   "themes": [
+    "evolution",
+    "birds",
+    "tough"
+   ],
+   "a": [
+    {
+     "n": "Large ground finch",
+     "p": 15,
+     "al": [
+      "Geospiza magnirostris"
+     ]
+    },
+    {
+     "n": "Medium ground finch",
+     "p": 15,
+     "al": [
+      "Geospiza fortis"
+     ]
+    },
+    {
+     "n": "Small ground finch",
+     "p": 20,
+     "al": [
+      "Geospiza fuliginosa"
+     ]
+    },
+    {
+     "n": "Woodpecker finch",
+     "p": 20,
+     "al": [
+      "Camarhynchus pallidus"
+     ]
+    },
+    {
+     "n": "Vampire ground finch",
+     "p": 25,
+     "al": [
+      "vampire finch",
+      "Geospiza septentrionalis"
+     ]
+    },
+    {
+     "n": "Common cactus finch",
+     "p": 30,
+     "al": [
+      "cactus finch",
+      "Geospiza scandens"
+     ]
+    },
+    {
+     "n": "Large tree finch",
+     "p": 35,
+     "al": [
+      "Camarhynchus psittacula"
+     ]
+    },
+    {
+     "n": "Small tree finch",
+     "p": 40,
+     "al": [
+      "Camarhynchus parvulus"
+     ]
+    },
+    {
+     "n": "Medium tree finch",
+     "p": 50,
+     "al": [
+      "charles tree finch",
+      "Camarhynchus pauper"
+     ]
+    },
+    {
+     "n": "Mangrove finch",
+     "p": 50,
+     "al": [
+      "Camarhynchus heliobates"
+     ]
+    },
+    {
+     "n": "Vegetarian finch",
+     "p": 50,
+     "al": [
+      "Platyspiza crassirostris"
+     ]
+    },
+    {
+     "n": "Green warbler-finch",
+     "p": 55,
+     "al": [
+      "warbler finch",
+      "Certhidea olivacea"
+     ]
+    },
+    {
+     "n": "Grey warbler-finch",
+     "p": 65,
+     "al": [
+      "gray warbler finch",
+      "Certhidea fusca"
+     ]
+    },
+    {
+     "n": "Sharp-beaked ground finch",
+     "p": 70,
+     "al": [
+      "Geospiza difficilis"
+     ]
+    },
+    {
+     "n": "Española cactus finch",
+     "p": 75,
+     "al": [
+      "large cactus finch",
+      "espanola cactus finch",
+      "Geospiza conirostris"
+     ]
+    },
+    {
+     "n": "Genovesa cactus finch",
+     "p": 85,
+     "al": [
+      "Geospiza propinqua"
+     ]
+    },
+    {
+     "n": "Genovesa ground finch",
+     "p": 85,
+     "al": [
+      "Geospiza acutirostris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p038",
+   "q": "Name a species in the human genus, Homo.",
+   "themes": [
+    "evolution"
+   ],
+   "a": [
+    {
+     "n": "Homo sapiens",
+     "p": 5,
+     "al": [
+      "modern humans",
+      "humans",
+      "sapiens"
+     ]
+    },
+    {
+     "n": "Homo neanderthalensis",
+     "p": 5,
+     "al": [
+      "neanderthals",
+      "neanderthal",
+      "neandertal"
+     ]
+    },
+    {
+     "n": "Homo erectus",
+     "p": 10,
+     "al": [
+      "erectus",
+      "java man",
+      "peking man"
+     ]
+    },
+    {
+     "n": "Homo habilis",
+     "p": 20,
+     "al": [
+      "habilis",
+      "handy man"
+     ]
+    },
+    {
+     "n": "Homo floresiensis",
+     "p": 30,
+     "al": [
+      "hobbit",
+      "floresiensis",
+      "flores man"
+     ]
+    },
+    {
+     "n": "Homo heidelbergensis",
+     "p": 35,
+     "al": [
+      "heidelbergensis"
+     ]
+    },
+    {
+     "n": "Homo naledi",
+     "p": 40,
+     "al": [
+      "naledi"
+     ]
+    },
+    {
+     "n": "Denisovans",
+     "p": 40,
+     "al": [
+      "denisovan",
+      "Homo denisova"
+     ]
+    },
+    {
+     "n": "Homo ergaster",
+     "p": 50,
+     "al": [
+      "ergaster",
+      "turkana boy"
+     ]
+    },
+    {
+     "n": "Homo rudolfensis",
+     "p": 60,
+     "al": [
+      "rudolfensis"
+     ]
+    },
+    {
+     "n": "Homo antecessor",
+     "p": 60,
+     "al": [
+      "antecessor"
+     ]
+    },
+    {
+     "n": "Homo luzonensis",
+     "p": 70,
+     "al": [
+      "luzonensis"
+     ]
+    },
+    {
+     "n": "Homo longi",
+     "p": 80,
+     "al": [
+      "dragon man",
+      "longi",
+      "harbin man"
+     ]
+    },
+    {
+     "n": "Homo georgicus",
+     "p": 85,
+     "al": [
+      "georgicus",
+      "dmanisi"
+     ]
+    },
+    {
+     "n": "Homo rhodesiensis",
+     "p": 85,
+     "al": [
+      "rhodesiensis",
+      "kabwe",
+      "broken hill man"
+     ]
+    },
+    {
+     "n": "Homo juluensis",
+     "p": 90,
+     "al": [
+      "juluensis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p039",
+   "q": "Name one of the three domains of life.",
+   "themes": [
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Bacteria",
+     "p": 5,
+     "al": [
+      "eubacteria"
+     ]
+    },
+    {
+     "n": "Eukaryota",
+     "p": 10,
+     "al": [
+      "eukaryotes",
+      "Eukarya"
+     ]
+    },
+    {
+     "n": "Archaea",
+     "p": 25,
+     "al": [
+      "archaebacteria",
+      "archaeans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p040",
+   "q": "Name a geological epoch of the Cenozoic era.",
+   "themes": [
+    "fossils"
+   ],
+   "a": [
+    {
+     "n": "Holocene",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Pleistocene",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Miocene",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Eocene",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Pliocene",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Palaeocene",
+     "p": 35,
+     "al": [
+      "paleocene"
+     ]
+    },
+    {
+     "n": "Oligocene",
+     "p": 40,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p041",
+   "q": "Name a non-avian dinosaur genus named from fossils found in Antarctica.",
+   "themes": [
+    "fossils",
+    "tough"
+   ],
+   "a": [
+    {
+     "n": "Cryolophosaurus",
+     "p": 30,
+     "al": [
+      "elvisaurus"
+     ]
+    },
+    {
+     "n": "Antarctopelta",
+     "p": 60,
+     "al": []
+    },
+    {
+     "n": "Glacialisaurus",
+     "p": 70,
+     "al": []
+    },
+    {
+     "n": "Trinisaura",
+     "p": 80,
+     "al": []
+    },
+    {
+     "n": "Morrosaurus",
+     "p": 85,
+     "al": []
+    },
+    {
+     "n": "Imperobator",
+     "p": 90,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p042",
+   "q": "Name a group of extinct Mesozoic marine reptiles.",
+   "themes": [
+    "fossils",
+    "marine"
+   ],
+   "a": [
+    {
+     "n": "Ichthyosaurs",
+     "p": 10,
+     "al": [
+      "ichthyosaur",
+      "Ichthyosauria"
+     ]
+    },
+    {
+     "n": "Plesiosaurs",
+     "p": 10,
+     "al": [
+      "plesiosaur",
+      "Plesiosauria"
+     ]
+    },
+    {
+     "n": "Mosasaurs",
+     "p": 20,
+     "al": [
+      "mosasaur",
+      "Mosasauridae"
+     ]
+    },
+    {
+     "n": "Pliosaurs",
+     "p": 25,
+     "al": [
+      "pliosaur",
+      "Pliosauridae"
+     ]
+    },
+    {
+     "n": "Nothosaurs",
+     "p": 55,
+     "al": [
+      "nothosaur",
+      "Nothosauria"
+     ]
+    },
+    {
+     "n": "Placodonts",
+     "p": 60,
+     "al": [
+      "placodont",
+      "Placodontia"
+     ]
+    },
+    {
+     "n": "Thalattosaurs",
+     "p": 80,
+     "al": [
+      "thalattosaur",
+      "Thalattosauria"
+     ]
+    },
+    {
+     "n": "Metriorhynchids",
+     "p": 85,
+     "al": [
+      "metriorhynchid",
+      "thalattosuchians",
+      "marine crocodiles"
+     ]
+    },
+    {
+     "n": "Pachypleurosaurs",
+     "p": 85,
+     "al": [
+      "pachypleurosaur"
+     ]
+    },
+    {
+     "n": "Hupehsuchians",
+     "p": 90,
+     "al": [
+      "hupehsuchian",
+      "Hupehsuchia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p043",
+   "q": "Name a species of mammoth (genus Mammuthus).",
+   "themes": [
+    "extinction"
+   ],
+   "a": [
+    {
+     "n": "Woolly mammoth",
+     "p": 5,
+     "al": [
+      "woolly",
+      "Mammuthus primigenius"
+     ]
+    },
+    {
+     "n": "Columbian mammoth",
+     "p": 20,
+     "al": [
+      "Mammuthus columbi",
+      "jeffersonian mammoth",
+      "Mammuthus jeffersonii"
+     ]
+    },
+    {
+     "n": "Steppe mammoth",
+     "p": 40,
+     "al": [
+      "Mammuthus trogontherii"
+     ]
+    },
+    {
+     "n": "Pygmy mammoth",
+     "p": 45,
+     "al": [
+      "channel islands mammoth",
+      "Mammuthus exilis"
+     ]
+    },
+    {
+     "n": "Southern mammoth",
+     "p": 60,
+     "al": [
+      "Mammuthus meridionalis"
+     ]
+    },
+    {
+     "n": "Cretan dwarf mammoth",
+     "p": 75,
+     "al": [
+      "Mammuthus creticus"
+     ]
+    },
+    {
+     "n": "Sardinian dwarf mammoth",
+     "p": 80,
+     "al": [
+      "Mammuthus lamarmorai"
+     ]
+    },
+    {
+     "n": "Mammuthus rumanus",
+     "p": 90,
+     "al": [
+      "rumanus"
+     ]
+    },
+    {
+     "n": "Mammuthus subplanifrons",
+     "p": 90,
+     "al": [
+      "subplanifrons"
+     ]
+    },
+    {
+     "n": "Mammuthus africanavus",
+     "p": 90,
+     "al": [
+      "africanavus",
+      "north african mammoth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p044",
+   "q": "Name a species of the sabre-toothed cat Smilodon.",
+   "themes": [
+    "extinction"
+   ],
+   "a": [
+    {
+     "n": "Smilodon fatalis",
+     "p": 15,
+     "al": [
+      "fatalis",
+      "smilodon"
+     ]
+    },
+    {
+     "n": "Smilodon populator",
+     "p": 50,
+     "al": [
+      "populator"
+     ]
+    },
+    {
+     "n": "Smilodon gracilis",
+     "p": 70,
+     "al": [
+      "gracilis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p045",
+   "q": "Name a scientist or artist who sailed on Cook’s Endeavour voyage, 1768–1771.",
+   "themes": [
+    "naturalists",
+    "expeditions"
+   ],
+   "a": [
+    {
+     "n": "Joseph Banks",
+     "p": 5,
+     "al": [
+      "banks",
+      "sir joseph banks"
+     ]
+    },
+    {
+     "n": "Daniel Solander",
+     "p": 30,
+     "al": [
+      "solander"
+     ]
+    },
+    {
+     "n": "Sydney Parkinson",
+     "p": 40,
+     "al": [
+      "parkinson"
+     ]
+    },
+    {
+     "n": "Charles Green",
+     "p": 60,
+     "al": [
+      "green"
+     ]
+    },
+    {
+     "n": "Herman Spöring",
+     "p": 75,
+     "al": [
+      "sporing",
+      "herman sporing",
+      "spöring"
+     ]
+    },
+    {
+     "n": "Alexander Buchan",
+     "p": 75,
+     "al": [
+      "buchan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p046",
+   "q": "Name one of Charles Darwin’s ten children.",
+   "themes": [
+    "naturalists"
+   ],
+   "a": [
+    {
+     "n": "Annie Darwin",
+     "p": 20,
+     "al": [
+      "annie",
+      "anne",
+      "anne elizabeth darwin"
+     ]
+    },
+    {
+     "n": "Francis Darwin",
+     "p": 25,
+     "al": [
+      "francis",
+      "frank darwin"
+     ]
+    },
+    {
+     "n": "George Darwin",
+     "p": 30,
+     "al": [
+      "george",
+      "george howard darwin"
+     ]
+    },
+    {
+     "n": "William Darwin",
+     "p": 35,
+     "al": [
+      "william",
+      "william erasmus darwin"
+     ]
+    },
+    {
+     "n": "Leonard Darwin",
+     "p": 40,
+     "al": [
+      "leonard"
+     ]
+    },
+    {
+     "n": "Horace Darwin",
+     "p": 45,
+     "al": [
+      "horace"
+     ]
+    },
+    {
+     "n": "Henrietta Darwin",
+     "p": 45,
+     "al": [
+      "henrietta",
+      "etty",
+      "henrietta litchfield"
+     ]
+    },
+    {
+     "n": "Elizabeth Darwin",
+     "p": 55,
+     "al": [
+      "elizabeth",
+      "bessy"
+     ]
+    },
+    {
+     "n": "Mary Darwin",
+     "p": 70,
+     "al": [
+      "mary",
+      "mary eleanor darwin"
+     ]
+    },
+    {
+     "n": "Charles Waring Darwin",
+     "p": 75,
+     "al": [
+      "charles waring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p047",
+   "q": "Name a scientist who shared the 1973 Nobel Prize for discoveries in animal behaviour.",
+   "themes": [
+    "naturalists",
+    "behaviour"
+   ],
+   "a": [
+    {
+     "n": "Konrad Lorenz",
+     "p": 15,
+     "al": [
+      "lorenz"
+     ]
+    },
+    {
+     "n": "Niko Tinbergen",
+     "p": 35,
+     "al": [
+      "tinbergen",
+      "nikolaas tinbergen"
+     ]
+    },
+    {
+     "n": "Karl von Frisch",
+     "p": 45,
+     "al": [
+      "von frisch",
+      "frisch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p048",
+   "q": "Name one of “Leakey’s Angels”, the three women Louis Leakey sent to study great apes.",
+   "themes": [
+    "naturalists",
+    "behaviour"
+   ],
+   "a": [
+    {
+     "n": "Jane Goodall",
+     "p": 5,
+     "al": [
+      "goodall"
+     ]
+    },
+    {
+     "n": "Dian Fossey",
+     "p": 15,
+     "al": [
+      "fossey"
+     ]
+    },
+    {
+     "n": "Biruté Galdikas",
+     "p": 50,
+     "al": [
+      "birute galdikas",
+      "galdikas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p049",
+   "q": "Name a series in David Attenborough’s “Life” sequence for the BBC, 1979–2008.",
+   "themes": [
+    "naturalists",
+    "media"
+   ],
+   "a": [
+    {
+     "n": "Life on Earth",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "The Living Planet",
+     "p": 35,
+     "al": [
+      "living planet"
+     ]
+    },
+    {
+     "n": "The Trials of Life",
+     "p": 35,
+     "al": [
+      "trials of life"
+     ]
+    },
+    {
+     "n": "Life in the Freezer",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "The Private Life of Plants",
+     "p": 30,
+     "al": [
+      "private life of plants"
+     ]
+    },
+    {
+     "n": "The Life of Birds",
+     "p": 25,
+     "al": [
+      "life of birds"
+     ]
+    },
+    {
+     "n": "The Life of Mammals",
+     "p": 25,
+     "al": [
+      "life of mammals"
+     ]
+    },
+    {
+     "n": "Life in the Undergrowth",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Life in Cold Blood",
+     "p": 45,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p050",
+   "q": "Name a book by Charles Darwin.",
+   "themes": [
+    "naturalists",
+    "evolution"
+   ],
+   "a": [
+    {
+     "n": "On the Origin of Species",
+     "p": 5,
+     "al": [
+      "origin of species",
+      "the origin of species",
+      "the origin"
+     ]
+    },
+    {
+     "n": "The Descent of Man",
+     "p": 20,
+     "al": [
+      "descent of man"
+     ]
+    },
+    {
+     "n": "The Voyage of the Beagle",
+     "p": 25,
+     "al": [
+      "voyage of the beagle",
+      "journal of researches"
+     ]
+    },
+    {
+     "n": "The Autobiography of Charles Darwin",
+     "p": 45,
+     "al": [
+      "autobiography"
+     ]
+    },
+    {
+     "n": "The Expression of the Emotions in Man and Animals",
+     "p": 45,
+     "al": [
+      "expression of the emotions",
+      "the expression of emotions"
+     ]
+    },
+    {
+     "n": "The Structure and Distribution of Coral Reefs",
+     "p": 50,
+     "al": [
+      "coral reefs",
+      "structure and distribution of coral reefs"
+     ]
+    },
+    {
+     "n": "The Formation of Vegetable Mould through the Action of Worms",
+     "p": 50,
+     "al": [
+      "worms",
+      "earthworms",
+      "vegetable mould"
+     ]
+    },
+    {
+     "n": "The Variation of Animals and Plants under Domestication",
+     "p": 60,
+     "al": [
+      "variation under domestication",
+      "variation of animals and plants"
+     ]
+    },
+    {
+     "n": "Insectivorous Plants",
+     "p": 65,
+     "al": []
+    },
+    {
+     "n": "The Fertilisation of Orchids",
+     "p": 65,
+     "al": [
+      "orchids",
+      "fertilisation of orchids",
+      "various contrivances"
+     ]
+    },
+    {
+     "n": "Climbing Plants",
+     "p": 75,
+     "al": [
+      "the movements and habits of climbing plants"
+     ]
+    },
+    {
+     "n": "A Monograph on the Cirripedia",
+     "p": 80,
+     "al": [
+      "barnacles",
+      "cirripedia"
+     ]
+    },
+    {
+     "n": "The Power of Movement in Plants",
+     "p": 80,
+     "al": [
+      "power of movement"
+     ]
+    },
+    {
+     "n": "Volcanic Islands",
+     "p": 85,
+     "al": [
+      "geological observations on volcanic islands"
+     ]
+    },
+    {
+     "n": "The Effects of Cross and Self Fertilisation",
+     "p": 85,
+     "al": [
+      "cross and self fertilisation"
+     ]
+    },
+    {
+     "n": "The Different Forms of Flowers",
+     "p": 85,
+     "al": [
+      "different forms of flowers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p051",
+   "q": "Name a ship used on one of James Cook’s three Pacific voyages.",
+   "themes": [
+    "expeditions"
+   ],
+   "a": [
+    {
+     "n": "Endeavour",
+     "p": 5,
+     "al": [
+      "hms endeavour"
+     ]
+    },
+    {
+     "n": "Resolution",
+     "p": 20,
+     "al": [
+      "hms resolution"
+     ]
+    },
+    {
+     "n": "Discovery",
+     "p": 35,
+     "al": [
+      "hms discovery"
+     ]
+    },
+    {
+     "n": "Adventure",
+     "p": 45,
+     "al": [
+      "hms adventure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p052",
+   "q": "Name a ship or boat of Scott’s or Shackleton’s Antarctic expeditions, 1901–1922.",
+   "themes": [
+    "expeditions"
+   ],
+   "a": [
+    {
+     "n": "Endurance",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Discovery",
+     "p": 20,
+     "al": [
+      "rrs discovery"
+     ]
+    },
+    {
+     "n": "Terra Nova",
+     "p": 20,
+     "al": []
+    },
+    {
+     "n": "James Caird",
+     "p": 30,
+     "al": [
+      "the james caird"
+     ]
+    },
+    {
+     "n": "Nimrod",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Quest",
+     "p": 50,
+     "al": []
+    },
+    {
+     "n": "Aurora",
+     "p": 55,
+     "al": [
+      "sy aurora"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p053",
+   "q": "Name a member of Alexander von Humboldt’s American expedition, 1799–1804.",
+   "themes": [
+    "expeditions",
+    "naturalists"
+   ],
+   "a": [
+    {
+     "n": "Alexander von Humboldt",
+     "p": 5,
+     "al": [
+      "humboldt",
+      "von humboldt"
+     ]
+    },
+    {
+     "n": "Aimé Bonpland",
+     "p": 40,
+     "al": [
+      "bonpland",
+      "aime bonpland"
+     ]
+    },
+    {
+     "n": "Carlos Montúfar",
+     "p": 80,
+     "al": [
+      "montufar",
+      "carlos montufar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p054",
+   "q": "Name a category of type specimen used in naming species.",
+   "themes": [
+    "museums",
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Holotype",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Paratype",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Syntype",
+     "p": 35,
+     "al": []
+    },
+    {
+     "n": "Lectotype",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Neotype",
+     "p": 45,
+     "al": []
+    },
+    {
+     "n": "Allotype",
+     "p": 60,
+     "al": []
+    },
+    {
+     "n": "Isotype",
+     "p": 65,
+     "al": []
+    },
+    {
+     "n": "Paralectotype",
+     "p": 70,
+     "al": []
+    },
+    {
+     "n": "Topotype",
+     "p": 70,
+     "al": []
+    },
+    {
+     "n": "Epitype",
+     "p": 80,
+     "al": []
+    },
+    {
+     "n": "Hapantotype",
+     "p": 90,
+     "al": []
+    },
+    {
+     "n": "Isolectotype",
+     "p": 85,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p055",
+   "q": "Name a city with a botanic garden on the UNESCO World Heritage list.",
+   "themes": [
+    "museums",
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "London",
+     "p": 5,
+     "al": [
+      "kew",
+      "kew gardens",
+      "royal botanic gardens kew"
+     ]
+    },
+    {
+     "n": "Singapore",
+     "p": 30,
+     "al": [
+      "singapore botanic gardens"
+     ]
+    },
+    {
+     "n": "Padua",
+     "p": 40,
+     "al": [
+      "padova",
+      "orto botanico di padova"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p056",
+   "q": "Name a terrestrial biome.",
+   "themes": [
+    "habitats"
+   ],
+   "a": [
+    {
+     "n": "Tropical rainforest",
+     "p": 5,
+     "al": [
+      "rainforest",
+      "tropical moist forest",
+      "jungle"
+     ]
+    },
+    {
+     "n": "Desert",
+     "p": 5,
+     "al": [
+      "deserts",
+      "xeric shrubland",
+      "deserts and xeric shrublands"
+     ]
+    },
+    {
+     "n": "Tundra",
+     "p": 10,
+     "al": [
+      "arctic tundra",
+      "alpine tundra"
+     ]
+    },
+    {
+     "n": "Savanna",
+     "p": 10,
+     "al": [
+      "savannah",
+      "tropical grassland"
+     ]
+    },
+    {
+     "n": "Taiga",
+     "p": 15,
+     "al": [
+      "boreal forest",
+      "boreal"
+     ]
+    },
+    {
+     "n": "Temperate deciduous forest",
+     "p": 15,
+     "al": [
+      "deciduous forest",
+      "temperate broadleaf forest",
+      "temperate forest"
+     ]
+    },
+    {
+     "n": "Temperate grassland",
+     "p": 20,
+     "al": [
+      "grassland",
+      "steppe",
+      "prairie",
+      "pampas",
+      "veld"
+     ]
+    },
+    {
+     "n": "Mediterranean scrub",
+     "p": 35,
+     "al": [
+      "mediterranean forest",
+      "chaparral",
+      "maquis",
+      "fynbos",
+      "mediterranean woodland"
+     ]
+    },
+    {
+     "n": "Temperate rainforest",
+     "p": 35,
+     "al": []
+    },
+    {
+     "n": "Mangroves",
+     "p": 40,
+     "al": [
+      "mangrove",
+      "mangrove forest"
+     ]
+    },
+    {
+     "n": "Montane grassland",
+     "p": 45,
+     "al": [
+      "montane grasslands and shrublands",
+      "alpine meadow",
+      "paramo",
+      "puna"
+     ]
+    },
+    {
+     "n": "Temperate coniferous forest",
+     "p": 40,
+     "al": [
+      "coniferous forest"
+     ]
+    },
+    {
+     "n": "Tropical dry forest",
+     "p": 45,
+     "al": [
+      "tropical dry broadleaf forest",
+      "monsoon forest"
+     ]
+    },
+    {
+     "n": "Flooded grassland",
+     "p": 60,
+     "al": [
+      "flooded grasslands and savannas",
+      "wetland"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p057",
+   "q": "Name one of the African Great Lakes.",
+   "themes": [
+    "habitats"
+   ],
+   "a": [
+    {
+     "n": "Lake Victoria",
+     "p": 5,
+     "al": [
+      "victoria",
+      "victoria nyanza"
+     ]
+    },
+    {
+     "n": "Lake Tanganyika",
+     "p": 15,
+     "al": [
+      "tanganyika"
+     ]
+    },
+    {
+     "n": "Lake Malawi",
+     "p": 15,
+     "al": [
+      "malawi",
+      "lake nyasa",
+      "nyasa"
+     ]
+    },
+    {
+     "n": "Lake Turkana",
+     "p": 35,
+     "al": [
+      "turkana",
+      "lake rudolf"
+     ]
+    },
+    {
+     "n": "Lake Albert",
+     "p": 40,
+     "al": [
+      "albert"
+     ]
+    },
+    {
+     "n": "Lake Kivu",
+     "p": 50,
+     "al": [
+      "kivu"
+     ]
+    },
+    {
+     "n": "Lake Edward",
+     "p": 55,
+     "al": [
+      "edward"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p058",
+   "q": "Name an animal scientists have dated to more than 200 years old.",
+   "themes": [
+    "records"
+   ],
+   "a": [
+    {
+     "n": "Greenland shark",
+     "p": 15,
+     "al": [
+      "Somniosus microcephalus"
+     ]
+    },
+    {
+     "n": "Bowhead whale",
+     "p": 25,
+     "al": [
+      "bowhead",
+      "Balaena mysticetus"
+     ]
+    },
+    {
+     "n": "Ocean quahog",
+     "p": 45,
+     "al": [
+      "quahog",
+      "icelandic cyprine",
+      "Arctica islandica",
+      "ming the clam"
+     ]
+    },
+    {
+     "n": "Freshwater pearl mussel",
+     "p": 60,
+     "al": [
+      "pearl mussel",
+      "Margaritifera margaritifera"
+     ]
+    },
+    {
+     "n": "Glass sponge",
+     "p": 55,
+     "al": [
+      "sponge",
+      "sponges",
+      "Monorhaphis",
+      "barrel sponge"
+     ]
+    },
+    {
+     "n": "Deep-sea coral",
+     "p": 55,
+     "al": [
+      "black coral",
+      "gold coral",
+      "Leiopathes",
+      "Gerardia",
+      "coral"
+     ]
+    },
+    {
+     "n": "Red sea urchin",
+     "p": 70,
+     "al": [
+      "Mesocentrotus franciscanus"
+     ]
+    },
+    {
+     "n": "Rougheye rockfish",
+     "p": 80,
+     "al": [
+      "Sebastes aleutianus"
+     ]
+    },
+    {
+     "n": "Tubeworm",
+     "p": 75,
+     "al": [
+      "tube worm",
+      "Escarpia",
+      "Lamellibrachia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p059",
+   "q": "Name an order of living mammals (scientific or common name).",
+   "themes": [
+    "mammals",
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Rodentia",
+     "p": 5,
+     "al": [
+      "rodents"
+     ]
+    },
+    {
+     "n": "Primates",
+     "p": 5,
+     "al": [
+      "primate"
+     ]
+    },
+    {
+     "n": "Carnivora",
+     "p": 5,
+     "al": [
+      "carnivorans",
+      "carnivores"
+     ]
+    },
+    {
+     "n": "Chiroptera",
+     "p": 10,
+     "al": [
+      "bats"
+     ]
+    },
+    {
+     "n": "Artiodactyla",
+     "p": 15,
+     "al": [
+      "even toed ungulates",
+      "cetartiodactyla"
+     ]
+    },
+    {
+     "n": "Cetacea",
+     "p": 15,
+     "al": [
+      "whales",
+      "whales and dolphins",
+      "cetaceans"
+     ]
+    },
+    {
+     "n": "Lagomorpha",
+     "p": 20,
+     "al": [
+      "rabbits",
+      "hares",
+      "pikas",
+      "lagomorphs"
+     ]
+    },
+    {
+     "n": "Perissodactyla",
+     "p": 25,
+     "al": [
+      "odd toed ungulates"
+     ]
+    },
+    {
+     "n": "Proboscidea",
+     "p": 30,
+     "al": [
+      "elephants"
+     ]
+    },
+    {
+     "n": "Sirenia",
+     "p": 30,
+     "al": [
+      "sea cows",
+      "manatees",
+      "sirenians"
+     ]
+    },
+    {
+     "n": "Monotremata",
+     "p": 30,
+     "al": [
+      "monotremes"
+     ]
+    },
+    {
+     "n": "Eulipotyphla",
+     "p": 45,
+     "al": [
+      "insectivores",
+      "insectivora",
+      "shrews",
+      "hedgehogs",
+      "moles"
+     ]
+    },
+    {
+     "n": "Pholidota",
+     "p": 45,
+     "al": [
+      "pangolins"
+     ]
+    },
+    {
+     "n": "Pilosa",
+     "p": 50,
+     "al": [
+      "anteaters",
+      "sloths",
+      "xenarthra"
+     ]
+    },
+    {
+     "n": "Cingulata",
+     "p": 55,
+     "al": [
+      "armadillos"
+     ]
+    },
+    {
+     "n": "Diprotodontia",
+     "p": 50,
+     "al": [
+      "kangaroos",
+      "koalas",
+      "wombats",
+      "possums"
+     ]
+    },
+    {
+     "n": "Dasyuromorphia",
+     "p": 60,
+     "al": [
+      "dasyurids",
+      "quolls",
+      "tasmanian devils"
+     ]
+    },
+    {
+     "n": "Didelphimorphia",
+     "p": 60,
+     "al": [
+      "opossums"
+     ]
+    },
+    {
+     "n": "Hyracoidea",
+     "p": 60,
+     "al": [
+      "hyraxes"
+     ]
+    },
+    {
+     "n": "Tubulidentata",
+     "p": 60,
+     "al": [
+      "aardvark",
+      "aardvarks"
+     ]
+    },
+    {
+     "n": "Peramelemorphia",
+     "p": 70,
+     "al": [
+      "bandicoots",
+      "bilbies"
+     ]
+    },
+    {
+     "n": "Macroscelidea",
+     "p": 70,
+     "al": [
+      "elephant shrews",
+      "sengis"
+     ]
+    },
+    {
+     "n": "Afrosoricida",
+     "p": 75,
+     "al": [
+      "tenrecs",
+      "golden moles"
+     ]
+    },
+    {
+     "n": "Scandentia",
+     "p": 75,
+     "al": [
+      "treeshrews",
+      "tree shrews"
+     ]
+    },
+    {
+     "n": "Dermoptera",
+     "p": 80,
+     "al": [
+      "colugos",
+      "flying lemurs"
+     ]
+    },
+    {
+     "n": "Notoryctemorphia",
+     "p": 85,
+     "al": [
+      "marsupial moles"
+     ]
+    },
+    {
+     "n": "Microbiotheria",
+     "p": 90,
+     "al": [
+      "monito del monte"
+     ]
+    },
+    {
+     "n": "Paucituberculata",
+     "p": 90,
+     "al": [
+      "shrew opossums"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p060",
+   "q": "Name a living species of zebra.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Plains zebra",
+     "p": 5,
+     "al": [
+      "common zebra",
+      "burchells zebra",
+      "zebra",
+      "Equus quagga"
+     ]
+    },
+    {
+     "n": "Grévy’s zebra",
+     "p": 25,
+     "al": [
+      "grevys zebra",
+      "imperial zebra",
+      "Equus grevyi"
+     ]
+    },
+    {
+     "n": "Mountain zebra",
+     "p": 30,
+     "al": [
+      "cape mountain zebra",
+      "hartmanns mountain zebra",
+      "Equus zebra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p061",
+   "q": "Name a living species of crane (family Gruidae).",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Common crane",
+     "p": 5,
+     "al": [
+      "eurasian crane",
+      "Grus grus"
+     ]
+    },
+    {
+     "n": "Red-crowned crane",
+     "p": 15,
+     "al": [
+      "japanese crane",
+      "manchurian crane",
+      "Grus japonensis"
+     ]
+    },
+    {
+     "n": "Whooping crane",
+     "p": 15,
+     "al": [
+      "Grus americana"
+     ]
+    },
+    {
+     "n": "Sandhill crane",
+     "p": 15,
+     "al": [
+      "Antigone canadensis"
+     ]
+    },
+    {
+     "n": "Grey crowned crane",
+     "p": 20,
+     "al": [
+      "crowned crane",
+      "Balearica regulorum"
+     ]
+    },
+    {
+     "n": "Sarus crane",
+     "p": 30,
+     "al": [
+      "Antigone antigone"
+     ]
+    },
+    {
+     "n": "Demoiselle crane",
+     "p": 35,
+     "al": [
+      "Anthropoides virgo",
+      "Grus virgo"
+     ]
+    },
+    {
+     "n": "Black crowned crane",
+     "p": 40,
+     "al": [
+      "Balearica pavonina"
+     ]
+    },
+    {
+     "n": "Siberian crane",
+     "p": 40,
+     "al": [
+      "Leucogeranus leucogeranus"
+     ]
+    },
+    {
+     "n": "Blue crane",
+     "p": 45,
+     "al": [
+      "stanley crane",
+      "Anthropoides paradiseus"
+     ]
+    },
+    {
+     "n": "Brolga",
+     "p": 45,
+     "al": [
+      "Antigone rubicunda"
+     ]
+    },
+    {
+     "n": "Wattled crane",
+     "p": 55,
+     "al": [
+      "Bugeranus carunculatus"
+     ]
+    },
+    {
+     "n": "Black-necked crane",
+     "p": 60,
+     "al": [
+      "Grus nigricollis"
+     ]
+    },
+    {
+     "n": "Hooded crane",
+     "p": 65,
+     "al": [
+      "Grus monacha"
+     ]
+    },
+    {
+     "n": "White-naped crane",
+     "p": 65,
+     "al": [
+      "Antigone vipio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p062",
+   "q": "Name an owl species that breeds in Europe.",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Barn owl",
+     "p": 5,
+     "al": [
+      "Tyto alba"
+     ]
+    },
+    {
+     "n": "Tawny owl",
+     "p": 5,
+     "al": [
+      "Strix aluco"
+     ]
+    },
+    {
+     "n": "Little owl",
+     "p": 15,
+     "al": [
+      "Athene noctua"
+     ]
+    },
+    {
+     "n": "Eurasian eagle-owl",
+     "p": 15,
+     "al": [
+      "eagle owl",
+      "Bubo bubo"
+     ]
+    },
+    {
+     "n": "Snowy owl",
+     "p": 20,
+     "al": [
+      "Bubo scandiacus"
+     ]
+    },
+    {
+     "n": "Long-eared owl",
+     "p": 20,
+     "al": [
+      "Asio otus"
+     ]
+    },
+    {
+     "n": "Short-eared owl",
+     "p": 25,
+     "al": [
+      "Asio flammeus"
+     ]
+    },
+    {
+     "n": "Eurasian scops owl",
+     "p": 35,
+     "al": [
+      "scops owl",
+      "Otus scops"
+     ]
+    },
+    {
+     "n": "Great grey owl",
+     "p": 40,
+     "al": [
+      "great gray owl",
+      "Strix nebulosa"
+     ]
+    },
+    {
+     "n": "Ural owl",
+     "p": 50,
+     "al": [
+      "Strix uralensis"
+     ]
+    },
+    {
+     "n": "Tengmalm’s owl",
+     "p": 50,
+     "al": [
+      "tengmalms owl",
+      "boreal owl",
+      "Aegolius funereus"
+     ]
+    },
+    {
+     "n": "Eurasian pygmy owl",
+     "p": 50,
+     "al": [
+      "pygmy owl",
+      "Glaucidium passerinum"
+     ]
+    },
+    {
+     "n": "Northern hawk-owl",
+     "p": 60,
+     "al": [
+      "hawk owl",
+      "Surnia ulula"
+     ]
+    },
+    {
+     "n": "Cyprus scops owl",
+     "p": 85,
+     "al": [
+      "Otus cyprius"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p063",
+   "q": "Name a living species of otter.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Eurasian otter",
+     "p": 5,
+     "al": [
+      "european otter",
+      "otter",
+      "Lutra lutra"
+     ]
+    },
+    {
+     "n": "Sea otter",
+     "p": 5,
+     "al": [
+      "Enhydra lutris"
+     ]
+    },
+    {
+     "n": "Giant otter",
+     "p": 20,
+     "al": [
+      "giant river otter",
+      "Pteronura brasiliensis"
+     ]
+    },
+    {
+     "n": "North American river otter",
+     "p": 20,
+     "al": [
+      "river otter",
+      "Lontra canadensis"
+     ]
+    },
+    {
+     "n": "Asian small-clawed otter",
+     "p": 35,
+     "al": [
+      "small clawed otter",
+      "Aonyx cinereus"
+     ]
+    },
+    {
+     "n": "Smooth-coated otter",
+     "p": 50,
+     "al": [
+      "Lutrogale perspicillata"
+     ]
+    },
+    {
+     "n": "African clawless otter",
+     "p": 50,
+     "al": [
+      "cape clawless otter",
+      "Aonyx capensis"
+     ]
+    },
+    {
+     "n": "Neotropical otter",
+     "p": 60,
+     "al": [
+      "neotropical river otter",
+      "Lontra longicaudis"
+     ]
+    },
+    {
+     "n": "Spotted-necked otter",
+     "p": 65,
+     "al": [
+      "speckle throated otter",
+      "Hydrictis maculicollis"
+     ]
+    },
+    {
+     "n": "Marine otter",
+     "p": 70,
+     "al": [
+      "chungungo",
+      "Lontra felina"
+     ]
+    },
+    {
+     "n": "Southern river otter",
+     "p": 75,
+     "al": [
+      "huillin",
+      "Lontra provocax"
+     ]
+    },
+    {
+     "n": "Congo clawless otter",
+     "p": 80,
+     "al": [
+      "Aonyx congicus"
+     ]
+    },
+    {
+     "n": "Hairy-nosed otter",
+     "p": 80,
+     "al": [
+      "Lutra sumatrana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p064",
+   "q": "Name a living species of tuna in the genus Thunnus.",
+   "themes": [
+    "fish",
+    "marine"
+   ],
+   "a": [
+    {
+     "n": "Atlantic bluefin tuna",
+     "p": 10,
+     "al": [
+      "bluefin",
+      "bluefin tuna",
+      "northern bluefin",
+      "Thunnus thynnus"
+     ]
+    },
+    {
+     "n": "Yellowfin tuna",
+     "p": 10,
+     "al": [
+      "yellowfin",
+      "ahi",
+      "Thunnus albacares"
+     ]
+    },
+    {
+     "n": "Albacore",
+     "p": 15,
+     "al": [
+      "albacore tuna",
+      "longfin tuna",
+      "Thunnus alalunga"
+     ]
+    },
+    {
+     "n": "Bigeye tuna",
+     "p": 25,
+     "al": [
+      "bigeye",
+      "Thunnus obesus"
+     ]
+    },
+    {
+     "n": "Pacific bluefin tuna",
+     "p": 30,
+     "al": [
+      "Thunnus orientalis"
+     ]
+    },
+    {
+     "n": "Southern bluefin tuna",
+     "p": 40,
+     "al": [
+      "Thunnus maccoyii"
+     ]
+    },
+    {
+     "n": "Blackfin tuna",
+     "p": 60,
+     "al": [
+      "Thunnus atlanticus"
+     ]
+    },
+    {
+     "n": "Longtail tuna",
+     "p": 65,
+     "al": [
+      "northern bluefin tuna of australia",
+      "tongol",
+      "Thunnus tonggol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p065",
+   "q": "Name a living species of lungfish.",
+   "themes": [
+    "fish",
+    "evolution"
+   ],
+   "a": [
+    {
+     "n": "Australian lungfish",
+     "p": 15,
+     "al": [
+      "queensland lungfish",
+      "Neoceratodus forsteri"
+     ]
+    },
+    {
+     "n": "South American lungfish",
+     "p": 25,
+     "al": [
+      "Lepidosiren paradoxa"
+     ]
+    },
+    {
+     "n": "Marbled lungfish",
+     "p": 40,
+     "al": [
+      "african lungfish",
+      "Protopterus aethiopicus"
+     ]
+    },
+    {
+     "n": "West African lungfish",
+     "p": 55,
+     "al": [
+      "Protopterus annectens"
+     ]
+    },
+    {
+     "n": "Spotted African lungfish",
+     "p": 70,
+     "al": [
+      "slender lungfish",
+      "Protopterus dolloi"
+     ]
+    },
+    {
+     "n": "Gilled African lungfish",
+     "p": 75,
+     "al": [
+      "Protopterus amphibius"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p066",
+   "q": "Name a woman who won the Nobel Prize in Physiology or Medicine, 1901–2025.",
+   "themes": [
+    "science"
+   ],
+   "a": [
+    {
+     "n": "Barbara McClintock",
+     "p": 20,
+     "al": [
+      "mcclintock"
+     ]
+    },
+    {
+     "n": "Tu Youyou",
+     "p": 30,
+     "al": [
+      "youyou tu"
+     ]
+    },
+    {
+     "n": "Katalin Karikó",
+     "p": 30,
+     "al": [
+      "kariko",
+      "katalin kariko"
+     ]
+    },
+    {
+     "n": "Gerty Cori",
+     "p": 40,
+     "al": [
+      "cori",
+      "gerty theresa cori"
+     ]
+    },
+    {
+     "n": "Rita Levi-Montalcini",
+     "p": 40,
+     "al": [
+      "levi montalcini"
+     ]
+    },
+    {
+     "n": "Christiane Nüsslein-Volhard",
+     "p": 40,
+     "al": [
+      "nusslein volhard",
+      "christiane nusslein volhard"
+     ]
+    },
+    {
+     "n": "Françoise Barré-Sinoussi",
+     "p": 45,
+     "al": [
+      "barre sinoussi",
+      "francoise barre sinoussi"
+     ]
+    },
+    {
+     "n": "Elizabeth Blackburn",
+     "p": 45,
+     "al": [
+      "blackburn"
+     ]
+    },
+    {
+     "n": "May-Britt Moser",
+     "p": 45,
+     "al": [
+      "moser",
+      "may britt moser"
+     ]
+    },
+    {
+     "n": "Gertrude Elion",
+     "p": 55,
+     "al": [
+      "elion",
+      "gertrude b elion"
+     ]
+    },
+    {
+     "n": "Rosalyn Yalow",
+     "p": 55,
+     "al": [
+      "yalow",
+      "rosalyn sussman yalow"
+     ]
+    },
+    {
+     "n": "Carol Greider",
+     "p": 55,
+     "al": [
+      "greider"
+     ]
+    },
+    {
+     "n": "Linda Buck",
+     "p": 60,
+     "al": [
+      "buck"
+     ]
+    },
+    {
+     "n": "Mary Brunkow",
+     "p": 70,
+     "al": [
+      "brunkow",
+      "mary e brunkow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p067",
+   "q": "Name one of the eight main ranks of biological classification.",
+   "themes": [
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Species",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Genus",
+     "p": 5,
+     "al": [
+      "genera"
+     ]
+    },
+    {
+     "n": "Family",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Order",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Class",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Kingdom",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Phylum",
+     "p": 20,
+     "al": [
+      "division",
+      "phyla"
+     ]
+    },
+    {
+     "n": "Domain",
+     "p": 40,
+     "al": [
+      "empire",
+      "superkingdom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p068",
+   "q": "Name a scientist who rediscovered Mendel’s laws of inheritance in 1900.",
+   "themes": [
+    "evolution",
+    "tough"
+   ],
+   "a": [
+    {
+     "n": "Hugo de Vries",
+     "p": 30,
+     "al": [
+      "de vries"
+     ]
+    },
+    {
+     "n": "Carl Correns",
+     "p": 50,
+     "al": [
+      "correns"
+     ]
+    },
+    {
+     "n": "Erich von Tschermak",
+     "p": 60,
+     "al": [
+      "tschermak",
+      "von tschermak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p069",
+   "q": "Name one of the seven pea-plant traits Gregor Mendel studied.",
+   "themes": [
+    "evolution",
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Flower colour",
+     "p": 10,
+     "al": [
+      "flower color",
+      "petal colour"
+     ]
+    },
+    {
+     "n": "Seed shape",
+     "p": 15,
+     "al": [
+      "pea shape",
+      "round or wrinkled",
+      "seed form"
+     ]
+    },
+    {
+     "n": "Seed colour",
+     "p": 15,
+     "al": [
+      "seed color",
+      "pea colour",
+      "yellow or green seeds"
+     ]
+    },
+    {
+     "n": "Stem length",
+     "p": 20,
+     "al": [
+      "plant height",
+      "height",
+      "tall or short",
+      "stem height"
+     ]
+    },
+    {
+     "n": "Pod shape",
+     "p": 35,
+     "al": [
+      "pod form"
+     ]
+    },
+    {
+     "n": "Pod colour",
+     "p": 35,
+     "al": [
+      "pod color"
+     ]
+    },
+    {
+     "n": "Flower position",
+     "p": 45,
+     "al": [
+      "flower location",
+      "axial or terminal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p070",
+   "q": "Name a living species of hyena (family Hyaenidae).",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Spotted hyena",
+     "p": 5,
+     "al": [
+      "laughing hyena",
+      "hyena",
+      "Crocuta crocuta"
+     ]
+    },
+    {
+     "n": "Striped hyena",
+     "p": 20,
+     "al": [
+      "Hyaena hyaena"
+     ]
+    },
+    {
+     "n": "Brown hyena",
+     "p": 30,
+     "al": [
+      "strandwolf",
+      "Parahyaena brunnea"
+     ]
+    },
+    {
+     "n": "Aardwolf",
+     "p": 50,
+     "al": [
+      "Proteles cristatus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p071",
+   "q": "Name a fish in the salmon and trout genus Oncorhynchus.",
+   "themes": [
+    "fish"
+   ],
+   "a": [
+    {
+     "n": "Chinook salmon",
+     "p": 10,
+     "al": [
+      "chinook",
+      "king salmon",
+      "Oncorhynchus tshawytscha"
+     ]
+    },
+    {
+     "n": "Sockeye salmon",
+     "p": 10,
+     "al": [
+      "sockeye",
+      "red salmon",
+      "kokanee",
+      "Oncorhynchus nerka"
+     ]
+    },
+    {
+     "n": "Rainbow trout",
+     "p": 10,
+     "al": [
+      "steelhead",
+      "rainbow",
+      "Oncorhynchus mykiss"
+     ]
+    },
+    {
+     "n": "Coho salmon",
+     "p": 20,
+     "al": [
+      "coho",
+      "silver salmon",
+      "Oncorhynchus kisutch"
+     ]
+    },
+    {
+     "n": "Pink salmon",
+     "p": 25,
+     "al": [
+      "humpback salmon",
+      "humpy",
+      "Oncorhynchus gorbuscha"
+     ]
+    },
+    {
+     "n": "Chum salmon",
+     "p": 30,
+     "al": [
+      "dog salmon",
+      "keta",
+      "Oncorhynchus keta"
+     ]
+    },
+    {
+     "n": "Cutthroat trout",
+     "p": 40,
+     "al": [
+      "cutthroat",
+      "Oncorhynchus clarkii"
+     ]
+    },
+    {
+     "n": "Masu salmon",
+     "p": 55,
+     "al": [
+      "cherry salmon",
+      "yamame",
+      "amago",
+      "Oncorhynchus masou"
+     ]
+    },
+    {
+     "n": "Gila trout",
+     "p": 75,
+     "al": [
+      "Oncorhynchus gilae"
+     ]
+    },
+    {
+     "n": "Apache trout",
+     "p": 80,
+     "al": [
+      "Oncorhynchus apache"
+     ]
+    },
+    {
+     "n": "Mexican golden trout",
+     "p": 85,
+     "al": [
+      "Oncorhynchus chrysogaster"
+     ]
+    },
+    {
+     "n": "Biwa trout",
+     "p": 85,
+     "al": [
+      "Oncorhynchus rhodurus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p072",
+   "q": "Name a living species of pangolin.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Chinese pangolin",
+     "p": 15,
+     "al": [
+      "Manis pentadactyla"
+     ]
+    },
+    {
+     "n": "Sunda pangolin",
+     "p": 25,
+     "al": [
+      "malayan pangolin",
+      "javan pangolin",
+      "Manis javanica"
+     ]
+    },
+    {
+     "n": "Indian pangolin",
+     "p": 25,
+     "al": [
+      "thick tailed pangolin",
+      "Manis crassicaudata"
+     ]
+    },
+    {
+     "n": "Giant pangolin",
+     "p": 30,
+     "al": [
+      "Smutsia gigantea"
+     ]
+    },
+    {
+     "n": "Ground pangolin",
+     "p": 35,
+     "al": [
+      "temmincks pangolin",
+      "cape pangolin",
+      "Smutsia temminckii"
+     ]
+    },
+    {
+     "n": "Philippine pangolin",
+     "p": 45,
+     "al": [
+      "Manis culionensis"
+     ]
+    },
+    {
+     "n": "White-bellied pangolin",
+     "p": 55,
+     "al": [
+      "tree pangolin",
+      "Phataginus tricuspis"
+     ]
+    },
+    {
+     "n": "Black-bellied pangolin",
+     "p": 60,
+     "al": [
+      "long tailed pangolin",
+      "Phataginus tetradactyla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p073",
+   "q": "Name a living species of tapir.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "South American tapir",
+     "p": 10,
+     "al": [
+      "lowland tapir",
+      "brazilian tapir",
+      "Tapirus terrestris"
+     ]
+    },
+    {
+     "n": "Malayan tapir",
+     "p": 15,
+     "al": [
+      "asian tapir",
+      "Tapirus indicus"
+     ]
+    },
+    {
+     "n": "Baird’s tapir",
+     "p": 30,
+     "al": [
+      "bairds tapir",
+      "central american tapir",
+      "Tapirus bairdii"
+     ]
+    },
+    {
+     "n": "Mountain tapir",
+     "p": 40,
+     "al": [
+      "woolly tapir",
+      "andean tapir",
+      "Tapirus pinchaque"
+     ]
+    },
+    {
+     "n": "Kabomani tapir",
+     "p": 85,
+     "al": [
+      "little black tapir",
+      "Tapirus kabomani"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p074",
+   "q": "Name a school or university Charles Darwin studied at.",
+   "themes": [
+    "education"
+   ],
+   "a": [
+    {
+     "n": "University of Cambridge",
+     "p": 10,
+     "al": [
+      "cambridge",
+      "christs college",
+      "christ s college cambridge"
+     ]
+    },
+    {
+     "n": "University of Edinburgh",
+     "p": 20,
+     "al": [
+      "edinburgh",
+      "edinburgh university"
+     ]
+    },
+    {
+     "n": "Shrewsbury School",
+     "p": 55,
+     "al": [
+      "shrewsbury"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p075",
+   "q": "Name a living species of sloth.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Brown-throated sloth",
+     "p": 15,
+     "al": [
+      "brown throated three toed sloth",
+      "three toed sloth",
+      "Bradypus variegatus"
+     ]
+    },
+    {
+     "n": "Linnaeus’s two-toed sloth",
+     "p": 15,
+     "al": [
+      "two toed sloth",
+      "southern two toed sloth",
+      "linnaeuss two toed sloth",
+      "Choloepus didactylus"
+     ]
+    },
+    {
+     "n": "Hoffmann’s two-toed sloth",
+     "p": 30,
+     "al": [
+      "hoffmanns two toed sloth",
+      "Choloepus hoffmanni"
+     ]
+    },
+    {
+     "n": "Pale-throated sloth",
+     "p": 45,
+     "al": [
+      "pale throated three toed sloth",
+      "Bradypus tridactylus"
+     ]
+    },
+    {
+     "n": "Maned sloth",
+     "p": 55,
+     "al": [
+      "maned three toed sloth",
+      "Bradypus torquatus"
+     ]
+    },
+    {
+     "n": "Pygmy three-toed sloth",
+     "p": 60,
+     "al": [
+      "pygmy sloth",
+      "Bradypus pygmaeus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p076",
+   "q": "Name a living species of puffin.",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Atlantic puffin",
+     "p": 5,
+     "al": [
+      "common puffin",
+      "puffin",
+      "Fratercula arctica"
+     ]
+    },
+    {
+     "n": "Tufted puffin",
+     "p": 30,
+     "al": [
+      "Fratercula cirrhata"
+     ]
+    },
+    {
+     "n": "Horned puffin",
+     "p": 35,
+     "al": [
+      "Fratercula corniculata"
+     ]
+    }
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "id": "m01",
+   "map": "asia",
+   "q": "Pin any country where wild snow leopards live.",
+   "themes": [
+    "mammals"
+   ],
+   "countries": {
+    "China": 5,
+    "Nepal": 10,
+    "India": 15,
+    "Mongolia": 25,
+    "Bhutan": 35,
+    "Pakistan": 35,
+    "Afghanistan": 45,
+    "Kyrgyzstan": 50,
+    "Tajikistan": 55,
+    "Russia": 60,
+    "Kazakhstan": 65,
+    "Uzbekistan": 80
+   }
+  },
+  {
+   "id": "m02",
+   "map": "europe",
+   "q": "Drop a pin on Down House, Darwin’s home for forty years.",
+   "themes": [
+    "naturalists"
+   ],
+   "ll": [
+    51.331,
+    0.053
+   ],
+   "name": "Down House, Kent"
+  },
+  {
+   "id": "m03",
+   "map": "americas",
+   "q": "Pin any country that holds part of the Amazon rainforest.",
+   "themes": [
+    "habitats"
+   ],
+   "countries": {
+    "Brazil": 5,
+    "Peru": 10,
+    "Colombia": 15,
+    "Bolivia": 25,
+    "Ecuador": 25,
+    "Venezuela": 35,
+    "Guyana": 50,
+    "Suriname": 55,
+    "France": 70
+   }
+  },
+  {
+   "id": "m04",
+   "map": "africa",
+   "q": "Drop a pin on Olduvai Gorge, the “Cradle of Mankind”.",
+   "themes": [
+    "evolution"
+   ],
+   "ll": [
+    -2.993,
+    35.352
+   ],
+   "name": "Olduvai Gorge, Tanzania"
+  },
+  {
+   "id": "m05",
+   "map": "world",
+   "q": "Pin any country where wild polar bears live.",
+   "themes": [
+    "mammals"
+   ],
+   "countries": {
+    "Canada": 5,
+    "Greenland": 15,
+    "Russia": 20,
+    "United States": 25,
+    "Norway": 35
+   }
+  },
+  {
+   "id": "m06",
+   "map": "americas",
+   "q": "Drop a pin on the Burgess Shale fossil site.",
+   "themes": [
+    "fossils"
+   ],
+   "ll": [
+    51.43,
+    -116.47
+   ],
+   "name": "Burgess Shale, Canada"
+  },
+  {
+   "id": "m07",
+   "map": "africa",
+   "q": "Pin any country where wild mountain gorillas live.",
+   "themes": [
+    "mammals"
+   ],
+   "countries": {
+    "Rwanda": 10,
+    "Uganda": 20,
+    "DR Congo": 30
+   }
+  },
+  {
+   "id": "m08",
+   "map": "oceania",
+   "q": "Drop a pin on Komodo, home island of the Komodo dragon.",
+   "themes": [
+    "reptiles"
+   ],
+   "ll": [
+    -8.55,
+    119.49
+   ],
+   "name": "Komodo, Indonesia"
+  },
+  {
+   "id": "m09",
+   "map": "world",
+   "q": "Pin any present-day country where Darwin went ashore on the Beagle voyage, other than England.",
+   "themes": [
+    "naturalists",
+    "expeditions"
+   ],
+   "countries": {
+    "Ecuador": 5,
+    "Brazil": 15,
+    "Argentina": 15,
+    "Chile": 20,
+    "Australia": 25,
+    "New Zealand": 35,
+    "South Africa": 40,
+    "Peru": 45,
+    "Uruguay": 50,
+    "Cape Verde": 60,
+    "Mauritius": 65,
+    "France": 70,
+    "Portugal": 75,
+    "Saint Helena": 80
+   }
+  },
+  {
+   "id": "m10",
+   "map": "europe",
+   "q": "Drop a pin on the Messel Pit fossil site.",
+   "themes": [
+    "fossils"
+   ],
+   "ll": [
+    49.917,
+    8.757
+   ],
+   "name": "Messel Pit, Germany"
+  },
+  {
+   "id": "m11",
+   "map": "oceania",
+   "q": "Pin any country where a kangaroo or tree-kangaroo is native.",
+   "themes": [
+    "mammals"
+   ],
+   "countries": {
+    "Australia": 5,
+    "Papua New Guinea": 40,
+    "Indonesia": 70
+   }
+  },
+  {
+   "id": "m12",
+   "map": "africa",
+   "q": "Drop a pin on the Okavango Delta.",
+   "themes": [
+    "habitats"
+   ],
+   "ll": [
+    -19.3,
+    22.9
+   ],
+   "name": "Okavango Delta, Botswana"
+  },
+  {
+   "id": "m13",
+   "map": "world",
+   "q": "Pin any one of the 17 “megadiverse” countries named by Conservation International.",
+   "themes": [
+    "records"
+   ],
+   "countries": {
+    "Brazil": 5,
+    "Australia": 10,
+    "Indonesia": 10,
+    "Madagascar": 15,
+    "Colombia": 15,
+    "Mexico": 20,
+    "Ecuador": 20,
+    "Peru": 20,
+    "China": 25,
+    "India": 25,
+    "United States": 30,
+    "Papua New Guinea": 35,
+    "Malaysia": 40,
+    "Philippines": 40,
+    "South Africa": 40,
+    "Venezuela": 45,
+    "DR Congo": 45
+   }
+  },
+  {
+   "id": "m14",
+   "map": "asia",
+   "q": "Drop a pin on Lake Baikal, the world’s deepest lake.",
+   "themes": [
+    "habitats"
+   ],
+   "ll": [
+    53.5,
+    108
+   ],
+   "name": "Lake Baikal, Russia"
+  },
+  {
+   "id": "m15",
+   "map": "africa",
+   "q": "Pin any country with a shore on Lake Victoria.",
+   "themes": [
+    "habitats"
+   ],
+   "countries": {
+    "Tanzania": 10,
+    "Uganda": 10,
+    "Kenya": 15
+   }
+  },
+  {
+   "id": "m16",
+   "map": "europe",
+   "q": "Drop a pin on Uppsala, where Linnaeus taught and kept his garden.",
+   "themes": [
+    "naturalists"
+   ],
+   "ll": [
+    59.858,
+    17.639
+   ],
+   "name": "Uppsala, Sweden"
+  }
+ ],
+ "mysteries": [
+  {
+   "id": "r01",
+   "name": "Alfred Russel Wallace",
+   "kind": "naturalist",
+   "al": [
+    "wallace",
+    "alfred wallace",
+    "a r wallace"
+   ],
+   "clues": [
+    "Lost almost his whole collection when his ship burned and sank in 1852.",
+    "Spent eight years collecting in the Malay Archipelago.",
+    "A line dividing Asian and Australian fauna is named after him.",
+    "Sent Darwin a letter from Ternate in 1858 that hurried along the Origin of Species.",
+    "Co-discoverer of evolution by natural selection."
+   ]
+  },
+  {
+   "id": "r02",
+   "name": "Coelacanth",
+   "kind": "species",
+   "al": [
+    "coelacanths",
+    "latimeria",
+    "latimeria chalumnae",
+    "west indian ocean coelacanth",
+    "indonesian coelacanth"
+   ],
+   "clues": [
+    "Its notochord stays a fluid-filled tube for life.",
+    "A second species was found in an Indonesian fish market in 1997.",
+    "Marjorie Courtenay-Latimer spotted one in a trawler’s catch in 1938.",
+    "A lobe-finned fish once thought to have died out 66 million years ago.",
+    "The most famous “living fossil”, rediscovered off South Africa."
+   ]
+  },
+  {
+   "id": "r03",
+   "name": "Dippy",
+   "kind": "specimen",
+   "al": [
+    "dippy the dinosaur",
+    "diplodocus",
+    "diplodocus carnegii",
+    "dippy the diplodocus"
+   ],
+   "clues": [
+    "Andrew Carnegie sent copies to the rulers of several countries.",
+    "The original is in a museum in Pittsburgh.",
+    "A London copy toured England, Scotland, Wales and Northern Ireland from 2018.",
+    "Stood in the Hintze Hall of London’s Natural History Museum until 2017.",
+    "A plaster cast of a long-necked sauropod, Diplodocus carnegii."
+   ]
+  },
+  {
+   "id": "r04",
+   "name": "Maria Sibylla Merian",
+   "kind": "naturalist",
+   "al": [
+    "merian",
+    "maria merian",
+    "sibylla merian"
+   ],
+   "clues": [
+    "Born in Frankfurt in 1647 to an engraver’s family.",
+    "Sailed to Surinam with her daughter in 1699 to study insects.",
+    "Published Metamorphosis insectorum Surinamensium in 1705.",
+    "Showed that caterpillars and butterflies were one animal, and drew their host plants.",
+    "German-born naturalist and artist who once featured on the 500 Deutsche Mark note."
+   ]
+  },
+  {
+   "id": "r05",
+   "name": "Challenger expedition",
+   "kind": "expedition",
+   "al": [
+    "hms challenger",
+    "challenger",
+    "the challenger expedition"
+   ],
+   "clues": [
+    "Its report ran to 50 volumes and took 23 years to publish.",
+    "Charles Wyville Thomson was its chief scientist.",
+    "Took a sounding of more than 8 km in the Mariana Trench.",
+    "Sailed round the world from 1872 to 1876.",
+    "A Royal Navy corvette that founded the science of oceanography."
+   ]
+  },
+  {
+   "id": "r06",
+   "name": "Thylacine",
+   "kind": "species",
+   "al": [
+    "tasmanian tiger",
+    "tasmanian wolf",
+    "thylacinus cynocephalus"
+   ],
+   "clues": [
+    "Could open its jaws unusually wide.",
+    "Disappeared from mainland Australia about 3,000 years ago.",
+    "Its last known individual, often called Benjamin, died in Hobart Zoo in 1936.",
+    "A striped marsupial predator.",
+    "Also called the Tasmanian tiger."
+   ]
+  },
+  {
+   "id": "r07",
+   "name": "Sue",
+   "kind": "specimen",
+   "al": [
+    "sue the t rex",
+    "sue the trex",
+    "fmnh pr 2081",
+    "sue tyrannosaurus"
+   ],
+   "clues": [
+    "Catalogue number FMNH PR 2081.",
+    "Sold at auction at Sotheby’s in 1997 for more than 8 million US dollars.",
+    "Found in South Dakota in 1990 by Sue Hendrickson.",
+    "On show at the Field Museum in Chicago.",
+    "One of the largest and most complete Tyrannosaurus rex skeletons."
+   ]
+  },
+  {
+   "id": "r08",
+   "name": "Carl Linnaeus",
+   "kind": "naturalist",
+   "al": [
+    "linnaeus",
+    "carl von linne",
+    "carl von linné",
+    "linne",
+    "carolus linnaeus"
+   ],
+   "clues": [
+    "Travelled through Lapland in 1732 and wrote it up as Flora Lapponica.",
+    "Professor of medicine and botany at Uppsala.",
+    "His Species Plantarum of 1753 is the starting point for naming plants.",
+    "Published Systema Naturae, first in 1735.",
+    "The father of modern taxonomy, who popularised two-part scientific names."
+   ]
+  },
+  {
+   "id": "r09",
+   "name": "Dodo",
+   "kind": "species",
+   "al": [
+    "raphus cucullatus",
+    "dodos",
+    "the dodo"
+   ],
+   "clues": [
+    "Its closest living relative is the Nicobar pigeon.",
+    "Dutch sailors first described it in 1598.",
+    "Oxford’s Museum of Natural History has the only surviving soft tissue, a head and a foot.",
+    "A large flightless bird of Mauritius, gone by about 1681.",
+    "A byword for extinction, and a character in Alice’s Adventures in Wonderland."
+   ]
+  },
+  {
+   "id": "r10",
+   "name": "Lucy",
+   "kind": "specimen",
+   "al": [
+    "al 288 1",
+    "al 288-1",
+    "dinkinesh",
+    "australopithecus afarensis"
+   ],
+   "clues": [
+    "Catalogue number AL 288-1.",
+    "Known in Amharic as Dinkinesh, “you are marvellous”.",
+    "Found at Hadar, Ethiopia, in 1974 by Donald Johanson’s team.",
+    "Named after a Beatles song played at the camp that night.",
+    "A 3.2-million-year-old Australopithecus afarensis skeleton."
+   ]
+  },
+  {
+   "id": "r11",
+   "name": "David Attenborough",
+   "kind": "naturalist",
+   "al": [
+    "attenborough",
+    "sir david attenborough",
+    "david attenborough"
+   ],
+   "clues": [
+    "Was controller of BBC Two in the 1960s and brought colour television to it.",
+    "His first big series, Zoo Quest, began in 1954.",
+    "An echidna, a carnivorous plant and a dinosaur are among the species named after him.",
+    "Presented Life on Earth, The Blue Planet and Planet Earth.",
+    "The voice of the world’s best-known nature documentaries, born in 1926."
+   ]
+  },
+  {
+   "id": "r12",
+   "name": "Axolotl",
+   "kind": "species",
+   "al": [
+    "ambystoma mexicanum",
+    "mexican walking fish",
+    "axolotls"
+   ],
+   "clues": [
+    "Its genome is about ten times the size of ours.",
+    "Can regrow limbs, parts of its heart and even its spinal cord.",
+    "Keeps its larval gills for life, a trait called neoteny.",
+    "Wild ones survive only in the canals of Xochimilco, Mexico City.",
+    "A smiling pink-gilled salamander, often called a Mexican walking fish."
+   ]
+  },
+  {
+   "id": "r13",
+   "name": "Lewis and Clark Expedition",
+   "kind": "expedition",
+   "al": [
+    "lewis and clark",
+    "corps of discovery",
+    "lewis & clark"
+   ],
+   "clues": [
+    "Described more than 170 plants and over 120 animals new to science.",
+    "A Shoshone woman, Sacagawea, travelled with them as an interpreter.",
+    "Sent by President Jefferson after the Louisiana Purchase.",
+    "Crossed North America to the Pacific and back between 1804 and 1806.",
+    "Officially the Corps of Discovery."
+   ]
+  },
+  {
+   "id": "r14",
+   "name": "Hope the blue whale",
+   "kind": "specimen",
+   "al": [
+    "hope",
+    "hope the whale",
+    "blue whale skeleton",
+    "hope blue whale"
+   ],
+   "clues": [
+    "Stranded in Wexford Harbour, Ireland, in 1891.",
+    "Bought by the museum for £250.",
+    "Hung in the Mammals Hall for decades with a life-size model beneath it.",
+    "Took the place of Dippy in the Hintze Hall in 2017.",
+    "A 25-metre skeleton diving from the ceiling of London’s Natural History Museum."
+   ]
+  }
+ ],
+ "frozen": [
+  [
+   [
+    "Name a living species of great ape.",
+    "Name a living species of penguin.",
+    "Name a geological period that ended with one of the “Big Five” mass extinctions.",
+    "Name a living member of the camel family, Camelidae.",
+    "Name a living crocodilian native to the Americas.",
+    "Drop a pin on Down House, Darwin’s home for forty years."
+   ],
+   "Alfred Russel Wallace"
+  ],
+  [
+   [
+    "Name a living species of bear.",
+    "Name a living ratite (the flightless bird group that includes the ostrich).",
+    "Name a living species of sea turtle.",
+    "Name an insect order (scientific or common name).",
+    "Name one of the four groups of living gymnosperms.",
+    "Pin any country that holds part of the Amazon rainforest."
+   ],
+   "Coelacanth"
+  ],
+  [
+   [
+    "Name a living species of rhinoceros.",
+    "Name a member of the crow family, Corvidae, that breeds in Europe.",
+    "Name one of the three living orders of amphibians (scientific or common name).",
+    "Name one of the three kinds of coral reef Darwin described in 1842.",
+    "Name a living species of horseshoe crab.",
+    "Drop a pin on Olduvai Gorge, the “Cradle of Mankind”."
+   ],
+   "Dippy"
+  ],
+  [
+   [
+    "Name a living species of the big-cat genus Panthera.",
+    "Name a living species of flamingo.",
+    "Name one of the four living orders of reptiles (scientific or common name).",
+    "Name a living order of cephalopods (scientific or common name).",
+    "Name a genus of carnivorous plants.",
+    "Drop a pin on the Burgess Shale fossil site."
+   ],
+   "Maria Sibylla Merian"
+  ],
+  [
+   [
+    "Name a living monotreme (an egg-laying mammal).",
+    "Name a living species of kiwi.",
+    "Name one of the five depth zones of the open ocean.",
+    "Name a class of molluscs (scientific or common name).",
+    "Name a flowering-plant family with more than 10,000 species.",
+    "Drop a pin on Komodo, home island of the Komodo dragon."
+   ],
+   "Challenger expedition"
+  ],
+  [
+   [
+    "Name a living species of elephant.",
+    "Name an animal phylum (scientific or common name).",
+    "Name an order of arachnids (scientific or common name).",
+    "Name a living species of baobab (genus Adansonia).",
+    "Name a growth form of lichen.",
+    "Pin any present-day country where Darwin went ashore on the Beagle voyage, other than England."
+   ],
+   "Thylacine"
+  ],
+  [
+   [
+    "Name a living species of baleen whale.",
+    "Name a part of a flower.",
+    "Name a phylum of fungi.",
+    "Name a species in the human genus, Homo.",
+    "Name a geological epoch of the Cenozoic era.",
+    "Drop a pin on the Okavango Delta."
+   ],
+   "Sue"
+  ],
+  [
+   [
+    "Name a living species of sirenian (sea cow).",
+    "Name a living species of redwood (subfamily Sequoioideae).",
+    "Name a species of truffle in the genus Tuber.",
+    "Name a species of Galápagos finch (one of Darwin’s finches).",
+    "Name one of the three domains of life.",
+    "Drop a pin on the Messel Pit fossil site."
+   ],
+   "Carl Linnaeus"
+  ],
+  [
+   [
+    "Name a non-avian dinosaur genus named from fossils found in Antarctica.",
+    "Name a species of mammoth (genus Mammuthus).",
+    "Name a scientist or artist who sailed on Cook’s Endeavour voyage, 1768–1771.",
+    "Name a category of type specimen used in naming species.",
+    "Name a terrestrial biome.",
+    "Pin any country where wild snow leopards live."
+   ],
+   "Dodo"
+  ],
+  [
+   [
+    "Name a group of extinct Mesozoic marine reptiles.",
+    "Name a species of the sabre-toothed cat Smilodon.",
+    "Name one of Charles Darwin’s ten children.",
+    "Name a ship used on one of James Cook’s three Pacific voyages.",
+    "Name a city with a botanic garden on the UNESCO World Heritage list.",
+    "Pin any country where wild polar bears live."
+   ],
+   "Lucy"
+  ],
+  [
+   [
+    "Name a scientist who shared the 1973 Nobel Prize for discoveries in animal behaviour.",
+    "Name a ship or boat of Scott’s or Shackleton’s Antarctic expeditions, 1901–1922.",
+    "Name one of the African Great Lakes.",
+    "Name an animal scientists have dated to more than 200 years old.",
+    "Name an order of living mammals (scientific or common name).",
+    "Pin any country where wild mountain gorillas live."
+   ],
+   "David Attenborough"
+  ],
+  [
+   [
+    "Name one of “Leakey’s Angels”, the three women Louis Leakey sent to study great apes.",
+    "Name a living species of zebra.",
+    "Name a living species of crane (family Gruidae).",
+    "Name a living species of tuna in the genus Thunnus.",
+    "Name a woman who won the Nobel Prize in Physiology or Medicine, 1901–2025.",
+    "Pin any one of the 17 “megadiverse” countries named by Conservation International."
+   ],
+   "Axolotl"
+  ],
+  [
+   [
+    "Name a series in David Attenborough’s “Life” sequence for the BBC, 1979–2008.",
+    "Name an owl species that breeds in Europe.",
+    "Name a living species of otter.",
+    "Name a living species of lungfish.",
+    "Name one of the eight main ranks of biological classification.",
+    "Drop a pin on Lake Baikal, the world’s deepest lake."
+   ],
+   "Lewis and Clark Expedition"
+  ],
+  [
+   [
+    "Name a book by Charles Darwin.",
+    "Name a living species of hyena (family Hyaenidae).",
+    "Name a fish in the salmon and trout genus Oncorhynchus.",
+    "Name a school or university Charles Darwin studied at.",
+    "Name a living species of puffin.",
+    "Pin any country with a shore on Lake Victoria."
+   ],
+   "Hope the blue whale"
+  ]
+ ]
+}

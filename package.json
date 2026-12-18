@@ -1,0 +1,1 @@
+{ "name": "darwin", "private": true, "description": "Daily natural history trivia", "devDependencies": { "jsdom": "^24.0.0" } }
