@@ -1365,6 +1365,23 @@
       "Spirulida",
       "Spirula"
      ]
+    },
+    {
+     "n": "Pygmy squids",
+     "p": 85,
+     "al": [
+      "pygmy squid",
+      "Idiosepida",
+      "Idiosepiida",
+      "Idiosepius"
+     ]
+    },
+    {
+     "n": "Bathyteuthida",
+     "p": 90,
+     "al": [
+      "bathyteuthids"
+     ]
     }
    ]
   },
@@ -1540,7 +1557,8 @@
      "al": [
       "cockroaches",
       "termites",
-      "roaches"
+      "roaches",
+      "Isoptera"
      ]
     },
     {
@@ -2730,6 +2748,18 @@
      "al": [
       "jelly"
      ]
+    },
+    {
+     "n": "Umbilicate",
+     "p": 80,
+     "al": []
+    },
+    {
+     "n": "Placodioid",
+     "p": 85,
+     "al": [
+      "placodioid lichen"
+     ]
     }
    ]
   },
@@ -2809,100 +2839,140 @@
      "al": [
       "Rozellomycota"
      ]
+    },
+    {
+     "n": "Entomophthoromycota",
+     "p": 90,
+     "al": []
+    },
+    {
+     "n": "Kickxellomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Mortierellomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Olpidiomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Monoblepharomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Basidiobolomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Calcarisporiellomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Aphelidiomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Sanchytriomycota",
+     "p": 95,
+     "al": []
+    },
+    {
+     "n": "Entorrhizomycota",
+     "p": 95,
+     "al": []
     }
    ]
   },
   {
    "id": "p036",
-   "q": "Name a species of truffle in the genus Tuber.",
+   "q": "Name a truffle species that Italy’s 1985 truffle law allows to be sold fresh.",
    "themes": [
     "fungi"
    ],
    "a": [
-    {
-     "n": "Périgord black truffle",
-     "p": 10,
-     "al": [
-      "black truffle",
-      "perigord truffle",
-      "Tuber melanosporum"
-     ]
-    },
     {
      "n": "White truffle",
      "p": 10,
      "al": [
       "alba truffle",
       "italian white truffle",
+      "tartufo bianco",
       "Tuber magnatum"
+     ]
+    },
+    {
+     "n": "Périgord black truffle",
+     "p": 10,
+     "al": [
+      "black truffle",
+      "perigord truffle",
+      "norcia truffle",
+      "tartufo nero pregiato",
+      "Tuber melanosporum"
      ]
     },
     {
      "n": "Summer truffle",
      "p": 25,
      "al": [
-      "burgundy truffle",
-      "Tuber aestivum",
+      "scorzone",
+      "black summer truffle",
+      "Tuber aestivum"
+     ]
+    },
+    {
+     "n": "Burgundy truffle",
+     "p": 40,
+     "al": [
+      "tartufo uncinato",
+      "uncinato",
       "Tuber uncinatum"
+     ]
+    },
+    {
+     "n": "Bianchetto truffle",
+     "p": 50,
+     "al": [
+      "bianchetto",
+      "whitish truffle",
+      "marzuolo",
+      "Tuber borchii",
+      "Tuber albidum"
      ]
     },
     {
      "n": "Winter truffle",
      "p": 55,
      "al": [
+      "tartufo nero d inverno",
+      "musky truffle",
+      "moscato",
       "Tuber brumale"
      ]
     },
     {
-     "n": "Bianchetto truffle",
-     "p": 60,
-     "al": [
-      "bianchetto",
-      "whitish truffle",
-      "Tuber borchii"
-     ]
-    },
-    {
-     "n": "Chinese truffle",
+     "n": "Smooth black truffle",
      "p": 65,
      "al": [
-      "Tuber indicum"
-     ]
-    },
-    {
-     "n": "Himalayan truffle",
-     "p": 75,
-     "al": [
-      "Tuber himalayense"
-     ]
-    },
-    {
-     "n": "Smooth black truffle",
-     "p": 75,
-     "al": [
+      "tartufo nero liscio",
       "Tuber macrosporum"
      ]
     },
     {
      "n": "Bagnoli truffle",
-     "p": 80,
+     "p": 70,
      "al": [
+      "tartufo nero ordinario",
       "Tuber mesentericum"
-     ]
-    },
-    {
-     "n": "Oregon white truffle",
-     "p": 80,
-     "al": [
-      "Tuber oregonense",
-      "Tuber gibbosum"
-     ]
-    },
-    {
-     "n": "Pecan truffle",
-     "p": 85,
-     "al": [
-      "Tuber lyonii"
      ]
     }
    ]
@@ -3178,6 +3248,13 @@
      "al": [
       "juluensis"
      ]
+    },
+    {
+     "n": "Homo bodoensis",
+     "p": 90,
+     "al": [
+      "bodoensis"
+     ]
     }
    ]
   },
@@ -3322,7 +3399,10 @@
      "p": 10,
      "al": [
       "plesiosaur",
-      "Plesiosauria"
+      "Plesiosauria",
+      "elasmosaurs",
+      "elasmosaur",
+      "polycotylids"
      ]
     },
     {
@@ -3371,7 +3451,18 @@
      "al": [
       "metriorhynchid",
       "thalattosuchians",
-      "marine crocodiles"
+      "marine crocodiles",
+      "teleosaurids",
+      "teleosauroids"
+     ]
+    },
+    {
+     "n": "Protostegids",
+     "p": 75,
+     "al": [
+      "protostegid",
+      "archelon",
+      "giant sea turtles"
      ]
     },
     {
@@ -3907,6 +3998,20 @@
      "al": [
       "different forms of flowers"
      ]
+    },
+    {
+     "n": "Geological Observations on South America",
+     "p": 85,
+     "al": [
+      "south america"
+     ]
+    },
+    {
+     "n": "The Zoology of the Voyage of HMS Beagle",
+     "p": 85,
+     "al": [
+      "zoology of the voyage"
+     ]
     }
    ]
   },
@@ -3993,6 +4098,13 @@
      "p": 55,
      "al": [
       "sy aurora"
+     ]
+    },
+    {
+     "n": "Morning",
+     "p": 75,
+     "al": [
+      "sy morning"
      ]
     }
    ]
@@ -4103,7 +4215,7 @@
   },
   {
    "id": "p055",
-   "q": "Name a city with a botanic garden on the UNESCO World Heritage list.",
+   "q": "Name a city whose botanic garden was inscribed as a UNESCO World Heritage Site, 1997–2015.",
    "themes": [
     "museums",
     "plants"
@@ -4366,13 +4478,16 @@
      ]
     },
     {
-     "n": "Glass sponge",
+     "n": "Sponges",
      "p": 55,
      "al": [
       "sponge",
-      "sponges",
+      "glass sponge",
       "Monorhaphis",
-      "barrel sponge"
+      "barrel sponge",
+      "giant barrel sponge",
+      "antarctic sponge",
+      "Xestospongia"
      ]
     },
     {
@@ -5499,6 +5614,8 @@
      "al": [
       "steelhead",
       "rainbow",
+      "golden trout",
+      "redband trout",
       "Oncorhynchus mykiss"
      ]
     },
@@ -5731,6 +5848,15 @@
      "al": [
       "shrewsbury"
      ]
+    },
+    {
+     "n": "Mr Case’s school",
+     "p": 90,
+     "al": [
+      "case s school",
+      "mr cases school",
+      "unitarian chapel school"
+     ]
     }
    ]
   },
@@ -5823,6 +5949,1439 @@
      "al": [
       "Fratercula corniculata"
      ]
+    }
+   ]
+  },
+  {
+   "id": "p201",
+   "q": "Name a vegetable bred from the wild cabbage, Brassica oleracea.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Cabbage",
+     "p": 5,
+     "al": [
+      "savoy",
+      "savoy cabbage",
+      "red cabbage",
+      "white cabbage",
+      "spring greens",
+      "sweetheart cabbage"
+     ]
+    },
+    {
+     "n": "Broccoli",
+     "p": 5,
+     "al": [
+      "calabrese",
+      "purple sprouting broccoli",
+      "tenderstem",
+      "broccolini"
+     ]
+    },
+    {
+     "n": "Cauliflower",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Brussels sprouts",
+     "p": 10,
+     "al": [
+      "brussels sprout",
+      "sprouts",
+      "sprout"
+     ]
+    },
+    {
+     "n": "Kale",
+     "p": 10,
+     "al": [
+      "curly kale",
+      "cavolo nero",
+      "lacinato kale",
+      "black kale"
+     ]
+    },
+    {
+     "n": "Kohlrabi",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Collard greens",
+     "p": 35,
+     "al": [
+      "collards",
+      "collard"
+     ]
+    },
+    {
+     "n": "Romanesco",
+     "p": 45,
+     "al": [
+      "romanesco broccoli"
+     ]
+    },
+    {
+     "n": "Gai lan",
+     "p": 60,
+     "al": [
+      "chinese broccoli",
+      "kai lan",
+      "chinese kale"
+     ]
+    },
+    {
+     "n": "Wild cabbage",
+     "p": 70,
+     "al": [
+      "sea cabbage"
+     ]
+    },
+    {
+     "n": "Portuguese cabbage",
+     "p": 85,
+     "al": [
+      "tronchuda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p202",
+   "q": "Name a plant whose leaves, seeds or beans are used to make a caffeinated drink.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Coffee",
+     "p": 5,
+     "al": [
+      "Coffea"
+     ]
+    },
+    {
+     "n": "Tea",
+     "p": 5,
+     "al": [
+      "Camellia sinensis",
+      "tea plant"
+     ]
+    },
+    {
+     "n": "Cacao",
+     "p": 15,
+     "al": [
+      "cocoa",
+      "chocolate",
+      "Theobroma cacao"
+     ]
+    },
+    {
+     "n": "Yerba mate",
+     "p": 30,
+     "al": [
+      "mate",
+      "Ilex paraguariensis"
+     ]
+    },
+    {
+     "n": "Guarana",
+     "p": 40,
+     "al": [
+      "Paullinia cupana"
+     ]
+    },
+    {
+     "n": "Kola",
+     "p": 50,
+     "al": [
+      "kola nut",
+      "cola",
+      "cola nut"
+     ]
+    },
+    {
+     "n": "Guayusa",
+     "p": 80,
+     "al": [
+      "Ilex guayusa"
+     ]
+    },
+    {
+     "n": "Yaupon",
+     "p": 85,
+     "al": [
+      "yaupon holly",
+      "Ilex vomitoria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p203",
+   "q": "Name a cereal crop from the grass family, Poaceae.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Wheat",
+     "p": 5,
+     "al": [
+      "bread wheat",
+      "durum",
+      "durum wheat"
+     ]
+    },
+    {
+     "n": "Rice",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Maize",
+     "p": 5,
+     "al": [
+      "corn",
+      "sweetcorn",
+      "sweet corn"
+     ]
+    },
+    {
+     "n": "Barley",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Oats",
+     "p": 10,
+     "al": [
+      "oat"
+     ]
+    },
+    {
+     "n": "Rye",
+     "p": 20,
+     "al": []
+    },
+    {
+     "n": "Sorghum",
+     "p": 30,
+     "al": [
+      "milo",
+      "jowar"
+     ]
+    },
+    {
+     "n": "Millet",
+     "p": 30,
+     "al": [
+      "pearl millet",
+      "finger millet",
+      "foxtail millet",
+      "proso millet",
+      "ragi"
+     ]
+    },
+    {
+     "n": "Spelt",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Teff",
+     "p": 50,
+     "al": [
+      "tef"
+     ]
+    },
+    {
+     "n": "Triticale",
+     "p": 60,
+     "al": []
+    },
+    {
+     "n": "Emmer",
+     "p": 70,
+     "al": [
+      "farro"
+     ]
+    },
+    {
+     "n": "Einkorn",
+     "p": 75,
+     "al": []
+    },
+    {
+     "n": "Wild rice",
+     "p": 75,
+     "al": [
+      "Zizania"
+     ]
+    },
+    {
+     "n": "Fonio",
+     "p": 85,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p204",
+   "q": "Name a food crop in the nightshade family, Solanaceae.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Potato",
+     "p": 5,
+     "al": [
+      "potatoes"
+     ]
+    },
+    {
+     "n": "Tomato",
+     "p": 5,
+     "al": [
+      "tomatoes"
+     ]
+    },
+    {
+     "n": "Chilli pepper",
+     "p": 10,
+     "al": [
+      "chilli",
+      "chili",
+      "pepper",
+      "bell pepper",
+      "sweet pepper",
+      "capsicum",
+      "paprika",
+      "jalapeno",
+      "cayenne"
+     ]
+    },
+    {
+     "n": "Aubergine",
+     "p": 15,
+     "al": [
+      "eggplant",
+      "brinjal"
+     ]
+    },
+    {
+     "n": "Goji berry",
+     "p": 45,
+     "al": [
+      "goji",
+      "wolfberry"
+     ]
+    },
+    {
+     "n": "Cape gooseberry",
+     "p": 50,
+     "al": [
+      "physalis",
+      "goldenberry",
+      "golden berry"
+     ]
+    },
+    {
+     "n": "Tomatillo",
+     "p": 50,
+     "al": []
+    },
+    {
+     "n": "Tamarillo",
+     "p": 65,
+     "al": [
+      "tree tomato"
+     ]
+    },
+    {
+     "n": "Pepino",
+     "p": 75,
+     "al": [
+      "pepino dulce"
+     ]
+    },
+    {
+     "n": "Naranjilla",
+     "p": 85,
+     "al": [
+      "lulo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p205",
+   "q": "Name one of the ten main cloud types (cloud genera).",
+   "themes": [
+    "earth"
+   ],
+   "a": [
+    {
+     "n": "Cumulus",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Cumulonimbus",
+     "p": 10,
+     "al": [
+      "thundercloud"
+     ]
+    },
+    {
+     "n": "Stratus",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Cirrus",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Nimbostratus",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Stratocumulus",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Altocumulus",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Altostratus",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Cirrostratus",
+     "p": 35,
+     "al": []
+    },
+    {
+     "n": "Cirrocumulus",
+     "p": 35,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p206",
+   "q": "Name a layer of Earth’s atmosphere.",
+   "themes": [
+    "earth"
+   ],
+   "a": [
+    {
+     "n": "Troposphere",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Stratosphere",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Ozone layer",
+     "p": 15,
+     "al": [
+      "ozone"
+     ]
+    },
+    {
+     "n": "Mesosphere",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Thermosphere",
+     "p": 20,
+     "al": []
+    },
+    {
+     "n": "Exosphere",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Ionosphere",
+     "p": 30,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p207",
+   "q": "Name one of the bases found in DNA or RNA.",
+   "themes": [
+    "science"
+   ],
+   "a": [
+    {
+     "n": "Adenine",
+     "p": 5,
+     "al": [
+      "a"
+     ]
+    },
+    {
+     "n": "Guanine",
+     "p": 10,
+     "al": [
+      "g"
+     ]
+    },
+    {
+     "n": "Cytosine",
+     "p": 10,
+     "al": [
+      "c"
+     ]
+    },
+    {
+     "n": "Thymine",
+     "p": 10,
+     "al": [
+      "t"
+     ]
+    },
+    {
+     "n": "Uracil",
+     "p": 25,
+     "al": [
+      "u"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p208",
+   "q": "Name a part of a plant or animal cell (an organelle or cell structure).",
+   "themes": [
+    "science"
+   ],
+   "a": [
+    {
+     "n": "Nucleus",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Mitochondrion",
+     "p": 5,
+     "al": [
+      "mitochondria"
+     ]
+    },
+    {
+     "n": "Chloroplast",
+     "p": 10,
+     "al": [
+      "chloroplasts"
+     ]
+    },
+    {
+     "n": "Cell membrane",
+     "p": 10,
+     "al": [
+      "plasma membrane",
+      "membrane"
+     ]
+    },
+    {
+     "n": "Cell wall",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Ribosome",
+     "p": 15,
+     "al": [
+      "ribosomes"
+     ]
+    },
+    {
+     "n": "Vacuole",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Cytoplasm",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Endoplasmic reticulum",
+     "p": 25,
+     "al": [
+      "er",
+      "rough er",
+      "smooth er",
+      "rough endoplasmic reticulum"
+     ]
+    },
+    {
+     "n": "Golgi apparatus",
+     "p": 25,
+     "al": [
+      "golgi",
+      "golgi body"
+     ]
+    },
+    {
+     "n": "Lysosome",
+     "p": 30,
+     "al": [
+      "lysosomes"
+     ]
+    },
+    {
+     "n": "Nucleolus",
+     "p": 45,
+     "al": []
+    },
+    {
+     "n": "Centriole",
+     "p": 45,
+     "al": [
+      "centrosome"
+     ]
+    },
+    {
+     "n": "Vesicle",
+     "p": 45,
+     "al": []
+    },
+    {
+     "n": "Cytoskeleton",
+     "p": 50,
+     "al": []
+    },
+    {
+     "n": "Peroxisome",
+     "p": 50,
+     "al": []
+    },
+    {
+     "n": "Plastid",
+     "p": 55,
+     "al": [
+      "amyloplast",
+      "chromoplast"
+     ]
+    },
+    {
+     "n": "Flagellum",
+     "p": 50,
+     "al": [
+      "flagella",
+      "cilium",
+      "cilia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p219",
+   "q": "Name a fruit from the citrus genus, Citrus (hybrids count).",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Orange",
+     "p": 5,
+     "al": [
+      "sweet orange",
+      "blood orange",
+      "navel orange",
+      "seville orange",
+      "bitter orange"
+     ]
+    },
+    {
+     "n": "Lemon",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Lime",
+     "p": 5,
+     "al": [
+      "key lime",
+      "persian lime",
+      "tahiti lime"
+     ]
+    },
+    {
+     "n": "Grapefruit",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Mandarin",
+     "p": 10,
+     "al": [
+      "tangerine",
+      "clementine",
+      "satsuma"
+     ]
+    },
+    {
+     "n": "Pomelo",
+     "p": 30,
+     "al": [
+      "pummelo",
+      "shaddock"
+     ]
+    },
+    {
+     "n": "Kumquat",
+     "p": 35,
+     "al": [
+      "cumquat"
+     ]
+    },
+    {
+     "n": "Citron",
+     "p": 45,
+     "al": [
+      "buddhas hand",
+      "etrog"
+     ]
+    },
+    {
+     "n": "Yuzu",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Bergamot",
+     "p": 45,
+     "al": [
+      "bergamot orange"
+     ]
+    },
+    {
+     "n": "Tangelo",
+     "p": 50,
+     "al": [
+      "ugli",
+      "ugli fruit",
+      "minneola"
+     ]
+    },
+    {
+     "n": "Makrut lime",
+     "p": 55,
+     "al": [
+      "kaffir lime"
+     ]
+    },
+    {
+     "n": "Calamansi",
+     "p": 60,
+     "al": [
+      "calamondin"
+     ]
+    },
+    {
+     "n": "Finger lime",
+     "p": 65,
+     "al": [
+      "caviar lime"
+     ]
+    },
+    {
+     "n": "Sudachi",
+     "p": 80,
+     "al": []
+    },
+    {
+     "n": "Kabosu",
+     "p": 80,
+     "al": []
+    },
+    {
+     "n": "Sweet lime",
+     "p": 70,
+     "al": [
+      "mosambi",
+      "limetta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p220",
+   "q": "Name a part of a seed.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Seed coat",
+     "p": 5,
+     "al": [
+      "testa",
+      "coat"
+     ]
+    },
+    {
+     "n": "Embryo",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Cotyledon",
+     "p": 15,
+     "al": [
+      "seed leaf",
+      "cotyledons"
+     ]
+    },
+    {
+     "n": "Endosperm",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Radicle",
+     "p": 30,
+     "al": [
+      "embryonic root"
+     ]
+    },
+    {
+     "n": "Plumule",
+     "p": 35,
+     "al": [
+      "embryonic shoot"
+     ]
+    },
+    {
+     "n": "Hilum",
+     "p": 50,
+     "al": []
+    },
+    {
+     "n": "Micropyle",
+     "p": 55,
+     "al": []
+    },
+    {
+     "n": "Hypocotyl",
+     "p": 60,
+     "al": []
+    },
+    {
+     "n": "Epicotyl",
+     "p": 70,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p210",
+   "q": "Name one of Africa’s “Big Five” game animals.",
+   "themes": [
+    "mammals"
+   ],
+   "a": [
+    {
+     "n": "Lion",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "African elephant",
+     "p": 5,
+     "al": [
+      "elephant"
+     ]
+    },
+    {
+     "n": "Leopard",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Rhinoceros",
+     "p": 15,
+     "al": [
+      "rhino",
+      "black rhino",
+      "white rhino"
+     ]
+    },
+    {
+     "n": "African buffalo",
+     "p": 25,
+     "al": [
+      "buffalo",
+      "cape buffalo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p211",
+   "q": "Name one of the New 7 Wonders of Nature, chosen in 2011.",
+   "themes": [
+    "habitats"
+   ],
+   "a": [
+    {
+     "n": "Amazon rainforest",
+     "p": 5,
+     "al": [
+      "amazon",
+      "the amazon"
+     ]
+    },
+    {
+     "n": "Iguazu Falls",
+     "p": 15,
+     "al": [
+      "iguacu falls",
+      "iguazu"
+     ]
+    },
+    {
+     "n": "Table Mountain",
+     "p": 20,
+     "al": []
+    },
+    {
+     "n": "Ha Long Bay",
+     "p": 25,
+     "al": [
+      "halong bay"
+     ]
+    },
+    {
+     "n": "Komodo National Park",
+     "p": 25,
+     "al": [
+      "komodo"
+     ]
+    },
+    {
+     "n": "Jeju Island",
+     "p": 40,
+     "al": [
+      "jeju"
+     ]
+    },
+    {
+     "n": "Puerto Princesa Underground River",
+     "p": 55,
+     "al": [
+      "puerto princesa subterranean river",
+      "puerto princesa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p212",
+   "q": "Name one of the 18 main islands of the Galápagos.",
+   "themes": [
+    "islands",
+    "evolution"
+   ],
+   "a": [
+    {
+     "n": "Isabela",
+     "p": 5,
+     "al": [
+      "albemarle"
+     ]
+    },
+    {
+     "n": "Santa Cruz",
+     "p": 5,
+     "al": [
+      "indefatigable"
+     ]
+    },
+    {
+     "n": "San Cristóbal",
+     "p": 10,
+     "al": [
+      "san cristobal",
+      "chatham"
+     ]
+    },
+    {
+     "n": "Floreana",
+     "p": 20,
+     "al": [
+      "charles",
+      "santa maria"
+     ]
+    },
+    {
+     "n": "Fernandina",
+     "p": 20,
+     "al": [
+      "narborough"
+     ]
+    },
+    {
+     "n": "Española",
+     "p": 25,
+     "al": [
+      "espanola",
+      "hood"
+     ]
+    },
+    {
+     "n": "Santiago",
+     "p": 25,
+     "al": [
+      "james",
+      "san salvador"
+     ]
+    },
+    {
+     "n": "Genovesa",
+     "p": 35,
+     "al": [
+      "tower"
+     ]
+    },
+    {
+     "n": "Baltra",
+     "p": 35,
+     "al": [
+      "south seymour"
+     ]
+    },
+    {
+     "n": "Bartolomé",
+     "p": 40,
+     "al": [
+      "bartolome",
+      "bartholomew"
+     ]
+    },
+    {
+     "n": "Pinta",
+     "p": 40,
+     "al": [
+      "abingdon"
+     ]
+    },
+    {
+     "n": "North Seymour",
+     "p": 45,
+     "al": [
+      "seymour norte"
+     ]
+    },
+    {
+     "n": "Santa Fe",
+     "p": 45,
+     "al": [
+      "barrington"
+     ]
+    },
+    {
+     "n": "Darwin Island",
+     "p": 50,
+     "al": [
+      "darwin",
+      "culpepper"
+     ]
+    },
+    {
+     "n": "Marchena",
+     "p": 55,
+     "al": [
+      "bindloe"
+     ]
+    },
+    {
+     "n": "Rábida",
+     "p": 55,
+     "al": [
+      "rabida",
+      "jervis"
+     ]
+    },
+    {
+     "n": "Pinzón",
+     "p": 60,
+     "al": [
+      "pinzon",
+      "duncan"
+     ]
+    },
+    {
+     "n": "Wolf Island",
+     "p": 65,
+     "al": [
+      "wolf",
+      "wenman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p213",
+   "q": "Name the national flower or floral emblem of England, Scotland, Wales or Northern Ireland.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Thistle",
+     "p": 5,
+     "al": [
+      "scottish thistle"
+     ]
+    },
+    {
+     "n": "Rose",
+     "p": 5,
+     "al": [
+      "tudor rose",
+      "english rose"
+     ]
+    },
+    {
+     "n": "Daffodil",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Leek",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Shamrock",
+     "p": 20,
+     "al": [
+      "clover"
+     ]
+    },
+    {
+     "n": "Flax",
+     "p": 45,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p214",
+   "q": "Name a type of fruit as botanists classify it.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Berry",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Nut",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Drupe",
+     "p": 15,
+     "al": [
+      "stone fruit"
+     ]
+    },
+    {
+     "n": "Legume",
+     "p": 20,
+     "al": [
+      "pod"
+     ]
+    },
+    {
+     "n": "Pome",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Capsule",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Aggregate fruit",
+     "p": 35,
+     "al": [
+      "aggregate"
+     ]
+    },
+    {
+     "n": "Multiple fruit",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Achene",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Samara",
+     "p": 45,
+     "al": [
+      "key",
+      "winged seed"
+     ]
+    },
+    {
+     "n": "Caryopsis",
+     "p": 55,
+     "al": [
+      "grain"
+     ]
+    },
+    {
+     "n": "Follicle",
+     "p": 55,
+     "al": []
+    },
+    {
+     "n": "Hesperidium",
+     "p": 60,
+     "al": []
+    },
+    {
+     "n": "Pepo",
+     "p": 60,
+     "al": []
+    },
+    {
+     "n": "Silique",
+     "p": 65,
+     "al": []
+    },
+    {
+     "n": "Syconium",
+     "p": 70,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p215",
+   "q": "Name a museum on Exhibition Road in London.",
+   "themes": [
+    "museums"
+   ],
+   "a": [
+    {
+     "n": "Natural History Museum",
+     "p": 5,
+     "al": [
+      "nhm",
+      "natural history"
+     ]
+    },
+    {
+     "n": "Science Museum",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Victoria and Albert Museum",
+     "p": 10,
+     "al": [
+      "v and a",
+      "v&a",
+      "v a",
+      "victoria and albert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p216",
+   "q": "Name a culinary herb in the mint family, Lamiaceae.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Mint",
+     "p": 5,
+     "al": [
+      "peppermint",
+      "spearmint"
+     ]
+    },
+    {
+     "n": "Basil",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Rosemary",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Thyme",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Sage",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Oregano",
+     "p": 15,
+     "al": [
+      "zaatar",
+      "za atar"
+     ]
+    },
+    {
+     "n": "Lavender",
+     "p": 15,
+     "al": []
+    },
+    {
+     "n": "Marjoram",
+     "p": 25,
+     "al": []
+    },
+    {
+     "n": "Lemon balm",
+     "p": 30,
+     "al": [
+      "melissa"
+     ]
+    },
+    {
+     "n": "Savory",
+     "p": 45,
+     "al": [
+      "summer savory",
+      "winter savory"
+     ]
+    },
+    {
+     "n": "Hyssop",
+     "p": 50,
+     "al": []
+    },
+    {
+     "n": "Shiso",
+     "p": 55,
+     "al": [
+      "perilla"
+     ]
+    },
+    {
+     "n": "Chia",
+     "p": 60,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p217",
+   "q": "Name one of the five kingdoms in Whittaker’s classification of life (1969).",
+   "themes": [
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Animalia",
+     "p": 5,
+     "al": [
+      "animals"
+     ]
+    },
+    {
+     "n": "Plantae",
+     "p": 5,
+     "al": [
+      "plants"
+     ]
+    },
+    {
+     "n": "Fungi",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Protista",
+     "p": 25,
+     "al": [
+      "protists",
+      "Protoctista",
+      "protoctists"
+     ]
+    },
+    {
+     "n": "Monera",
+     "p": 40,
+     "al": [
+      "bacteria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p218",
+   "q": "Name a gas that makes up more than 0.01% of dry air.",
+   "themes": [
+    "earth"
+   ],
+   "a": [
+    {
+     "n": "Nitrogen",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Oxygen",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Carbon dioxide",
+     "p": 15,
+     "al": [
+      "co2"
+     ]
+    },
+    {
+     "n": "Argon",
+     "p": 25,
+     "al": []
     }
    ]
   },
@@ -8149,7 +9708,7 @@
    ],
    "ll": [
     53.5,
-    108
+    108.0
    ],
    "name": "Lake Baikal, Russia"
   },
@@ -8294,6 +9853,103 @@
     "Nicaragua": 35,
     "El Salvador": 40
    }
+  },
+  {
+   "id": "m24",
+   "map": "world",
+   "q": "Pin any country where reindeer or caribou are native.",
+   "themes": [
+    "mammals",
+    "christmas"
+   ],
+   "countries": {
+    "Canada": 5,
+    "Russia": 10,
+    "United States": 15,
+    "Norway": 15,
+    "Greenland": 20,
+    "Finland": 25,
+    "Mongolia": 60,
+    "China": 70
+   }
+  },
+  {
+   "id": "m25",
+   "map": "africa",
+   "q": "Pin any one of the 11 countries of the Nile basin.",
+   "themes": [
+    "habitats"
+   ],
+   "countries": {
+    "Egypt": 5,
+    "Sudan": 10,
+    "Ethiopia": 15,
+    "Uganda": 15,
+    "South Sudan": 20,
+    "Kenya": 30,
+    "Tanzania": 30,
+    "Rwanda": 40,
+    "Burundi": 45,
+    "DR Congo": 50,
+    "Eritrea": 60
+   }
+  },
+  {
+   "id": "m26",
+   "map": "world",
+   "q": "Pin any country with land inside the Arctic Circle.",
+   "themes": [
+    "earth"
+   ],
+   "countries": {
+    "Russia": 5,
+    "Norway": 5,
+    "Canada": 10,
+    "Greenland": 15,
+    "Sweden": 20,
+    "Finland": 20,
+    "United States": 25,
+    "Iceland": 70
+   }
+  },
+  {
+   "id": "m27",
+   "map": "europe",
+   "q": "Drop a pin on Kew Gardens.",
+   "themes": [
+    "plants"
+   ],
+   "ll": [
+    51.4787,
+    -0.2956
+   ],
+   "name": "Kew Gardens, London"
+  },
+  {
+   "id": "m28",
+   "map": "americas",
+   "q": "Drop a pin on Yellowstone, the world’s first national park.",
+   "themes": [
+    "habitats"
+   ],
+   "ll": [
+    44.6,
+    -110.5
+   ],
+   "name": "Yellowstone, United States"
+  },
+  {
+   "id": "m29",
+   "map": "africa",
+   "q": "Drop a pin on the Serengeti.",
+   "themes": [
+    "habitats"
+   ],
+   "ll": [
+    -2.33,
+    34.83
+   ],
+   "name": "Serengeti, Tanzania"
   }
  ],
  "mysteries": [
@@ -8378,7 +10034,7 @@
     "the challenger expedition"
    ],
    "clues": [
-    "Its report ran to 50 volumes and took 23 years to publish.",
+    "Its scientific report filled 50 volumes, the last published in 1895.",
     "Charles Wyville Thomson was its chief scientist.",
     "Took a sounding of more than 8 km in the Mariana Trench.",
     "Sailed round the world from 1872 to 1876.",
@@ -8452,7 +10108,7 @@
     "Its closest living relative is the Nicobar pigeon.",
     "Dutch sailors first described it in 1598.",
     "Oxford’s Museum of Natural History has the only surviving soft tissue, a head and a foot.",
-    "A large flightless bird of Mauritius, gone by about 1681.",
+    "A large flightless bird of Mauritius, gone before the end of the 1600s.",
     "A byword for extinction, and a character in Alice’s Adventures in Wonderland."
    ]
   },
@@ -8486,7 +10142,7 @@
    "clues": [
     "Was controller of BBC Two in the 1960s and brought colour television to it.",
     "His first big series, Zoo Quest, began in 1954.",
-    "An echidna, a carnivorous plant and a dinosaur are among the species named after him.",
+    "An echidna, a pitcher plant and a plesiosaur are among the species named after him.",
     "Presented Life on Earth, The Blue Planet and Planet Earth.",
     "The voice of the world’s best-known nature documentaries, born in 1926."
    ]
@@ -8696,199 +10352,199 @@
   ],
   [
    [
-    "Name a living species of the big-cat genus Panthera.",
-    "Name a living species of flamingo.",
-    "Name one of the four living orders of reptiles (scientific or common name).",
-    "Name a living order of cephalopods (scientific or common name).",
-    "Name a genus of carnivorous plants.",
-    "Drop a pin on the Burgess Shale fossil site."
+    "Name a part of a mushroom or of the fungus that grows it.",
+    "Name a species in the human genus, Homo.",
+    "Name one of the three domains of life.",
+    "Name a living species of puffin.",
+    "Name a geological epoch of the Cenozoic era.",
+    "Pin any country where wild snow leopards live."
    ],
    "Maria Sibylla Merian"
   ],
   [
    [
-    "Name a living monotreme (an egg-laying mammal).",
-    "Name a living species of kiwi.",
-    "Name one of the five depth zones of the open ocean.",
-    "Name a class of molluscs (scientific or common name).",
-    "Name a flowering-plant family with more than 10,000 species.",
+    "Name a plant whose leaves, seeds or beans are used to make a caffeinated drink.",
+    "Name a mechanism that changes allele frequencies in a population (a force of evolution).",
+    "Name a group of microfossils used to work out the age of rocks or past climates.",
+    "Name a living species of the big-cat genus Panthera.",
+    "Name a species of mammoth (genus Mammuthus).",
     "Drop a pin on Komodo, home island of the Komodo dragon."
    ],
    "Challenger expedition"
   ],
   [
    [
-    "Name a living species of elephant.",
-    "Name an animal phylum (scientific or common name).",
-    "Name an order of arachnids (scientific or common name).",
-    "Name a living species of baobab (genus Adansonia).",
-    "Name a growth form of lichen.",
-    "Pin any present-day country where Darwin went ashore on the Beagle voyage, other than England."
+    "Name a cereal crop from the grass family, Poaceae.",
+    "Name a hominin genus other than Homo.",
+    "Name a member of the X Club, the dining club of Darwin’s supporters founded in 1864.",
+    "Name one of the ten main cloud types (cloud genera).",
+    "Name a member of Roald Amundsen’s party that reached the South Pole on 14 December 1911.",
+    "Pin any country where wild polar bears live."
    ],
    "Thylacine"
   ],
   [
    [
-    "Name a living species of baleen whale.",
-    "Name a part of a flower.",
-    "Name a phylum of fungi.",
-    "Name a species in the human genus, Homo.",
-    "Name a geological epoch of the Cenozoic era.",
+    "Name a food crop in the nightshade family, Solanaceae.",
+    "Name a group of extinct Mesozoic marine reptiles.",
+    "Name a book by Rachel Carson.",
+    "Name a living monotreme (an egg-laying mammal).",
+    "Name a layer of Earth’s atmosphere.",
     "Drop a pin on the Okavango Delta."
    ],
    "Sue"
   ],
   [
    [
-    "Name a living species of sirenian (sea cow).",
-    "Name a living species of redwood (subfamily Sequoioideae).",
-    "Name a species of truffle in the genus Tuber.",
-    "Name a species of Galápagos finch (one of Darwin’s finches).",
-    "Name one of the three domains of life.",
-    "Drop a pin on the Messel Pit fossil site."
+    "Name a vegetable bred from the wild cabbage, Brassica oleracea.",
+    "Name a scientist or artist who sailed on Cook’s Endeavour voyage, 1768–1771.",
+    "Name a living species of elephant.",
+    "Name one of the bases found in DNA or RNA.",
+    "Name a city that received the Carnegie Diplodocus skeleton or one of its casts, 1905–1934.",
+    "Pin any country where reindeer or caribou are native."
    ],
    "Carl Linnaeus"
   ],
   [
    [
-    "Name a non-avian dinosaur genus named from fossils found in Antarctica.",
-    "Name a species of mammoth (genus Mammuthus).",
-    "Name a scientist or artist who sailed on Cook’s Endeavour voyage, 1768–1771.",
-    "Name a category of type specimen used in naming species.",
-    "Name a terrestrial biome.",
-    "Pin any country where wild snow leopards live."
+    "Name a fruit from the citrus genus, Citrus (hybrids count).",
+    "Name a member of Captain Scott’s polar party that reached the South Pole in January 1912.",
+    "Name a part of a plant or animal cell (an organelle or cell structure).",
+    "Name one of “Leakey’s Angels”, the three women Louis Leakey sent to study great apes.",
+    "Name a layer of a tropical rainforest.",
+    "Drop a pin on the Burgess Shale fossil site."
    ],
    "Dodo"
   ],
   [
    [
-    "Name a group of extinct Mesozoic marine reptiles.",
-    "Name a species of the sabre-toothed cat Smilodon.",
-    "Name one of Charles Darwin’s ten children.",
+    "Name a part of a seed.",
+    "Name a series in David Attenborough’s “Life” sequence for the BBC, 1979–2008.",
+    "Name a living species of flamingo.",
+    "Name a family of living ruminants (scientific or common name).",
     "Name a ship used on one of James Cook’s three Pacific voyages.",
-    "Name a city with a botanic garden on the UNESCO World Heritage list.",
-    "Pin any country where wild polar bears live."
+    "Drop a pin on the Messel Pit fossil site."
    ],
    "Lucy"
   ],
   [
    [
-    "Name a scientist who shared the 1973 Nobel Prize for discoveries in animal behaviour.",
-    "Name a ship or boat of Scott’s or Shackleton’s Antarctic expeditions, 1901–1922.",
-    "Name one of the African Great Lakes.",
-    "Name an animal scientists have dated to more than 200 years old.",
-    "Name an order of living mammals (scientific or common name).",
-    "Pin any country where wild mountain gorillas live."
+    "Name the national flower or floral emblem of England, Scotland, Wales or Northern Ireland.",
+    "Name a book by Charles Darwin.",
+    "Name a living species of kiwi.",
+    "Name one of Africa’s “Big Five” game animals.",
+    "Name one of the New 7 Wonders of Nature, chosen in 2011.",
+    "Pin any one of the 17 “megadiverse” countries named by Conservation International."
    ],
    "David Attenborough"
   ],
   [
    [
-    "Name one of “Leakey’s Angels”, the three women Louis Leakey sent to study great apes.",
-    "Name a living species of zebra.",
-    "Name a living species of crane (family Gruidae).",
-    "Name a living species of tuna in the genus Thunnus.",
-    "Name a woman who won the Nobel Prize in Physiology or Medicine, 1901–2025.",
-    "Pin any one of the 17 “megadiverse” countries named by Conservation International."
+    "Name a type of fruit as botanists classify it.",
+    "Name a ship or boat of Scott’s or Shackleton’s Antarctic expeditions, 1901–1922.",
+    "Name one of the 18 main islands of the Galápagos.",
+    "Name a series David Attenborough narrated or presented with “Planet” in its title, 2001–2025.",
+    "Name one of the four living orders of reptiles (scientific or common name).",
+    "Pin any country where wild mountain gorillas live."
    ],
    "Axolotl"
   ],
   [
    [
-    "Name a series in David Attenborough’s “Life” sequence for the BBC, 1979–2008.",
-    "Name an owl species that breeds in Europe.",
-    "Name a living species of otter.",
-    "Name a living species of lungfish.",
-    "Name one of the eight main ranks of biological classification.",
+    "Name a city whose botanic garden was inscribed as a UNESCO World Heritage Site, 1997–2015.",
+    "Name a member of Alexander von Humboldt’s American expedition, 1799–1804.",
+    "Name a scientist who shared the 1962 Nobel Prize for the structure of DNA.",
+    "Name a living species of baleen whale.",
+    "Name a living species of skua (genus Stercorarius).",
     "Drop a pin on Lake Baikal, the world’s deepest lake."
    ],
    "Lewis and Clark Expedition"
   ],
   [
    [
-    "Name a book by Charles Darwin.",
-    "Name a living species of hyena (family Hyaenidae).",
-    "Name a fish in the salmon and trout genus Oncorhynchus.",
-    "Name a school or university Charles Darwin studied at.",
-    "Name a living species of puffin.",
-    "Pin any country with a shore on Lake Victoria."
+    "Name a culinary herb in the mint family, Lamiaceae.",
+    "Name a category of type specimen used in naming species.",
+    "Name a terrestrial biome.",
+    "Name a living order of cephalopods (scientific or common name).",
+    "Name a gas that makes up more than 0.01% of dry air.",
+    "Pin any present-day country where Darwin went ashore on the Beagle voyage, other than England."
    ],
    "Hope the blue whale"
   ],
   [
    [
-    "Name a member of Alexander von Humboldt’s American expedition, 1799–1804.",
-    "Name a scientist who rediscovered Mendel’s laws of inheritance in 1900.",
-    "Name a living species of pangolin.",
-    "Name a living species of pelican.",
-    "Name a living species of venomous lizard in the genus Heloderma.",
-    "Pin any one of the six countries of the Coral Triangle."
+    "Name a genus of carnivorous plants.",
+    "Name a museum on Exhibition Road in London.",
+    "Name one of the African Great Lakes.",
+    "Name one of the five kingdoms in Whittaker’s classification of life (1969).",
+    "Name a living species of sirenian (sea cow).",
+    "Drop a pin on Uppsala, where Linnaeus taught and kept his garden."
    ],
    "Mary Anning"
   ],
   [
    [
-    "Name one of the seven pea-plant traits Gregor Mendel studied.",
-    "Name a living species of tapir.",
-    "Name a living species of swan in the genus Cygnus.",
-    "Name a living species of shark that feeds by filtering plankton.",
-    "Name a part of a mushroom or of the fungus that grows it.",
-    "Drop a pin on Uppsala, where Linnaeus taught and kept his garden."
+    "Name a flowering-plant family with more than 10,000 species.",
+    "Name one of the five depth zones of the open ocean.",
+    "Name an order of living mammals (scientific or common name).",
+    "Name a living species of pelican.",
+    "Name a growth form of lichen.",
+    "Drop a pin on the Galápagos Islands, Darwin’s laboratory of evolution."
    ],
    "Dolly the sheep"
   ],
   [
    [
-    "Name a living species of sloth.",
-    "Name a living species of diver, or loon (genus Gavia).",
-    "Name a living species of Galápagos land iguana (genus Conolophus).",
-    "Name a living species of sawfish.",
-    "Name a class of plant hormones.",
-    "Drop a pin on the Sundarbans, the world’s largest mangrove forest."
+    "Name a part of a flower.",
+    "Name an animal phylum (scientific or common name).",
+    "Name a living species of zebra.",
+    "Name a living species of swan in the genus Cygnus.",
+    "Name an ocean trench whose deepest point lies more than 10,000 metres below sea level.",
+    "Pin any country with a shore on Lake Victoria."
    ],
    "John Muir"
   ],
   [
    [
-    "Name a species of moa, the extinct giant birds of New Zealand.",
-    "Name a living species of electric eel (genus Electrophorus).",
-    "Name a class of cnidarians, the phylum of corals and jellyfish (scientific or common name).",
-    "Name one of the three conifers native to Scotland.",
-    "Name a mechanism that changes allele frequencies in a population (a force of evolution).",
-    "Pin any country where a kangaroo or tree-kangaroo is native."
+    "Name one of the seven pea-plant traits Gregor Mendel studied.",
+    "Name one of the eight main ranks of biological classification.",
+    "Name a living species of crane (family Gruidae).",
+    "Name a living species of otter.",
+    "Name a truffle species that Italy’s 1985 truffle law allows to be sold fresh.",
+    "Pin any one of the six countries of the Coral Triangle."
    ],
    "Giant squid"
   ],
   [
    [
-    "Name a living class of echinoderms (scientific or common name).",
-    "Name a hominin genus other than Homo.",
-    "Name a member of the X Club, the dining club of Darwin’s supporters founded in 1864.",
-    "Name a member of Roald Amundsen’s party that reached the South Pole on 14 December 1911.",
-    "Name a layer of a tropical rainforest.",
-    "Pin any country where wild chimpanzees still live."
+    "Name a living species of redwood (subfamily Sequoioideae).",
+    "Name a class of cnidarians, the phylum of corals and jellyfish (scientific or common name).",
+    "Name a living species of diver, or loon (genus Gavia).",
+    "Name a living species of venomous lizard in the genus Heloderma.",
+    "Name a school or university Charles Darwin studied at.",
+    "Drop a pin on Siccar Point, where James Hutton saw his famous unconformity."
    ],
    "Okapi"
   ],
   [
    [
-    "Name an ocean trench whose deepest point lies more than 10,000 metres below sea level.",
-    "Name a group of microfossils used to work out the age of rocks or past climates.",
-    "Name a book by Rachel Carson.",
-    "Name a member of Captain Scott’s polar party that reached the South Pole in January 1912.",
-    "Name a family of living ruminants (scientific or common name).",
-    "Drop a pin on the Galápagos Islands, Darwin’s laboratory of evolution."
+    "Name a class of plant hormones.",
+    "Name a species of the sabre-toothed cat Smilodon.",
+    "Name a class of molluscs (scientific or common name).",
+    "Name an owl species that breeds in Europe.",
+    "Name a crewed submersible that reached the bottom of Challenger Deep, 1960–2025.",
+    "Drop a pin on the Sundarbans, the world’s largest mangrove forest."
    ],
    "Archaeopteryx"
   ],
   [
    [
-    "Name a living species of giant clam (genera Tridacna and Hippopus).",
-    "Name a city that received the Carnegie Diplodocus skeleton or one of its casts, 1905–1934.",
-    "Name one of Niko Tinbergen’s four questions about animal behaviour.",
-    "Name a series David Attenborough narrated or presented with “Planet” in its title, 2001–2025.",
-    "Name a living species of skua (genus Stercorarius).",
-    "Drop a pin on Siccar Point, where James Hutton saw his famous unconformity."
+    "Name one of the three conifers native to Scotland.",
+    "Name a scientist who shared the 1973 Nobel Prize for discoveries in animal behaviour.",
+    "Name an order of arachnids (scientific or common name).",
+    "Name a living species of tuna in the genus Thunnus.",
+    "Name an animal scientists have dated to more than 200 years old.",
+    "Drop a pin on Hamelin Pool, home of living stromatolites."
    ],
    "Imperial Trans-Antarctic Expedition"
   ]

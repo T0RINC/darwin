@@ -3,6 +3,8 @@ const $=id=>document.getElementById(id);
 const pad=n=>String(n).padStart(2,'0');
 const NOW=new Date();
 const TODAY=`${NOW.getFullYear()}-${pad(NOW.getMonth()+1)}-${pad(NOW.getDate())}`;
+const XMAS=TODAY.slice(5)>='12-21'||TODAY.slice(5)<='01-01'||/[?&]xmas\b/.test(location.search),XMAS_DAY=d=>d.slice(5)==='12-25';
+if(XMAS)document.documentElement.classList.add('xmas');
 const EPOCH=Date.UTC(2026,11,18); // Stage 1 is the launch day; one stage a day
 const dayIdx=ds=>{const [y,m,d]=ds.split('-').map(Number);return Math.round((Date.UTC(y,m-1,d)-EPOCH)/864e5)};
 const dateOf=i=>{const t=new Date(EPOCH+i*864e5);return `${t.getUTCFullYear()}-${pad(t.getUTCMonth()+1)}-${pad(t.getUTCDate())}`};
@@ -18,9 +20,23 @@ const MAPQS=SEED.maps.map(m=>({map:m.map,q:m.q,ll:m.ll||null,name:m.name||null,c
 const MYSTERIES=SEED.mysteries.map(r=>({name:r.name,al:r.al||[],kind:r.kind||'',clues:r.clues}));
 const FROZEN=SEED.frozen||[];
 const TOUGH=q=>q.themes.includes('tough');
-// Variety rules: a stage never repeats a theme, has at most one tough prompt, and its map round avoids the
-// stage's themes and the previous stage's map. Stages after the frozen ones are dealt from unused questions in bank order.
+// Variety and balance rules for every stage from Stage 4 on (Stages 1–3 were set before them):
+// no theme twice; at most 2 animal prompts (mammals, birds, reptiles, fish, invertebrates); at most 1 hard prompt
+// (tagged 'tough', or even its easiest answer scores 20+); at least 1 plants or fungi prompt; at least 1 prompt that is
+// neither animals nor plants. The map round avoids the stage's themes and the previous stage's map, and is not about
+// animals when the stage already has 2 animal prompts. Stages after the frozen ones are dealt from unused questions in bank order.
+const ZOO=new Set(['mammals','birds','reptiles','fish','invertebrates']),PLANTS=new Set(['plants','fungi']);
 function themeSet(q){return new Set(q.themes.filter(t=>t!=='tough'))}
+const isZoo=q=>[...themeSet(q)].some(t=>ZOO.has(t)),isPlant=q=>[...themeSet(q)].some(t=>PLANTS.has(t));
+const HARD=q=>TOUGH(q)||(!!q.a&&Math.min(...q.a.map(a=>a.p))>=20);
+function stageOK(ps,m){const th=ps.flatMap(q=>[...themeSet(q)]);const out=[];
+if(th.some((t,j)=>th.indexOf(t)!==j))out.push('repeats a theme');
+if(ps.filter(isZoo).length>2)out.push('more than 2 animal prompts');
+if(ps.filter(HARD).length>1)out.push('more than 1 hard prompt');
+if(!ps.some(isPlant))out.push('no plants or fungi prompt');
+if(!ps.some(q=>!isZoo(q)&&!isPlant(q)))out.push('no prompt beyond animals and plants');
+if(m&&ps.filter(isZoo).length>=2&&isZoo(m))out.push('animal map round in a stage with 2 animal prompts');
+return out}
 const SCHEDULE=(()=>{
 const byQ=new Map([...TEXT,...MAPQS].map(q=>[q.q,q])),byM=new Map(MYSTERIES.map(r=>[r.name,r]));
 const days=FROZEN.map(([qs,r])=>({round:qs.map(t=>byQ.get(t)),rider:byM.get(r)}));
@@ -29,13 +45,15 @@ const pool=TEXT.filter(q=>!usedQ.has(q.q)),maps=MAPQS.filter(q=>!usedQ.has(q.q))
 const myst=[...MYSTERIES.filter(r=>!usedM.has(r.name)),...MYSTERIES];
 let prevMap=days.length?(days[days.length-1].round.find(q=>q&&q.map)||{}).map:null,mi0=0;
 while(pool.length>=5&&maps.length){
-const picks=[],used=new Set();let tough=0;
-for(let k=0;k<pool.length&&picks.length<5;k++){
-const q=pool[k];if([...themeSet(q)].some(t=>used.has(t))||(TOUGH(q)&&tough))continue;
-picks.push(q);if(TOUGH(q))tough++;themeSet(q).forEach(t=>used.add(t));pool.splice(k,1);k=-1}
-// A stage that can't keep the variety rules waits for new questions: its picks go back to the pool.
-if(picks.length<5){pool.unshift(...picks);break}
-let mi=maps.findIndex(m=>![...themeSet(m)].some(t=>used.has(t))&&m.map!==prevMap);if(mi<0)mi=maps.findIndex(m=>m.map!==prevMap);if(mi<0)mi=0;
+const picks=[];
+const ok=q=>{const used=new Set(picks.flatMap(x=>[...themeSet(x)]));return ![...themeSet(q)].some(t=>used.has(t))&&!(isZoo(q)&&picks.filter(isZoo).length>=2)&&!(HARD(q)&&picks.some(HARD))};
+const take=f=>{const k=pool.findIndex(q=>f(q)&&ok(q));if(k>=0)picks.push(pool.splice(k,1)[0]);return k>=0};
+take(isPlant);take(q=>!isZoo(q)&&!isPlant(q));while(picks.length<5&&take(()=>true));
+// A stage that can't keep the rules waits for new questions: its picks go back to the pool.
+if(picks.length<5||stageOK(picks).length){pool.unshift(...picks);break}
+const used=new Set(picks.flatMap(x=>[...themeSet(x)])),z=picks.filter(isZoo).length;
+const mi=maps.findIndex(m=>![...themeSet(m)].some(t=>used.has(t))&&m.map!==prevMap&&!(z>=2&&isZoo(m)));
+if(mi<0){pool.unshift(...picks);break}
 const m=maps.splice(mi,1)[0];prevMap=m.map;
 days.push({round:[...picks,m],rider:myst[mi0++%myst.length]})}
 return days})();
@@ -81,13 +99,19 @@ for(let n=TODAY_N-1;n>=0;n--){const ds=dateOf(n),v=saved(ds);
 rows.push(`<li><span class="d">Stage ${n+1}<small>${labelOf(ds)}</small></span>${v?`<span class="muted">${v.score} pts · ${placeName(v.hp)}</span><button class="ghost" data-day="${ds}">Answers</button>`:`<button data-day="${ds}">Set sail</button>`}</li>`)}
 $('past').innerHTML=rows.join('')||'<li class="muted">No past stages yet.</li>';
 $('past').querySelectorAll('button').forEach(b=>b.onclick=()=>openStage(b.dataset.day))}
+// ---------- Streak: days in a row you've played that day's stage (catching up on old stages doesn't count) ----------
+function onDay(n){const ds=dateOf(n),v=saved(ds);return !!v&&(!v.on||v.on===ds)}
+function streak(){let n=onDay(TODAY_N)?TODAY_N:TODAY_N-1,c=0;while(n>=0&&onDay(n)){c++;n--}let best=0,run=0;for(let i=0;i<=TODAY_N;i++){run=onDay(i)?run+1:0;best=Math.max(best,run)}return {cur:c,best,today:onDay(TODAY_N)}}
+function streakLine(){const s=streak();if(!s.cur)return s.best>1?`Best streak: ${s.best} days`:'';const d=s.cur===1?'1 day':`${s.cur} days`;
+return s.today?`🔥 ${d} in a row${s.best>s.cur?` · best ${s.best}`:''}`:`🔥 ${d} in a row. Play today’s stage to keep it going.`}
 function home(){
 setStage(TODAY);show('home');
 $('hdrStage').innerHTML=`Stage ${TODAY_N+1}<br>${labelOf(TODAY)}`;
-$('homeLabel').textContent=`Today · Stage ${TODAY_N+1}`;
+$('homeLabel').textContent=XMAS_DAY(TODAY)?`Christmas Day · Stage ${TODAY_N+1} 🎄`:`Today · Stage ${TODAY_N+1}`;
 const v=saved(TODAY);
 $('homemsg').textContent=v?`You’ve played today’s stage: ${v.score} points, as far as ${placeName(v.hp)}.`:'';
 $('start').textContent=v?'See your stage':'Set sail';
+$('streak').textContent=streakLine();
 climbFor(v?v.score:0);
 renderPast();bonusBest();
 $('homelb').hidden=!API_ON;if(API_ON)loadBoard(TODAY_N+1,'homeboard',5);$('giveup').textContent='Give up';
@@ -179,7 +203,7 @@ return revealMap(cur,def,c,p>0)}
 const d=Math.round(hav(S.guess,cur.ll)),tc=countryAt(def,cur.ll,1);
 const same=!dz&&tc&&c===tc;
 const p=Math.round(80*Math.exp(-d/def.D)/5)*5+(same?5:0);const t=tierOf(p);
-lock({qi:S.i,a:`${d.toLocaleString('en-GB')} km off`,p},`<span class="tier">${t[2]} ${t[1]}</span> · ${d.toLocaleString('en-GB')} km off${same?' · right country +5':''} · +${p}`);
+lock({qi:S.i,a:`${d.toLocaleString('en-GB')} km off`,p},`<span class="tier">${t[2]} ${t[1]}</span> · ${d.toLocaleString('en-GB')} km off · +${same?p-5:p}${same?' (+5 right country)':''}`);
 revealMap(cur,def,same?tc:null,true)}
 
 function startMystery(k){
@@ -267,11 +291,12 @@ try{$('nick').value=localStorage.getItem(NICK_KEY)||''}catch(e){}
 $('postrow').hidden=!!rec.posted;$('post').disabled=false;$('lbmsg').textContent=rec.posted?`Posted as ${rec.posted}.`:'';
 $('post').onclick=()=>postScore(rec);loadBoard(dayIdx(rec.day)+1,'board')}
 
-function complete(){const rec={day:STAGE_DAY,score:S.score,hp:hpOf(S.score),log:S.log,mys:S.mys};save(rec);S.mode='done';showResult(rec);try{window.scrollTo(0,0)}catch(e){}}
+function complete(){const rec={day:STAGE_DAY,score:S.score,hp:hpOf(S.score),log:S.log,mys:S.mys,on:TODAY};save(rec);S.mode='done';showResult(rec);try{window.scrollTo(0,0)}catch(e){}}
 function shareText(rec){
 const dots=rec.log.filter(e=>e.qi>=0).map(e=>tierOf(e.p)[2]).join('');
 const m=rec.mys?(rec.mys.won?`🔎 ${rec.mys.k+1} clue${rec.mys.k?'s':''}`:'🔎 ✗'):'';
-return `Darwin · Stage ${dayIdx(rec.day)+1} · ${labelOf(rec.day)}\n${dots}  ${m}\n${rec.score} pts · ${rec.hp>=21?'home to Falmouth':placeName(rec.hp)} ⛵`}
+const st=rec.day===TODAY?streak().cur:0;
+return `Darwin · Stage ${dayIdx(rec.day)+1} · ${labelOf(rec.day)}${XMAS_DAY(rec.day)?' 🎄':''}\n${dots}  ${m}\n${rec.score} pts · ${rec.hp>=21?'home to Falmouth':placeName(rec.hp)} ⛵${st>1?` · 🔥${st}`:''}`}
 function answersFor(q,e){
 if(q.a)return q.a.slice().sort((x,y)=>x.p-y.p).map(a=>`<span class="${a.n===e.a?'on':''}">${a.n}<b>${a.p}</b></span>`).join('');
 if(q.countries)return Object.entries(q.countries).sort((x,y)=>x[1]-y[1]).map(([c,p])=>`<span class="${e.c===c?'on':''}">${c}<b>${p}</b></span>`).join('');
@@ -287,6 +312,7 @@ if(e.qi<0)return `<li><p class="rq">Mystery${RIDER&&RIDER.kind?' '+RIDER.kind:''
 const q=ROUND[e.qi];
 return `<li><p class="rq">${q.q}</p><p class="ra"><span>${t} ${e.a}</span><span>+${e.p}</span></p><div class="chips">${answersFor(q,e)}</div></li>`}).join('');
 $('sharebox').textContent=shareText(rec);$('sharemsg').textContent='';
+$('resstreak').textContent=rec.day===TODAY?streakLine():'';
 showBoard(rec);climbFor(rec.score);renderPast()}
 
 $('start').onclick=()=>openStage(TODAY);
