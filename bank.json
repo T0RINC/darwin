@@ -116,7 +116,34 @@
      "p": 25,
      "al": [
       "gentoo",
+      "northern gentoo",
+      "northern gentoo penguin",
       "Pygoscelis papua"
+     ]
+    },
+    {
+     "n": "Southern gentoo penguin",
+     "p": 75,
+     "al": [
+      "southern gentoo",
+      "Pygoscelis ellsworthi"
+     ]
+    },
+    {
+     "n": "Eastern gentoo penguin",
+     "p": 80,
+     "al": [
+      "eastern gentoo",
+      "Pygoscelis taeniata"
+     ]
+    },
+    {
+     "n": "Southeastern gentoo penguin",
+     "p": 85,
+     "al": [
+      "southeastern gentoo",
+      "kerguelen gentoo",
+      "Pygoscelis kerguelensis"
      ]
     },
     {
@@ -9484,6 +9511,3228 @@
      ]
     }
    ]
+  },
+  {
+   "id": "p221",
+   "q": "Name one of the “Three Sisters” crops grown together by Indigenous farmers of North America.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Maize",
+     "p": 5,
+     "al": [
+      "corn",
+      "Zea mays",
+      "indian corn"
+     ]
+    },
+    {
+     "n": "Beans",
+     "p": 5,
+     "al": [
+      "bean",
+      "common bean",
+      "climbing bean",
+      "pole bean",
+      "pole beans",
+      "Phaseolus vulgaris"
+     ]
+    },
+    {
+     "n": "Squash",
+     "p": 5,
+     "al": [
+      "squashes",
+      "pumpkin",
+      "pumpkins",
+      "Cucurbita"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p222",
+   "q": "Name a fruit or nut that grows on a plant in the rose family, Rosaceae.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Apple",
+     "p": 5,
+     "al": [
+      "apples",
+      "crab apple",
+      "crabapple",
+      "Malus domestica",
+      "Malus"
+     ]
+    },
+    {
+     "n": "Pear",
+     "p": 5,
+     "al": [
+      "pears",
+      "asian pear",
+      "nashi",
+      "nashi pear",
+      "perry pear",
+      "Pyrus"
+     ]
+    },
+    {
+     "n": "Cherry",
+     "p": 5,
+     "al": [
+      "cherries",
+      "sweet cherry",
+      "sour cherry",
+      "morello",
+      "morello cherry",
+      "wild cherry",
+      "bird cherry",
+      "black cherry",
+      "Prunus padus",
+      "Prunus serotina",
+      "Prunus avium",
+      "Prunus cerasus"
+     ]
+    },
+    {
+     "n": "Strawberry",
+     "p": 5,
+     "al": [
+      "strawberries",
+      "wild strawberry",
+      "Fragaria"
+     ]
+    },
+    {
+     "n": "Plum",
+     "p": 10,
+     "al": [
+      "plums",
+      "prunes",
+      "damson",
+      "greengage",
+      "mirabelle",
+      "prune",
+      "cherry plum",
+      "bullace",
+      "Prunus domestica"
+     ]
+    },
+    {
+     "n": "Peach",
+     "p": 10,
+     "al": [
+      "peaches",
+      "nectarine",
+      "Prunus persica"
+     ]
+    },
+    {
+     "n": "Apricot",
+     "p": 10,
+     "al": [
+      "apricots",
+      "Prunus armeniaca"
+     ]
+    },
+    {
+     "n": "Raspberry",
+     "p": 10,
+     "al": [
+      "raspberries",
+      "black raspberry",
+      "blackcap",
+      "Rubus idaeus",
+      "Rubus occidentalis"
+     ]
+    },
+    {
+     "n": "Blackberry",
+     "p": 10,
+     "al": [
+      "blackberries",
+      "bramble",
+      "brambles",
+      "Rubus fruticosus"
+     ]
+    },
+    {
+     "n": "Almond",
+     "p": 15,
+     "al": [
+      "almonds",
+      "Prunus dulcis",
+      "Prunus amygdalus"
+     ]
+    },
+    {
+     "n": "Quince",
+     "p": 25,
+     "al": [
+      "quinces",
+      "Cydonia oblonga"
+     ]
+    },
+    {
+     "n": "Rose hip",
+     "p": 30,
+     "al": [
+      "rosehip",
+      "rose hips",
+      "rosehips",
+      "hip",
+      "hips",
+      "dog rose"
+     ]
+    },
+    {
+     "n": "Sloe",
+     "p": 35,
+     "al": [
+      "sloes",
+      "blackthorn",
+      "Prunus spinosa"
+     ]
+    },
+    {
+     "n": "Loganberry",
+     "p": 40,
+     "al": [
+      "loganberries"
+     ]
+    },
+    {
+     "n": "Loquat",
+     "p": 40,
+     "al": [
+      "loquats",
+      "japanese medlar",
+      "Eriobotrya japonica"
+     ]
+    },
+    {
+     "n": "Medlar",
+     "p": 45,
+     "al": [
+      "medlars",
+      "Mespilus germanica"
+     ]
+    },
+    {
+     "n": "Hawthorn",
+     "p": 45,
+     "al": [
+      "haw",
+      "haws",
+      "mayhaw",
+      "Crataegus"
+     ]
+    },
+    {
+     "n": "Boysenberry",
+     "p": 45,
+     "al": [
+      "boysenberries"
+     ]
+    },
+    {
+     "n": "Rowan",
+     "p": 50,
+     "al": [
+      "rowanberry",
+      "rowan berries",
+      "mountain ash",
+      "Sorbus aucuparia"
+     ]
+    },
+    {
+     "n": "Cloudberry",
+     "p": 55,
+     "al": [
+      "cloudberries",
+      "bakeapple",
+      "Rubus chamaemorus"
+     ]
+    },
+    {
+     "n": "Tayberry",
+     "p": 55,
+     "al": [
+      "tayberries"
+     ]
+    },
+    {
+     "n": "Chokeberry",
+     "p": 60,
+     "al": [
+      "chokeberries",
+      "aronia",
+      "Aronia"
+     ]
+    },
+    {
+     "n": "Serviceberry",
+     "p": 60,
+     "al": [
+      "saskatoon",
+      "saskatoon berry",
+      "juneberry",
+      "Amelanchier"
+     ]
+    },
+    {
+     "n": "Dewberry",
+     "p": 60,
+     "al": [
+      "dewberries",
+      "Rubus caesius"
+     ]
+    },
+    {
+     "n": "Chokecherry",
+     "p": 65,
+     "al": [
+      "Prunus virginiana"
+     ]
+    },
+    {
+     "n": "Salmonberry",
+     "p": 70,
+     "al": [
+      "Rubus spectabilis"
+     ]
+    },
+    {
+     "n": "Wineberry",
+     "p": 70,
+     "al": [
+      "japanese wineberry",
+      "Rubus phoenicolasius"
+     ]
+    },
+    {
+     "n": "Thimbleberry",
+     "p": 75,
+     "al": [
+      "Rubus parviflorus"
+     ]
+    },
+    {
+     "n": "Ume",
+     "p": 55,
+     "al": [
+      "japanese apricot",
+      "Prunus mume"
+     ]
+    },
+    {
+     "n": "Japanese quince",
+     "p": 70,
+     "al": [
+      "flowering quince",
+      "Chaenomeles"
+     ]
+    },
+    {
+     "n": "Marionberry",
+     "p": 60,
+     "al": [
+      "marionberries"
+     ]
+    },
+    {
+     "n": "Olallieberry",
+     "p": 75,
+     "al": [
+      "olallieberries"
+     ]
+    },
+    {
+     "n": "Youngberry",
+     "p": 75,
+     "al": [
+      "youngberries"
+     ]
+    },
+    {
+     "n": "Service tree",
+     "p": 80,
+     "al": [
+      "sorb",
+      "sorb apple",
+      "Sorbus domestica"
+     ]
+    },
+    {
+     "n": "Firethorn",
+     "p": 80,
+     "al": [
+      "pyracantha"
+     ]
+    },
+    {
+     "n": "Whitebeam",
+     "p": 85,
+     "al": [
+      "Sorbus aria"
+     ]
+    },
+    {
+     "n": "Wild service tree",
+     "p": 85,
+     "al": [
+      "chequers",
+      "checker tree",
+      "Sorbus torminalis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p223",
+   "q": "Name one of the eight Neolithic “founder crops” first farmed in the Fertile Crescent.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Barley",
+     "p": 5,
+     "al": [
+      "Hordeum vulgare"
+     ]
+    },
+    {
+     "n": "Emmer wheat",
+     "p": 10,
+     "al": [
+      "emmer",
+      "wheat",
+      "Triticum dicoccum",
+      "Triticum turgidum dicoccum"
+     ]
+    },
+    {
+     "n": "Lentil",
+     "p": 10,
+     "al": [
+      "lentils",
+      "Lens culinaris"
+     ]
+    },
+    {
+     "n": "Pea",
+     "p": 10,
+     "al": [
+      "peas",
+      "Pisum sativum"
+     ]
+    },
+    {
+     "n": "Chickpea",
+     "p": 15,
+     "al": [
+      "chickpeas",
+      "garbanzo",
+      "garbanzo bean",
+      "Cicer arietinum"
+     ]
+    },
+    {
+     "n": "Flax",
+     "p": 20,
+     "al": [
+      "linseed",
+      "Linum usitatissimum"
+     ]
+    },
+    {
+     "n": "Einkorn wheat",
+     "p": 25,
+     "al": [
+      "einkorn",
+      "Triticum monococcum"
+     ]
+    },
+    {
+     "n": "Bitter vetch",
+     "p": 50,
+     "al": [
+      "ervil",
+      "vetch",
+      "Vicia ervilia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p224",
+   "q": "Name a plant grown for fibre to make cloth, rope or sacking.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Cotton",
+     "p": 5,
+     "al": [
+      "Gossypium"
+     ]
+    },
+    {
+     "n": "Flax",
+     "p": 5,
+     "al": [
+      "linen",
+      "Linum usitatissimum"
+     ]
+    },
+    {
+     "n": "Hemp",
+     "p": 10,
+     "al": [
+      "cannabis",
+      "Cannabis sativa",
+      "industrial hemp"
+     ]
+    },
+    {
+     "n": "Jute",
+     "p": 15,
+     "al": [
+      "Corchorus"
+     ]
+    },
+    {
+     "n": "Sisal",
+     "p": 30,
+     "al": [
+      "agave",
+      "maguey",
+      "Agave sisalana"
+     ]
+    },
+    {
+     "n": "Coconut",
+     "p": 35,
+     "al": [
+      "coir",
+      "coconut palm",
+      "Cocos nucifera"
+     ]
+    },
+    {
+     "n": "Ramie",
+     "p": 50,
+     "al": [
+      "china grass",
+      "Boehmeria nivea"
+     ]
+    },
+    {
+     "n": "Abacá",
+     "p": 50,
+     "al": [
+      "abaca",
+      "manila hemp",
+      "Musa textilis"
+     ]
+    },
+    {
+     "n": "Kenaf",
+     "p": 55,
+     "al": [
+      "Hibiscus cannabinus"
+     ]
+    },
+    {
+     "n": "Kapok",
+     "p": 50,
+     "al": [
+      "kapok tree",
+      "Ceiba pentandra"
+     ]
+    },
+    {
+     "n": "Stinging nettle",
+     "p": 55,
+     "al": [
+      "nettle",
+      "nettles",
+      "Urtica dioica"
+     ]
+    },
+    {
+     "n": "New Zealand flax",
+     "p": 65,
+     "al": [
+      "harakeke",
+      "Phormium tenax"
+     ]
+    },
+    {
+     "n": "Henequen",
+     "p": 70,
+     "al": [
+      "Agave fourcroydes"
+     ]
+    },
+    {
+     "n": "Pineapple",
+     "p": 70,
+     "al": [
+      "pina",
+      "pina cloth",
+      "Ananas comosus"
+     ]
+    },
+    {
+     "n": "Raffia palm",
+     "p": 60,
+     "al": [
+      "raffia",
+      "Raphia"
+     ]
+    },
+    {
+     "n": "Bamboo",
+     "p": 40,
+     "al": [
+      "bamboo fibre",
+      "bamboo fiber",
+      "bamboo viscose"
+     ]
+    },
+    {
+     "n": "Banana",
+     "p": 65,
+     "al": [
+      "banana fibre",
+      "banana fiber",
+      "japanese fibre banana",
+      "Musa basjoo"
+     ]
+    },
+    {
+     "n": "Paper mulberry",
+     "p": 75,
+     "al": [
+      "tapa",
+      "bark cloth",
+      "barkcloth",
+      "Broussonetia papyrifera"
+     ]
+    },
+    {
+     "n": "Sunn hemp",
+     "p": 80,
+     "al": [
+      "Crotalaria juncea"
+     ]
+    },
+    {
+     "n": "Papyrus",
+     "p": 70,
+     "al": [
+      "Cyperus papyrus"
+     ]
+    },
+    {
+     "n": "Yucca",
+     "p": 75,
+     "al": []
+    },
+    {
+     "n": "Esparto",
+     "p": 75,
+     "al": [
+      "esparto grass",
+      "Stipa tenacissima"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p225",
+   "q": "Name a herb or spice from the carrot family, Apiaceae.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Parsley",
+     "p": 5,
+     "al": [
+      "Petroselinum crispum"
+     ]
+    },
+    {
+     "n": "Coriander",
+     "p": 5,
+     "al": [
+      "cilantro",
+      "dhania",
+      "chinese parsley",
+      "Coriandrum sativum"
+     ]
+    },
+    {
+     "n": "Dill",
+     "p": 10,
+     "al": [
+      "dill weed",
+      "Anethum graveolens"
+     ]
+    },
+    {
+     "n": "Fennel",
+     "p": 10,
+     "al": [
+      "fennel seed",
+      "florence fennel",
+      "finocchio",
+      "Foeniculum vulgare"
+     ]
+    },
+    {
+     "n": "Cumin",
+     "p": 15,
+     "al": [
+      "jeera",
+      "zeera",
+      "Cuminum cyminum"
+     ]
+    },
+    {
+     "n": "Caraway",
+     "p": 20,
+     "al": [
+      "Carum carvi"
+     ]
+    },
+    {
+     "n": "Anise",
+     "p": 25,
+     "al": [
+      "aniseed",
+      "Pimpinella anisum"
+     ]
+    },
+    {
+     "n": "Celery seed",
+     "p": 30,
+     "al": [
+      "celery",
+      "Apium graveolens"
+     ]
+    },
+    {
+     "n": "Chervil",
+     "p": 35,
+     "al": [
+      "Anthriscus cerefolium"
+     ]
+    },
+    {
+     "n": "Lovage",
+     "p": 40,
+     "al": [
+      "Levisticum officinale"
+     ]
+    },
+    {
+     "n": "Angelica",
+     "p": 45,
+     "al": [
+      "Angelica archangelica"
+     ]
+    },
+    {
+     "n": "Asafoetida",
+     "p": 50,
+     "al": [
+      "asafetida",
+      "hing",
+      "Ferula assa foetida"
+     ]
+    },
+    {
+     "n": "Ajwain",
+     "p": 55,
+     "al": [
+      "ajowan",
+      "omum",
+      "carom",
+      "carom seeds",
+      "bishops weed",
+      "Trachyspermum ammi"
+     ]
+    },
+    {
+     "n": "Culantro",
+     "p": 75,
+     "al": [
+      "mexican coriander",
+      "long coriander",
+      "Eryngium foetidum"
+     ]
+    },
+    {
+     "n": "Sweet cicely",
+     "p": 75,
+     "al": [
+      "Myrrhis odorata"
+     ]
+    },
+    {
+     "n": "Kala jeera",
+     "p": 80,
+     "al": [
+      "black caraway",
+      "Bunium persicum"
+     ]
+    },
+    {
+     "n": "Silphium",
+     "p": 85,
+     "al": [
+      "silphion",
+      "laserwort"
+     ]
+    },
+    {
+     "n": "Mitsuba",
+     "p": 80,
+     "al": [
+      "japanese parsley",
+      "Cryptotaenia japonica"
+     ]
+    },
+    {
+     "n": "Rock samphire",
+     "p": 85,
+     "al": [
+      "sea fennel",
+      "Crithmum maritimum"
+     ]
+    },
+    {
+     "n": "Alexanders",
+     "p": 85,
+     "al": [
+      "horse parsley",
+      "Smyrnium olusatrum"
+     ]
+    },
+    {
+     "n": "Radhuni",
+     "p": 90,
+     "al": [
+      "wild celery seed",
+      "Trachyspermum roxburghianum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p226",
+   "q": "Name a wild mushroom that has killed people who ate it.",
+   "themes": [
+    "fungi"
+   ],
+   "a": [
+    {
+     "n": "Death cap",
+     "p": 5,
+     "al": [
+      "Amanita phalloides"
+     ]
+    },
+    {
+     "n": "Destroying angel",
+     "p": 15,
+     "al": [
+      "Amanita virosa",
+      "Amanita bisporigera",
+      "Amanita ocreata",
+      "Amanita verna",
+      "Amanita exitialis",
+      "fools mushroom",
+      "european destroying angel"
+     ]
+    },
+    {
+     "n": "Fly agaric",
+     "p": 30,
+     "al": [
+      "Amanita muscaria"
+     ]
+    },
+    {
+     "n": "Funeral bell",
+     "p": 40,
+     "al": [
+      "deadly galerina",
+      "autumn skullcap",
+      "Galerina marginata"
+     ]
+    },
+    {
+     "n": "False morel",
+     "p": 40,
+     "al": [
+      "Gyromitra esculenta",
+      "brain mushroom"
+     ]
+    },
+    {
+     "n": "Panther cap",
+     "p": 45,
+     "al": [
+      "Amanita pantherina",
+      "panther amanita"
+     ]
+    },
+    {
+     "n": "Deadly webcap",
+     "p": 45,
+     "al": [
+      "Cortinarius rubellus",
+      "Cortinarius speciosissimus"
+     ]
+    },
+    {
+     "n": "Fool’s webcap",
+     "p": 50,
+     "al": [
+      "fools webcap",
+      "Cortinarius orellanus"
+     ]
+    },
+    {
+     "n": "Fool’s funnel",
+     "p": 55,
+     "al": [
+      "fools funnel",
+      "false champignon",
+      "Clitocybe rivulosa",
+      "Clitocybe dealbata",
+      "ivory funnel"
+     ]
+    },
+    {
+     "n": "Deadly dapperling",
+     "p": 55,
+     "al": [
+      "Lepiota brunneoincarnata"
+     ]
+    },
+    {
+     "n": "Brown roll-rim",
+     "p": 60,
+     "al": [
+      "brown roll rim",
+      "Paxillus involutus",
+      "poison pax"
+     ]
+    },
+    {
+     "n": "Yellow knight",
+     "p": 70,
+     "al": [
+      "man on horseback",
+      "Tricholoma equestre",
+      "Tricholoma flavovirens"
+     ]
+    },
+    {
+     "n": "Angel’s wings",
+     "p": 75,
+     "al": [
+      "angels wings",
+      "Pleurocybella porrigens"
+     ]
+    },
+    {
+     "n": "Poison fire coral",
+     "p": 80,
+     "al": [
+      "Trichoderma cornu damae",
+      "Podostroma cornu damae"
+     ]
+    },
+    {
+     "n": "Jack-o’-lantern mushroom",
+     "p": 55,
+     "al": [
+      "jack o lantern",
+      "jack o lantern mushroom",
+      "tsukiyotake",
+      "Omphalotus olearius",
+      "Omphalotus illudens",
+      "Omphalotus japonicus"
+     ]
+    },
+    {
+     "n": "Sulphur tuft",
+     "p": 65,
+     "al": [
+      "sulfur tuft",
+      "Hypholoma fasciculare"
+     ]
+    },
+    {
+     "n": "Livid pinkgill",
+     "p": 70,
+     "al": [
+      "livid entoloma",
+      "Entoloma sinuatum"
+     ]
+    },
+    {
+     "n": "Deadly fibrecap",
+     "p": 70,
+     "al": [
+      "deadly fibercap",
+      "red staining inocybe",
+      "Inosperma erubescens",
+      "Inocybe erubescens",
+      "Inocybe patouillardii"
+     ]
+    },
+    {
+     "n": "Deadly parasol",
+     "p": 75,
+     "al": [
+      "Lepiota subincarnata"
+     ]
+    },
+    {
+     "n": "Smith’s lepidella",
+     "p": 80,
+     "al": [
+      "smiths lepidella",
+      "Amanita smithiana"
+     ]
+    },
+    {
+     "n": "Splendid webcap",
+     "p": 80,
+     "al": [
+      "Cortinarius splendens",
+      "Calonarius splendens"
+     ]
+    },
+    {
+     "n": "Chestnut dapperling",
+     "p": 80,
+     "al": [
+      "Lepiota castanea"
+     ]
+    },
+    {
+     "n": "Little white mushroom",
+     "p": 85,
+     "al": [
+      "little white",
+      "Trogia venenata"
+     ]
+    },
+    {
+     "n": "Star dapperling",
+     "p": 85,
+     "al": [
+      "Lepiota brunneolilacea"
+     ]
+    },
+    {
+     "n": "Conocybe filaris",
+     "p": 90,
+     "al": [
+      "Conocybe rugosa",
+      "Pholiotina rugosa"
+     ]
+    },
+    {
+     "n": "East Asian death cap",
+     "p": 90,
+     "al": [
+      "Amanita subjunquillea"
+     ]
+    },
+    {
+     "n": "Russula subnigricans",
+     "p": 90,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p227",
+   "q": "Name a mushroom grown commercially for food.",
+   "themes": [
+    "fungi"
+   ],
+   "a": [
+    {
+     "n": "Button mushroom",
+     "p": 5,
+     "al": [
+      "white mushroom",
+      "button",
+      "champignon",
+      "portobello",
+      "portabella",
+      "chestnut mushroom",
+      "cremini",
+      "crimini",
+      "common mushroom",
+      "Agaricus bisporus"
+     ]
+    },
+    {
+     "n": "Shiitake",
+     "p": 5,
+     "al": [
+      "shitake",
+      "Lentinula edodes"
+     ]
+    },
+    {
+     "n": "Oyster mushroom",
+     "p": 10,
+     "al": [
+      "oyster",
+      "golden oyster",
+      "pink oyster",
+      "blue oyster",
+      "Pleurotus",
+      "Pleurotus ostreatus"
+     ]
+    },
+    {
+     "n": "Enoki",
+     "p": 20,
+     "al": [
+      "enokitake",
+      "enoki mushroom",
+      "velvet shank",
+      "golden needle mushroom",
+      "Flammulina velutipes",
+      "Flammulina filiformis"
+     ]
+    },
+    {
+     "n": "King oyster mushroom",
+     "p": 30,
+     "al": [
+      "king oyster",
+      "king trumpet",
+      "eryngii",
+      "Pleurotus eryngii"
+     ]
+    },
+    {
+     "n": "Lion’s mane",
+     "p": 30,
+     "al": [
+      "lions mane",
+      "Hericium erinaceus"
+     ]
+    },
+    {
+     "n": "Wood ear",
+     "p": 35,
+     "al": [
+      "wood ear mushroom",
+      "tree ear",
+      "jews ear",
+      "jelly ear",
+      "cloud ear",
+      "black fungus",
+      "Auricularia"
+     ]
+    },
+    {
+     "n": "Shimeji",
+     "p": 35,
+     "al": [
+      "beech mushroom",
+      "brown beech",
+      "white beech",
+      "bunapi",
+      "hon shimeji",
+      "buna shimeji",
+      "Hypsizygus tessellatus",
+      "Hypsizygus marmoreus"
+     ]
+    },
+    {
+     "n": "Maitake",
+     "p": 35,
+     "al": [
+      "hen of the woods",
+      "Grifola frondosa"
+     ]
+    },
+    {
+     "n": "Reishi",
+     "p": 45,
+     "al": [
+      "lingzhi",
+      "Ganoderma lucidum",
+      "Ganoderma lingzhi"
+     ]
+    },
+    {
+     "n": "Straw mushroom",
+     "p": 45,
+     "al": [
+      "paddy straw mushroom",
+      "Volvariella volvacea"
+     ]
+    },
+    {
+     "n": "Black truffle",
+     "p": 45,
+     "al": [
+      "truffle",
+      "perigord truffle",
+      "Tuber melanosporum"
+     ]
+    },
+    {
+     "n": "Morel",
+     "p": 50,
+     "al": [
+      "black morel",
+      "Morchella"
+     ]
+    },
+    {
+     "n": "Nameko",
+     "p": 55,
+     "al": [
+      "Pholiota nameko",
+      "Pholiota microspora"
+     ]
+    },
+    {
+     "n": "Snow fungus",
+     "p": 60,
+     "al": [
+      "tremella",
+      "white jelly fungus",
+      "silver ear",
+      "Tremella fuciformis"
+     ]
+    },
+    {
+     "n": "Almond mushroom",
+     "p": 75,
+     "al": [
+      "himematsutake",
+      "Agaricus subrufescens",
+      "Agaricus blazei"
+     ]
+    },
+    {
+     "n": "Wine cap",
+     "p": 70,
+     "al": [
+      "king stropharia",
+      "garden giant",
+      "Stropharia rugosoannulata"
+     ]
+    },
+    {
+     "n": "Pioppino",
+     "p": 80,
+     "al": [
+      "black poplar mushroom",
+      "Cyclocybe aegerita",
+      "Agrocybe aegerita"
+     ]
+    },
+    {
+     "n": "Summer truffle",
+     "p": 65,
+     "al": [
+      "burgundy truffle",
+      "Tuber aestivum"
+     ]
+    },
+    {
+     "n": "White truffle",
+     "p": 75,
+     "al": [
+      "alba truffle",
+      "Tuber magnatum"
+     ]
+    },
+    {
+     "n": "Blewit",
+     "p": 70,
+     "al": [
+      "wood blewit",
+      "Clitocybe nuda",
+      "Lepista nuda"
+     ]
+    },
+    {
+     "n": "Shaggy ink cap",
+     "p": 70,
+     "al": [
+      "shaggy mane",
+      "lawyers wig",
+      "Coprinus comatus"
+     ]
+    },
+    {
+     "n": "Bamboo fungus",
+     "p": 75,
+     "al": [
+      "bamboo mushroom",
+      "veiled lady",
+      "Phallus indusiatus",
+      "Dictyophora"
+     ]
+    },
+    {
+     "n": "Cauliflower mushroom",
+     "p": 75,
+     "al": [
+      "Sparassis crispa"
+     ]
+    },
+    {
+     "n": "Caterpillar fungus",
+     "p": 80,
+     "al": [
+      "cordyceps",
+      "Cordyceps militaris"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p228",
+   "q": "Name one of the 14 mountains higher than 8,000 metres.",
+   "themes": [
+    "records"
+   ],
+   "a": [
+    {
+     "n": "Everest",
+     "p": 5,
+     "al": [
+      "mount everest",
+      "sagarmatha",
+      "chomolungma",
+      "qomolangma"
+     ]
+    },
+    {
+     "n": "K2",
+     "p": 5,
+     "al": [
+      "chhogori",
+      "mount godwin austen",
+      "godwin austen"
+     ]
+    },
+    {
+     "n": "Kangchenjunga",
+     "p": 20,
+     "al": [
+      "kanchenjunga",
+      "kangchendzonga"
+     ]
+    },
+    {
+     "n": "Annapurna",
+     "p": 25,
+     "al": [
+      "annapurna i"
+     ]
+    },
+    {
+     "n": "Nanga Parbat",
+     "p": 30,
+     "al": []
+    },
+    {
+     "n": "Lhotse",
+     "p": 35,
+     "al": []
+    },
+    {
+     "n": "Makalu",
+     "p": 40,
+     "al": []
+    },
+    {
+     "n": "Cho Oyu",
+     "p": 45,
+     "al": []
+    },
+    {
+     "n": "Dhaulagiri",
+     "p": 50,
+     "al": [
+      "dhaulagiri i"
+     ]
+    },
+    {
+     "n": "Manaslu",
+     "p": 50,
+     "al": []
+    },
+    {
+     "n": "Shishapangma",
+     "p": 60,
+     "al": [
+      "shisha pangma",
+      "xixabangma",
+      "gosainthan"
+     ]
+    },
+    {
+     "n": "Broad Peak",
+     "p": 60,
+     "al": [
+      "faichan kangri"
+     ]
+    },
+    {
+     "n": "Gasherbrum I",
+     "p": 70,
+     "al": [
+      "gasherbrum 1",
+      "hidden peak",
+      "k5"
+     ]
+    },
+    {
+     "n": "Gasherbrum II",
+     "p": 70,
+     "al": [
+      "gasherbrum 2",
+      "k4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p229",
+   "q": "Name one of Earth’s tectonic plates or microplates.",
+   "themes": [
+    "earth"
+   ],
+   "a": [
+    {
+     "n": "Pacific Plate",
+     "p": 5,
+     "al": [
+      "pacific"
+     ]
+    },
+    {
+     "n": "Eurasian Plate",
+     "p": 10,
+     "al": [
+      "eurasian",
+      "eurasia plate"
+     ]
+    },
+    {
+     "n": "North American Plate",
+     "p": 10,
+     "al": [
+      "north american"
+     ]
+    },
+    {
+     "n": "African Plate",
+     "p": 10,
+     "al": [
+      "african",
+      "nubian plate",
+      "nubian"
+     ]
+    },
+    {
+     "n": "South American Plate",
+     "p": 15,
+     "al": [
+      "south american"
+     ]
+    },
+    {
+     "n": "Antarctic Plate",
+     "p": 20,
+     "al": [
+      "antarctic"
+     ]
+    },
+    {
+     "n": "Indo-Australian Plate",
+     "p": 20,
+     "al": [
+      "indo australian",
+      "indo australian plate"
+     ]
+    },
+    {
+     "n": "Australian Plate",
+     "p": 25,
+     "al": [
+      "australian"
+     ]
+    },
+    {
+     "n": "Indian Plate",
+     "p": 25,
+     "al": [
+      "indian"
+     ]
+    },
+    {
+     "n": "Nazca Plate",
+     "p": 30,
+     "al": [
+      "nazca"
+     ]
+    },
+    {
+     "n": "Philippine Sea Plate",
+     "p": 40,
+     "al": [
+      "philippine plate",
+      "philippine sea"
+     ]
+    },
+    {
+     "n": "Arabian Plate",
+     "p": 40,
+     "al": [
+      "arabian"
+     ]
+    },
+    {
+     "n": "Caribbean Plate",
+     "p": 40,
+     "al": [
+      "caribbean"
+     ]
+    },
+    {
+     "n": "Juan de Fuca Plate",
+     "p": 45,
+     "al": [
+      "juan de fuca"
+     ]
+    },
+    {
+     "n": "Cocos Plate",
+     "p": 45,
+     "al": [
+      "cocos"
+     ]
+    },
+    {
+     "n": "Scotia Plate",
+     "p": 55,
+     "al": [
+      "scotia"
+     ]
+    },
+    {
+     "n": "Somali Plate",
+     "p": 60,
+     "al": [
+      "somali",
+      "somalian plate"
+     ]
+    },
+    {
+     "n": "Sunda Plate",
+     "p": 65,
+     "al": [
+      "sunda"
+     ]
+    },
+    {
+     "n": "Okhotsk Plate",
+     "p": 70,
+     "al": [
+      "okhotsk",
+      "okhotsk microplate"
+     ]
+    },
+    {
+     "n": "Amur Plate",
+     "p": 75,
+     "al": [
+      "amur",
+      "amurian plate"
+     ]
+    },
+    {
+     "n": "Burma Plate",
+     "p": 80,
+     "al": [
+      "burma",
+      "burma microplate"
+     ]
+    },
+    {
+     "n": "Yangtze Plate",
+     "p": 80,
+     "al": [
+      "yangtze",
+      "south china plate"
+     ]
+    },
+    {
+     "n": "Caroline Plate",
+     "p": 85,
+     "al": [
+      "caroline"
+     ]
+    },
+    {
+     "n": "New Hebrides Plate",
+     "p": 85,
+     "al": [
+      "new hebrides"
+     ]
+    },
+    {
+     "n": "Anatolian Plate",
+     "p": 50,
+     "al": [
+      "anatolian",
+      "turkish plate"
+     ]
+    },
+    {
+     "n": "Iranian Plate",
+     "p": 70,
+     "al": [
+      "iranian"
+     ]
+    },
+    {
+     "n": "Adriatic Plate",
+     "p": 75,
+     "al": [
+      "adriatic",
+      "apulian plate",
+      "apulian"
+     ]
+    },
+    {
+     "n": "Aegean Sea Plate",
+     "p": 75,
+     "al": [
+      "aegean",
+      "aegean plate",
+      "hellenic plate"
+     ]
+    },
+    {
+     "n": "Iberian Plate",
+     "p": 80,
+     "al": [
+      "iberian"
+     ]
+    },
+    {
+     "n": "Rivera Plate",
+     "p": 75,
+     "al": [
+      "rivera"
+     ]
+    },
+    {
+     "n": "Gorda Plate",
+     "p": 80,
+     "al": [
+      "gorda"
+     ]
+    },
+    {
+     "n": "Explorer Plate",
+     "p": 85,
+     "al": [
+      "explorer"
+     ]
+    },
+    {
+     "n": "Tonga Plate",
+     "p": 80,
+     "al": [
+      "tonga"
+     ]
+    },
+    {
+     "n": "Kermadec Plate",
+     "p": 85,
+     "al": [
+      "kermadec"
+     ]
+    },
+    {
+     "n": "Panama Plate",
+     "p": 80,
+     "al": [
+      "panama"
+     ]
+    },
+    {
+     "n": "North Andes Plate",
+     "p": 80,
+     "al": [
+      "north andes",
+      "north andean plate"
+     ]
+    },
+    {
+     "n": "Mariana Plate",
+     "p": 80,
+     "al": [
+      "mariana"
+     ]
+    },
+    {
+     "n": "South Sandwich Plate",
+     "p": 85,
+     "al": [
+      "south sandwich",
+      "sandwich plate"
+     ]
+    },
+    {
+     "n": "Easter Microplate",
+     "p": 85,
+     "al": [
+      "easter",
+      "easter plate"
+     ]
+    },
+    {
+     "n": "Galápagos Microplate",
+     "p": 85,
+     "al": [
+      "galapagos",
+      "galapagos plate"
+     ]
+    },
+    {
+     "n": "Bird’s Head Plate",
+     "p": 90,
+     "al": [
+      "birds head",
+      "birds head plate"
+     ]
+    },
+    {
+     "n": "Woodlark Plate",
+     "p": 90,
+     "al": [
+      "woodlark"
+     ]
+    },
+    {
+     "n": "Shetland Plate",
+     "p": 90,
+     "al": [
+      "shetland"
+     ]
+    },
+    {
+     "n": "Altiplano Plate",
+     "p": 90,
+     "al": [
+      "altiplano"
+     ]
+    },
+    {
+     "n": "Azores Microplate",
+     "p": 90,
+     "al": [
+      "azores"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p230",
+   "q": "Name a scale used to rate the strength of winds, hurricanes or tornadoes.",
+   "themes": [
+    "weather"
+   ],
+   "a": [
+    {
+     "n": "Beaufort scale",
+     "p": 5,
+     "al": [
+      "beaufort",
+      "beaufort wind scale",
+      "beaufort wind force scale"
+     ]
+    },
+    {
+     "n": "Saffir–Simpson scale",
+     "p": 10,
+     "al": [
+      "saffir simpson",
+      "saffir simpson scale",
+      "saffir simpson hurricane wind scale",
+      "hurricane scale"
+     ]
+    },
+    {
+     "n": "Fujita scale",
+     "p": 15,
+     "al": [
+      "fujita",
+      "f scale",
+      "fujita pearson scale"
+     ]
+    },
+    {
+     "n": "Enhanced Fujita scale",
+     "p": 25,
+     "al": [
+      "enhanced fujita",
+      "ef scale"
+     ]
+    },
+    {
+     "n": "TORRO scale",
+     "p": 55,
+     "al": [
+      "torro",
+      "t scale",
+      "torro tornado intensity scale"
+     ]
+    },
+    {
+     "n": "International Fujita scale",
+     "p": 70,
+     "al": [
+      "international fujita",
+      "if scale"
+     ]
+    },
+    {
+     "n": "Australian tropical cyclone intensity scale",
+     "p": 75,
+     "al": [
+      "australian cyclone scale",
+      "australian scale",
+      "bom scale"
+     ]
+    },
+    {
+     "n": "JMA scale",
+     "p": 75,
+     "al": [
+      "jma",
+      "japan meteorological agency scale",
+      "jma typhoon scale"
+     ]
+    },
+    {
+     "n": "IMD scale",
+     "p": 80,
+     "al": [
+      "imd",
+      "india meteorological department scale"
+     ]
+    },
+    {
+     "n": "Japanese Enhanced Fujita scale",
+     "p": 80,
+     "al": [
+      "jef scale",
+      "japanese enhanced fujita"
+     ]
+    },
+    {
+     "n": "Météo-France scale",
+     "p": 85,
+     "al": [
+      "meteo france scale",
+      "south west indian ocean scale",
+      "south west indian ocean tropical cyclone scale"
+     ]
+    },
+    {
+     "n": "China Meteorological Administration scale",
+     "p": 85,
+     "al": [
+      "cma scale",
+      "chinese scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p231",
+   "q": "Name a cold ocean current that flows towards the Equator along a continent’s west coast.",
+   "themes": [
+    "marine"
+   ],
+   "a": [
+    {
+     "n": "Humboldt Current",
+     "p": 10,
+     "al": [
+      "humboldt",
+      "peru current",
+      "peruvian current"
+     ]
+    },
+    {
+     "n": "California Current",
+     "p": 15,
+     "al": [
+      "california"
+     ]
+    },
+    {
+     "n": "Benguela Current",
+     "p": 25,
+     "al": [
+      "benguela"
+     ]
+    },
+    {
+     "n": "Canary Current",
+     "p": 25,
+     "al": [
+      "canary",
+      "canaries current",
+      "portugal current"
+     ]
+    },
+    {
+     "n": "West Australian Current",
+     "p": 45,
+     "al": [
+      "west australian",
+      "western australian current",
+      "west australia current"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p232",
+   "q": "Name one of the eight main Hawaiian Islands.",
+   "themes": [
+    "islands"
+   ],
+   "a": [
+    {
+     "n": "Hawaiʻi",
+     "p": 5,
+     "al": [
+      "hawaii",
+      "big island",
+      "hawaii island",
+      "the big island"
+     ]
+    },
+    {
+     "n": "Maui",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Oʻahu",
+     "p": 5,
+     "al": [
+      "oahu"
+     ]
+    },
+    {
+     "n": "Kauaʻi",
+     "p": 10,
+     "al": [
+      "kauai"
+     ]
+    },
+    {
+     "n": "Molokaʻi",
+     "p": 25,
+     "al": [
+      "molokai"
+     ]
+    },
+    {
+     "n": "Lānaʻi",
+     "p": 30,
+     "al": [
+      "lanai"
+     ]
+    },
+    {
+     "n": "Niʻihau",
+     "p": 50,
+     "al": [
+      "niihau",
+      "forbidden island"
+     ]
+    },
+    {
+     "n": "Kahoʻolawe",
+     "p": 60,
+     "al": [
+      "kahoolawe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p233",
+   "q": "Name a part of the human body often described as vestigial.",
+   "themes": [
+    "evolution"
+   ],
+   "a": [
+    {
+     "n": "Appendix",
+     "p": 5,
+     "al": [
+      "vermiform appendix"
+     ]
+    },
+    {
+     "n": "Coccyx",
+     "p": 5,
+     "al": [
+      "tailbone",
+      "tail bone",
+      "vestigial tail"
+     ]
+    },
+    {
+     "n": "Wisdom teeth",
+     "p": 10,
+     "al": [
+      "wisdom tooth",
+      "third molars",
+      "third molar"
+     ]
+    },
+    {
+     "n": "Goosebumps",
+     "p": 25,
+     "al": [
+      "goose bumps",
+      "goose pimples",
+      "arrector pili",
+      "arrector pili muscles",
+      "piloerection",
+      "cutis anserina"
+     ]
+    },
+    {
+     "n": "Ear muscles",
+     "p": 25,
+     "al": [
+      "auricular muscles",
+      "extrinsic ear muscles",
+      "ear wiggling muscles"
+     ]
+    },
+    {
+     "n": "Plica semilunaris",
+     "p": 40,
+     "al": [
+      "third eyelid",
+      "nictitating membrane",
+      "semilunar fold"
+     ]
+    },
+    {
+     "n": "Palmaris longus",
+     "p": 45,
+     "al": [
+      "palmaris longus muscle"
+     ]
+    },
+    {
+     "n": "Darwin’s tubercle",
+     "p": 45,
+     "al": [
+      "darwins tubercle",
+      "darwins point"
+     ]
+    },
+    {
+     "n": "Male nipples",
+     "p": 45,
+     "al": [
+      "nipples in men",
+      "male nipple"
+     ]
+    },
+    {
+     "n": "Plantaris",
+     "p": 55,
+     "al": [
+      "plantaris muscle"
+     ]
+    },
+    {
+     "n": "Pyramidalis",
+     "p": 65,
+     "al": [
+      "pyramidalis muscle"
+     ]
+    },
+    {
+     "n": "Palmar grasp reflex",
+     "p": 50,
+     "al": [
+      "grasp reflex",
+      "palmar grasp",
+      "plantar grasp",
+      "plantar grasp reflex"
+     ]
+    },
+    {
+     "n": "Vomeronasal organ",
+     "p": 70,
+     "al": [
+      "jacobsons organ",
+      "vno"
+     ]
+    },
+    {
+     "n": "Body hair",
+     "p": 35,
+     "al": [
+      "hair"
+     ]
+    },
+    {
+     "n": "Occipitalis minor",
+     "p": 75,
+     "al": [
+      "occipitalis minor muscle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p234",
+   "q": "Name an extinct animal that a de-extinction project set out to bring back, 2000–2025.",
+   "themes": [
+    "extinction"
+   ],
+   "a": [
+    {
+     "n": "Woolly mammoth",
+     "p": 5,
+     "al": [
+      "mammoth",
+      "wooly mammoth",
+      "Mammuthus primigenius"
+     ]
+    },
+    {
+     "n": "Dodo",
+     "p": 10,
+     "al": [
+      "Raphus cucullatus"
+     ]
+    },
+    {
+     "n": "Thylacine",
+     "p": 10,
+     "al": [
+      "tasmanian tiger",
+      "tasmanian wolf",
+      "Thylacinus cynocephalus"
+     ]
+    },
+    {
+     "n": "Passenger pigeon",
+     "p": 25,
+     "al": [
+      "Ectopistes migratorius"
+     ]
+    },
+    {
+     "n": "Dire wolf",
+     "p": 25,
+     "al": [
+      "Aenocyon dirus",
+      "Canis dirus"
+     ]
+    },
+    {
+     "n": "Aurochs",
+     "p": 30,
+     "al": [
+      "Bos primigenius"
+     ]
+    },
+    {
+     "n": "Moa",
+     "p": 30,
+     "al": [
+      "south island giant moa",
+      "giant moa",
+      "Dinornis robustus"
+     ]
+    },
+    {
+     "n": "Pyrenean ibex",
+     "p": 35,
+     "al": [
+      "bucardo",
+      "Capra pyrenaica pyrenaica"
+     ]
+    },
+    {
+     "n": "Quagga",
+     "p": 40,
+     "al": [
+      "Equus quagga quagga"
+     ]
+    },
+    {
+     "n": "Gastric-brooding frog",
+     "p": 60,
+     "al": [
+      "gastric brooding frog",
+      "Rheobatrachus"
+     ]
+    },
+    {
+     "n": "Heath hen",
+     "p": 75,
+     "al": [
+      "Tympanuchus cupido cupido"
+     ]
+    },
+    {
+     "n": "Great auk",
+     "p": 65,
+     "al": [
+      "Pinguinus impennis"
+     ]
+    },
+    {
+     "n": "Floreana giant tortoise",
+     "p": 75,
+     "al": [
+      "floreana tortoise",
+      "Chelonoidis niger"
+     ]
+    },
+    {
+     "n": "Christmas Island rat",
+     "p": 85,
+     "al": [
+      "maclears rat",
+      "Rattus macleari"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p235",
+   "q": "Name a model organism widely used in laboratory research.",
+   "themes": [
+    "science"
+   ],
+   "a": [
+    {
+     "n": "House mouse",
+     "p": 5,
+     "al": [
+      "mouse",
+      "lab mouse",
+      "mice",
+      "Mus musculus"
+     ]
+    },
+    {
+     "n": "Fruit fly",
+     "p": 5,
+     "al": [
+      "drosophila",
+      "Drosophila melanogaster",
+      "vinegar fly"
+     ]
+    },
+    {
+     "n": "Brown rat",
+     "p": 10,
+     "al": [
+      "rat",
+      "lab rat",
+      "Rattus norvegicus"
+     ]
+    },
+    {
+     "n": "Zebrafish",
+     "p": 10,
+     "al": [
+      "zebra fish",
+      "Danio rerio"
+     ]
+    },
+    {
+     "n": "Escherichia coli",
+     "p": 10,
+     "al": [
+      "e coli"
+     ]
+    },
+    {
+     "n": "Baker’s yeast",
+     "p": 15,
+     "al": [
+      "bakers yeast",
+      "yeast",
+      "brewers yeast",
+      "budding yeast",
+      "Saccharomyces cerevisiae"
+     ]
+    },
+    {
+     "n": "Thale cress",
+     "p": 25,
+     "al": [
+      "arabidopsis",
+      "Arabidopsis thaliana",
+      "mouse ear cress"
+     ]
+    },
+    {
+     "n": "Caenorhabditis elegans",
+     "p": 25,
+     "al": [
+      "c elegans",
+      "nematode",
+      "roundworm"
+     ]
+    },
+    {
+     "n": "African clawed frog",
+     "p": 30,
+     "al": [
+      "xenopus",
+      "Xenopus laevis",
+      "clawed frog"
+     ]
+    },
+    {
+     "n": "Chicken",
+     "p": 35,
+     "al": [
+      "chick",
+      "chick embryo",
+      "Gallus gallus"
+     ]
+    },
+    {
+     "n": "Fission yeast",
+     "p": 50,
+     "al": [
+      "Schizosaccharomyces pombe",
+      "s pombe"
+     ]
+    },
+    {
+     "n": "Dictyostelium",
+     "p": 60,
+     "al": [
+      "slime mould",
+      "slime mold",
+      "Dictyostelium discoideum"
+     ]
+    },
+    {
+     "n": "Rhesus macaque",
+     "p": 45,
+     "al": [
+      "rhesus monkey",
+      "Macaca mulatta"
+     ]
+    },
+    {
+     "n": "Guinea pig",
+     "p": 40,
+     "al": [
+      "Cavia porcellus"
+     ]
+    },
+    {
+     "n": "Sea urchin",
+     "p": 50,
+     "al": [
+      "Strongylocentrotus purpuratus"
+     ]
+    },
+    {
+     "n": "Chlamydomonas",
+     "p": 70,
+     "al": [
+      "Chlamydomonas reinhardtii"
+     ]
+    },
+    {
+     "n": "Maize",
+     "p": 55,
+     "al": [
+      "corn",
+      "Zea mays"
+     ]
+    },
+    {
+     "n": "Bacillus subtilis",
+     "p": 65,
+     "al": [
+      "b subtilis"
+     ]
+    },
+    {
+     "n": "Tetrahymena",
+     "p": 75,
+     "al": [
+      "Tetrahymena thermophila"
+     ]
+    },
+    {
+     "n": "Hydra",
+     "p": 70,
+     "al": []
+    },
+    {
+     "n": "Axolotl",
+     "p": 55,
+     "al": [
+      "Ambystoma mexicanum"
+     ]
+    },
+    {
+     "n": "Rice",
+     "p": 60,
+     "al": [
+      "Oryza sativa"
+     ]
+    },
+    {
+     "n": "Neurospora",
+     "p": 55,
+     "al": [
+      "bread mould",
+      "bread mold",
+      "Neurospora crassa"
+     ]
+    },
+    {
+     "n": "Hamster",
+     "p": 50,
+     "al": [
+      "syrian hamster",
+      "chinese hamster"
+     ]
+    },
+    {
+     "n": "Medaka",
+     "p": 65,
+     "al": [
+      "japanese rice fish",
+      "Oryzias latipes"
+     ]
+    },
+    {
+     "n": "Sea hare",
+     "p": 70,
+     "al": [
+      "aplysia"
+     ]
+    },
+    {
+     "n": "Planarian",
+     "p": 65,
+     "al": [
+      "flatworm",
+      "Schmidtea mediterranea"
+     ]
+    },
+    {
+     "n": "Sea squirt",
+     "p": 80,
+     "al": [
+      "ciona",
+      "Ciona intestinalis"
+     ]
+    },
+    {
+     "n": "Spreading earthmoss",
+     "p": 80,
+     "al": [
+      "physcomitrella",
+      "moss",
+      "Physcomitrium patens"
+     ]
+    },
+    {
+     "n": "Tobacco",
+     "p": 70,
+     "al": [
+      "Nicotiana benthamiana",
+      "Nicotiana tabacum"
+     ]
+    },
+    {
+     "n": "Marchantia",
+     "p": 85,
+     "al": [
+      "liverwort",
+      "Marchantia polymorpha"
+     ]
+    },
+    {
+     "n": "Dog",
+     "p": 55,
+     "al": [
+      "dogs"
+     ]
+    },
+    {
+     "n": "Cat",
+     "p": 60,
+     "al": [
+      "cats"
+     ]
+    },
+    {
+     "n": "Rabbit",
+     "p": 55,
+     "al": [
+      "rabbits"
+     ]
+    },
+    {
+     "n": "Pig",
+     "p": 55,
+     "al": [
+      "pigs"
+     ]
+    },
+    {
+     "n": "Marmoset",
+     "p": 75,
+     "al": [
+      "common marmoset"
+     ]
+    },
+    {
+     "n": "Zebra finch",
+     "p": 70,
+     "al": [
+      "Taeniopygia guttata"
+     ]
+    },
+    {
+     "n": "Killifish",
+     "p": 80,
+     "al": [
+      "turquoise killifish"
+     ]
+    },
+    {
+     "n": "Water flea",
+     "p": 70,
+     "al": [
+      "daphnia"
+     ]
+    },
+    {
+     "n": "Red flour beetle",
+     "p": 85,
+     "al": [
+      "flour beetle",
+      "tribolium"
+     ]
+    },
+    {
+     "n": "Starlet sea anemone",
+     "p": 85,
+     "al": [
+      "nematostella",
+      "sea anemone"
+     ]
+    },
+    {
+     "n": "Caulobacter",
+     "p": 85,
+     "al": [
+      "Caulobacter crescentus"
+     ]
+    },
+    {
+     "n": "Bacteriophage",
+     "p": 70,
+     "al": [
+      "phage",
+      "lambda phage",
+      "t4 phage"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p237",
+   "q": "Name a layer, or horizon, of a soil profile.",
+   "themes": [
+    "habitats"
+   ],
+   "a": [
+    {
+     "n": "Topsoil",
+     "p": 5,
+     "al": [
+      "a horizon",
+      "a layer",
+      "top soil"
+     ]
+    },
+    {
+     "n": "Subsoil",
+     "p": 5,
+     "al": [
+      "b horizon",
+      "b layer",
+      "zone of accumulation",
+      "zone of illuviation",
+      "illuvial layer",
+      "sub soil"
+     ]
+    },
+    {
+     "n": "Bedrock",
+     "p": 10,
+     "al": [
+      "r horizon",
+      "r layer"
+     ]
+    },
+    {
+     "n": "Parent material",
+     "p": 20,
+     "al": [
+      "c horizon",
+      "c layer",
+      "saprolite",
+      "weathered rock"
+     ]
+    },
+    {
+     "n": "Humus layer",
+     "p": 15,
+     "al": [
+      "humus",
+      "o horizon",
+      "organic layer",
+      "leaf litter",
+      "litter layer",
+      "l horizon",
+      "f horizon",
+      "h horizon",
+      "fermentation layer"
+     ]
+    },
+    {
+     "n": "Eluviation layer",
+     "p": 50,
+     "al": [
+      "e horizon",
+      "eluvial layer",
+      "leached layer",
+      "zone of eluviation",
+      "zone of leaching"
+     ]
+    },
+    {
+     "n": "Water layer",
+     "p": 90,
+     "al": [
+      "w horizon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p239",
+   "q": "Name a living class of vertebrates (scientific or common name).",
+   "themes": [
+    "classification"
+   ],
+   "a": [
+    {
+     "n": "Mammals",
+     "p": 5,
+     "al": [
+      "mammal",
+      "Mammalia"
+     ]
+    },
+    {
+     "n": "Birds",
+     "p": 5,
+     "al": [
+      "bird",
+      "Aves"
+     ]
+    },
+    {
+     "n": "Reptiles",
+     "p": 5,
+     "al": [
+      "reptile",
+      "Reptilia"
+     ]
+    },
+    {
+     "n": "Amphibians",
+     "p": 5,
+     "al": [
+      "amphibian",
+      "Amphibia"
+     ]
+    },
+    {
+     "n": "Cartilaginous fish",
+     "p": 20,
+     "al": [
+      "Chondrichthyes",
+      "sharks and rays",
+      "sharks",
+      "Elasmobranchii",
+      "sharks rays and chimaeras"
+     ]
+    },
+    {
+     "n": "Ray-finned fish",
+     "p": 25,
+     "al": [
+      "ray finned fish",
+      "Actinopterygii"
+     ]
+    },
+    {
+     "n": "Bony fish",
+     "p": 30,
+     "al": [
+      "Osteichthyes"
+     ]
+    },
+    {
+     "n": "Lobe-finned fish",
+     "p": 35,
+     "al": [
+      "lobe finned fish",
+      "Sarcopterygii"
+     ]
+    },
+    {
+     "n": "Hagfish",
+     "p": 50,
+     "al": [
+      "hagfishes",
+      "Myxini"
+     ]
+    },
+    {
+     "n": "Lampreys",
+     "p": 50,
+     "al": [
+      "lamprey",
+      "Petromyzontida",
+      "Hyperoartia",
+      "Cephalaspidomorphi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p240",
+   "q": "Name a kind of precipitation recognised by meteorologists.",
+   "themes": [
+    "weather"
+   ],
+   "a": [
+    {
+     "n": "Rain",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Snow",
+     "p": 5,
+     "al": []
+    },
+    {
+     "n": "Hail",
+     "p": 5,
+     "al": [
+      "hailstones"
+     ]
+    },
+    {
+     "n": "Drizzle",
+     "p": 10,
+     "al": []
+    },
+    {
+     "n": "Sleet",
+     "p": 10,
+     "al": [
+      "ice pellets",
+      "rain and snow mixed"
+     ]
+    },
+    {
+     "n": "Freezing rain",
+     "p": 20,
+     "al": [
+      "glaze"
+     ]
+    },
+    {
+     "n": "Graupel",
+     "p": 35,
+     "al": [
+      "snow pellets",
+      "soft hail",
+      "small hail"
+     ]
+    },
+    {
+     "n": "Freezing drizzle",
+     "p": 45,
+     "al": []
+    },
+    {
+     "n": "Diamond dust",
+     "p": 50,
+     "al": [
+      "ice crystals",
+      "ice needles",
+      "ice prisms"
+     ]
+    },
+    {
+     "n": "Snow grains",
+     "p": 65,
+     "al": [
+      "granular snow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p241",
+   "q": "Name a type of volcano.",
+   "themes": [
+    "earth"
+   ],
+   "a": [
+    {
+     "n": "Shield volcano",
+     "p": 10,
+     "al": [
+      "shield"
+     ]
+    },
+    {
+     "n": "Stratovolcano",
+     "p": 10,
+     "al": [
+      "composite volcano",
+      "composite",
+      "strato volcano",
+      "stratocone"
+     ]
+    },
+    {
+     "n": "Cinder cone",
+     "p": 15,
+     "al": [
+      "scoria cone",
+      "cinder",
+      "pyroclastic cone"
+     ]
+    },
+    {
+     "n": "Caldera",
+     "p": 20,
+     "al": []
+    },
+    {
+     "n": "Supervolcano",
+     "p": 20,
+     "al": [
+      "super volcano"
+     ]
+    },
+    {
+     "n": "Spatter cone",
+     "p": 60,
+     "al": [
+      "spatter"
+     ]
+    },
+    {
+     "n": "Lava dome",
+     "p": 30,
+     "al": [
+      "volcanic dome",
+      "dome"
+     ]
+    },
+    {
+     "n": "Fissure vent",
+     "p": 35,
+     "al": [
+      "fissure",
+      "fissure volcano",
+      "fissure eruption"
+     ]
+    },
+    {
+     "n": "Submarine volcano",
+     "p": 35,
+     "al": [
+      "seamount",
+      "underwater volcano"
+     ]
+    },
+    {
+     "n": "Subglacial volcano",
+     "p": 55,
+     "al": [
+      "tuya"
+     ]
+    },
+    {
+     "n": "Maar",
+     "p": 60,
+     "al": [
+      "maar volcano"
+     ]
+    },
+    {
+     "n": "Mud volcano",
+     "p": 60,
+     "al": [
+      "mud volcanoes"
+     ]
+    },
+    {
+     "n": "Tuff cone",
+     "p": 75,
+     "al": [
+      "tuff ring"
+     ]
+    },
+    {
+     "n": "Cryovolcano",
+     "p": 80,
+     "al": [
+      "ice volcano"
+     ]
+    },
+    {
+     "n": "Complex volcano",
+     "p": 60,
+     "al": [
+      "compound volcano"
+     ]
+    },
+    {
+     "n": "Somma volcano",
+     "p": 75,
+     "al": [
+      "somma"
+     ]
+    },
+    {
+     "n": "Cryptodome",
+     "p": 80,
+     "al": []
+    },
+    {
+     "n": "Volcanic field",
+     "p": 65,
+     "al": [
+      "monogenetic field"
+     ]
+    },
+    {
+     "n": "Flood basalt",
+     "p": 60,
+     "al": [
+      "lava plateau",
+      "large igneous province",
+      "basalt plateau"
+     ]
+    },
+    {
+     "n": "Rootless cone",
+     "p": 85,
+     "al": [
+      "pseudocrater"
+     ]
+    },
+    {
+     "n": "Monogenetic volcano",
+     "p": 70,
+     "al": []
+    },
+    {
+     "n": "Pyroclastic shield",
+     "p": 85,
+     "al": []
+    }
+   ]
+  },
+  {
+   "id": "p242",
+   "q": "Name one of the four basic types of animal tissue.",
+   "themes": [
+    "science"
+   ],
+   "a": [
+    {
+     "n": "Muscle tissue",
+     "p": 5,
+     "al": [
+      "muscle",
+      "muscular tissue",
+      "muscular"
+     ]
+    },
+    {
+     "n": "Nervous tissue",
+     "p": 10,
+     "al": [
+      "nervous",
+      "nerve tissue",
+      "neural tissue"
+     ]
+    },
+    {
+     "n": "Connective tissue",
+     "p": 15,
+     "al": [
+      "connective"
+     ]
+    },
+    {
+     "n": "Epithelial tissue",
+     "p": 20,
+     "al": [
+      "epithelium",
+      "epithelial"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p243",
+   "q": "Name a living species of peafowl.",
+   "themes": [
+    "birds"
+   ],
+   "a": [
+    {
+     "n": "Indian peafowl",
+     "p": 5,
+     "al": [
+      "indian peacock",
+      "blue peafowl",
+      "common peafowl",
+      "peacock",
+      "peahen",
+      "Pavo cristatus"
+     ]
+    },
+    {
+     "n": "Green peafowl",
+     "p": 20,
+     "al": [
+      "green peacock",
+      "javanese peafowl",
+      "Pavo muticus"
+     ]
+    },
+    {
+     "n": "Congo peafowl",
+     "p": 40,
+     "al": [
+      "congo peacock",
+      "african peafowl",
+      "Afropavo congensis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p244",
+   "q": "Name a plant in the onion genus, Allium, eaten as a vegetable or herb.",
+   "themes": [
+    "plants"
+   ],
+   "a": [
+    {
+     "n": "Onion",
+     "p": 5,
+     "al": [
+      "onions",
+      "bulb onion",
+      "red onion",
+      "Allium cepa"
+     ]
+    },
+    {
+     "n": "Garlic",
+     "p": 5,
+     "al": [
+      "Allium sativum"
+     ]
+    },
+    {
+     "n": "Leek",
+     "p": 5,
+     "al": [
+      "leeks",
+      "Allium porrum"
+     ]
+    },
+    {
+     "n": "Chives",
+     "p": 10,
+     "al": [
+      "chive",
+      "Allium schoenoprasum"
+     ]
+    },
+    {
+     "n": "Shallot",
+     "p": 10,
+     "al": [
+      "shallots",
+      "eschalot",
+      "potato onion"
+     ]
+    },
+    {
+     "n": "Spring onion",
+     "p": 10,
+     "al": [
+      "spring onions",
+      "scallion",
+      "scallions",
+      "green onion",
+      "welsh onion",
+      "bunching onion",
+      "Allium fistulosum"
+     ]
+    },
+    {
+     "n": "Wild garlic",
+     "p": 20,
+     "al": [
+      "ramsons",
+      "bears garlic",
+      "Allium ursinum"
+     ]
+    },
+    {
+     "n": "Elephant garlic",
+     "p": 35,
+     "al": []
+    },
+    {
+     "n": "Garlic chives",
+     "p": 35,
+     "al": [
+      "chinese chives",
+      "Allium tuberosum"
+     ]
+    },
+    {
+     "n": "Ramps",
+     "p": 40,
+     "al": [
+      "ramp",
+      "wild leek",
+      "Allium tricoccum"
+     ]
+    },
+    {
+     "n": "Tree onion",
+     "p": 60,
+     "al": [
+      "egyptian onion",
+      "walking onion",
+      "Allium proliferum"
+     ]
+    },
+    {
+     "n": "Three-cornered leek",
+     "p": 70,
+     "al": [
+      "three cornered leek",
+      "three cornered garlic",
+      "Allium triquetrum"
+     ]
+    },
+    {
+     "n": "Rakkyo",
+     "p": 70,
+     "al": [
+      "chinese onion",
+      "Allium chinense"
+     ]
+    },
+    {
+     "n": "Crow garlic",
+     "p": 80,
+     "al": [
+      "wild onion",
+      "Allium vineale"
+     ]
+    },
+    {
+     "n": "Kurrat",
+     "p": 85,
+     "al": [
+      "egyptian leek"
+     ]
+    }
+   ]
   }
  ],
  "maps": [
@@ -9708,7 +12957,7 @@
    ],
    "ll": [
     53.5,
-    108.0
+    108
    ],
    "name": "Lake Baikal, Russia"
   },
@@ -9950,6 +13199,126 @@
     34.83
    ],
    "name": "Serengeti, Tanzania"
+  },
+  {
+   "id": "m30",
+   "map": "americas",
+   "q": "Pin any country the Andes mountains run through.",
+   "themes": [
+    "earth"
+   ],
+   "countries": {
+    "Peru": 5,
+    "Chile": 5,
+    "Argentina": 10,
+    "Bolivia": 10,
+    "Ecuador": 15,
+    "Colombia": 15,
+    "Venezuela": 30
+   }
+  },
+  {
+   "id": "m31",
+   "map": "africa",
+   "q": "Pin any country that holds part of the Sahara.",
+   "themes": [
+    "habitats"
+   ],
+   "countries": {
+    "Algeria": 5,
+    "Libya": 5,
+    "Egypt": 5,
+    "Niger": 10,
+    "Mali": 10,
+    "Chad": 10,
+    "Mauritania": 15,
+    "Sudan": 15,
+    "Morocco": 20,
+    "Tunisia": 20
+   }
+  },
+  {
+   "id": "m32",
+   "map": "asia",
+   "q": "Pin any country the Mekong River flows through.",
+   "themes": [
+    "habitats"
+   ],
+   "countries": {
+    "Vietnam": 5,
+    "Cambodia": 5,
+    "Laos": 5,
+    "Thailand": 10,
+    "Myanmar": 25,
+    "China": 20
+   }
+  },
+  {
+   "id": "m33",
+   "map": "europe",
+   "q": "Pin any country the Danube flows through.",
+   "themes": [
+    "habitats"
+   ],
+   "countries": {
+    "Germany": 5,
+    "Austria": 5,
+    "Hungary": 5,
+    "Romania": 10,
+    "Serbia": 10,
+    "Slovakia": 15,
+    "Bulgaria": 15,
+    "Croatia": 20,
+    "Ukraine": 30,
+    "Moldova": 40
+   }
+  },
+  {
+   "id": "m34",
+   "map": "world",
+   "q": "Pin any country with land on the Equator.",
+   "themes": [
+    "earth"
+   ],
+   "countries": {
+    "Ecuador": 5,
+    "Brazil": 5,
+    "Colombia": 10,
+    "Kenya": 10,
+    "Indonesia": 10,
+    "Uganda": 15,
+    "DR Congo": 15,
+    "Gabon": 20,
+    "Somalia": 20,
+    "Republic of the Congo": 25,
+    "São Tomé and Príncipe": 45
+   }
+  },
+  {
+   "id": "m35",
+   "map": "africa",
+   "q": "Drop a pin on the Avenue of the Baobabs.",
+   "themes": [
+    "plants"
+   ],
+   "ll": [
+    -20.2508,
+    44.4186
+   ],
+   "name": "Avenue of the Baobabs, Morondava, Madagascar"
+  },
+  {
+   "id": "m36",
+   "map": "oceania",
+   "q": "Drop a pin on Uluru.",
+   "themes": [
+    "earth"
+   ],
+   "ll": [
+    -25.3444,
+    131.0369
+   ],
+   "name": "Uluru, Northern Territory, Australia"
   }
  ],
  "mysteries": [
@@ -10314,6 +13683,149 @@
     "Its leader sailed the lifeboat James Caird about 800 miles to South Georgia for help.",
     "Ernest Shackleton’s 1914–17 attempt to cross Antarctica, whose ship Endurance was crushed by ice."
    ]
+  },
+  {
+   "id": "r22",
+   "name": "Jane Goodall",
+   "kind": "naturalist",
+   "al": [
+    "goodall",
+    "dame jane goodall",
+    "jane morris goodall",
+    "valerie jane goodall"
+   ],
+   "clues": [
+    "Born in London in 1934, she grew up in Bournemouth with a toy chimpanzee called Jubilee.",
+    "She was allowed to take a Cambridge PhD without first having a degree.",
+    "She saw a chimp she named David Greybeard strip twigs to fish for termites, showing that animals make tools.",
+    "Louis Leakey sent her to Gombe Stream, in what is now Tanzania, in 1960.",
+    "The world’s best-known chimpanzee researcher; she died in 2025."
+   ]
+  },
+  {
+   "id": "r23",
+   "name": "Gregor Mendel",
+   "kind": "naturalist",
+   "al": [
+    "mendel",
+    "gregor johann mendel",
+    "johann mendel"
+   ],
+   "clues": [
+    "He twice failed the oral exam to become a certified teacher.",
+    "He became abbot of the Augustinian abbey of St Thomas in Brno in 1868.",
+    "His 1866 paper was ignored until three botanists rediscovered it in 1900.",
+    "He grew and crossed about 28,000 pea plants in his monastery garden.",
+    "The friar called the father of genetics, whose name gives us “Mendelian” inheritance."
+   ]
+  },
+  {
+   "id": "r24",
+   "name": "Kon-Tiki expedition",
+   "kind": "expedition",
+   "al": [
+    "kon tiki",
+    "kontiki",
+    "kon tiki expedition",
+    "thor heyerdahl expedition",
+    "heyerdahls raft"
+   ],
+   "clues": [
+    "Its six crew included five Norwegians and a Swede, with a parrot called Lorita.",
+    "It set off from Callao, Peru, on 28 April 1947.",
+    "After 101 days it ran aground on Raroia reef in the Tuamotus.",
+    "Its balsa-log raft is in its own museum in Oslo.",
+    "Thor Heyerdahl’s raft voyage across the Pacific to show that South Americans could have reached Polynesia."
+   ]
+  },
+  {
+   "id": "r25",
+   "name": "Ötzi",
+   "kind": "specimen",
+   "al": [
+    "otzi",
+    "oetzi",
+    "otzi the iceman",
+    "the iceman",
+    "iceman",
+    "similaun man",
+    "hauslabjoch man"
+   ],
+   "clues": [
+    "He had more than 60 tattoos and carried a copper-bladed axe.",
+    "An arrowhead was found in his left shoulder in 2001.",
+    "He lived about 5,300 years ago, and his last meal included ibex meat.",
+    "Two German hikers found him in 1991 in a glacier on the Austrian–Italian border.",
+    "Europe’s oldest known natural human mummy, the iceman on show in Bolzano."
+   ]
+  },
+  {
+   "id": "r26",
+   "name": "Lonesome George",
+   "kind": "specimen",
+   "al": [
+    "george",
+    "solitario jorge",
+    "lonesome george tortoise"
+   ],
+   "clues": [
+    "He was found by a Hungarian snail biologist in 1971.",
+    "Moved to the Charles Darwin Research Station on Santa Cruz in 1972, he never fathered young.",
+    "After he died in 2012 he was preserved in New York and returned to the Galápagos in 2017.",
+    "He was the last known Pinta Island giant tortoise.",
+    "The Galápagos tortoise called the rarest creature in the world, an icon of extinction."
+   ]
+  },
+  {
+   "id": "r27",
+   "name": "Jacques Cousteau",
+   "kind": "naturalist",
+   "al": [
+    "cousteau",
+    "jacques yves cousteau",
+    "captain cousteau"
+   ],
+   "clues": [
+    "He began as a French naval officer and gunnery specialist.",
+    "His 1956 film The Silent World won the Palme d’Or and an Oscar.",
+    "In 1943 he and Émile Gagnan perfected the Aqua-Lung.",
+    "His research ship Calypso was a former minesweeper.",
+    "The French undersea explorer in the red cap who presented The Undersea World of Jacques Cousteau."
+   ]
+  },
+  {
+   "id": "r28",
+   "name": "Giant panda",
+   "kind": "species",
+   "al": [
+    "panda",
+    "panda bear",
+    "Ailuropoda melanoleuca"
+   ],
+   "clues": [
+    "Its “thumb” is an enlarged wrist bone.",
+    "Père Armand David sent the first skin to Paris in 1869.",
+    "The IUCN moved it from Endangered to Vulnerable in 2016.",
+    "It spends 10 or more hours a day eating bamboo.",
+    "The black and white bear of the mountains of central China, emblem of the WWF."
+   ]
+  },
+  {
+   "id": "r29",
+   "name": "Platypus",
+   "kind": "species",
+   "al": [
+    "duck billed platypus",
+    "duckbill",
+    "Ornithorhynchus anatinus"
+   ],
+   "clues": [
+    "Males have a venomous spur on each hind ankle.",
+    "Its bill senses the electric fields of its prey.",
+    "Its fur glows blue-green under ultraviolet light.",
+    "When George Shaw described the first specimen in 1799, he suspected it was a hoax.",
+    "The egg-laying, duck-billed mammal of eastern Australia."
+   ]
   }
  ],
  "frozen": [
@@ -10547,6 +14059,83 @@
     "Drop a pin on Hamelin Pool, home of living stromatolites."
    ],
    "Imperial Trans-Antarctic Expedition"
+  ],
+  [
+   [
+    "Name a living species of baobab (genus Adansonia).",
+    "Name one of the 14 mountains higher than 8,000 metres.",
+    "Name a living species of lungfish.",
+    "Name a living species of hyena (family Hyaenidae).",
+    "Name a wild mushroom that has killed people who ate it.",
+    "Pin any one of the 11 countries of the Nile basin."
+   ],
+   "Jane Goodall"
+  ],
+  [
+   [
+    "Name a phylum of fungi.",
+    "Name one of Earth’s tectonic plates or microplates.",
+    "Name a fish in the salmon and trout genus Oncorhynchus.",
+    "Name a living species of pangolin.",
+    "Name one of the “Three Sisters” crops grown together by Indigenous farmers of North America.",
+    "Drop a pin on Yellowstone, the world’s first national park."
+   ],
+   "Gregor Mendel"
+  ],
+  [
+   [
+    "Name a fruit or nut that grows on a plant in the rose family, Rosaceae.",
+    "Name a non-avian dinosaur genus named from fossils found in Antarctica.",
+    "Name a living species of tapir.",
+    "Name a living species of Galápagos land iguana (genus Conolophus).",
+    "Name a mushroom grown commercially for food.",
+    "Pin any country with land inside the Arctic Circle."
+   ],
+   "Kon-Tiki expedition"
+  ],
+  [
+   [
+    "Name one of the eight Neolithic “founder crops” first farmed in the Fertile Crescent.",
+    "Name one of Charles Darwin’s ten children.",
+    "Name a living species of sloth.",
+    "Name a living species of shark that feeds by filtering plankton.",
+    "Name a scale used to rate the strength of winds, hurricanes or tornadoes.",
+    "Drop a pin on the Serengeti."
+   ],
+   "Ötzi"
+  ],
+  [
+   [
+    "Name a plant grown for fibre to make cloth, rope or sacking.",
+    "Name a woman who won the Nobel Prize in Physiology or Medicine, 1901–2025.",
+    "Name a living species of electric eel (genus Electrophorus).",
+    "Name a living class of echinoderms (scientific or common name).",
+    "Name one of the eight main Hawaiian Islands.",
+    "Pin any country the Andes mountains run through."
+   ],
+   "Lonesome George"
+  ],
+  [
+   [
+    "Name a herb or spice from the carrot family, Apiaceae.",
+    "Name a scientist who rediscovered Mendel’s laws of inheritance in 1900.",
+    "Name a living species of fur seal.",
+    "Name an extinct animal that a de-extinction project set out to bring back, 2000–2025.",
+    "Name a model organism widely used in laboratory research.",
+    "Pin any country that holds part of the Sahara."
+   ],
+   "Jacques Cousteau"
+  ],
+  [
+   [
+    "Name a plant in the onion genus, Allium, eaten as a vegetable or herb.",
+    "Name a kind of mimicry named after a person.",
+    "Name a cold ocean current that flows towards the Equator along a continent’s west coast.",
+    "Name a part of the human body often described as vestigial.",
+    "Name a layer, or horizon, of a soil profile.",
+    "Pin any country where a kangaroo or tree-kangaroo is native."
+   ],
+   "Giant panda"
   ]
  ]
 }
